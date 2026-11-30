@@ -50,12 +50,14 @@ SETS=[('topik1','TOPIK 1','Everyday basics: people, places, food, time and simpl
       ('topik4','TOPIK 4','Society, education, media and the workplace.'),
       ('topik5','TOPIK 5','Academic and professional vocabulary, abstract ideas.'),
       ('topik6','TOPIK 6','Advanced written Korean: policy, science, culture, economy.'),
-      ('native','Native Korean','Idioms, colloquial speech, slang, dialect words and nuance.')]
+      ('native','Native Korean','Idioms, colloquial speech, slang, dialect words and nuance.'),
+      ('shibal','Native Shibal','Swear words, insults and rude street slang. 18+. Not part of the certificate.',True)]   # True = extra set
 D=os.path.dirname(os.path.abspath(__file__));OUT=os.path.join(D,'..','www','sets')
 os.makedirs(OUT,exist_ok=True)
-POS=set('n v a ad pr nu de in ex id sl pa co dn'.split())
+POS=set('n v a ad pr nu de in ex id sl pa co dn pv di'.split())
 index=[];seen=set();seenwp={};total=0
-for sid,title,desc in SETS:
+for sid,title,desc,*x in SETS:
+    extra=bool(x and x[0])
     f=os.path.join(D,sid+'.txt')
     if not os.path.exists(f):continue
     items=[];bad=0;dup=0
@@ -72,7 +74,8 @@ for sid,title,desc in SETS:
         seen.add(key);seenwp.setdefault(wp,sid)
         items.append({'id':f'{sid}-{len(items)+1:04d}','word':w,'pron':rom(w.replace('~','')).replace(' ',' '),'pos':pos,'en':en,'uz':uz,'ru':ru,'def':de,'ex':ex,'exEn':exen,'lv':title})
     json.dump({'id':sid,'title':title,'desc':desc,'items':items},open(os.path.join(OUT,sid+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-    index.append({'id':sid,'title':title,'desc':desc,'count':len(items),'file':sid+'.json'});total+=len(items)
+    index.append({'id':sid,'title':title,'desc':desc,'count':len(items),'file':sid+'.json','extra':extra})
+    if not extra:total+=len(items)   # certificate total = core sets only
     print(f'{title:15} {len(items):6} words'+(f'  ({bad} bad lines skipped)' if bad else '')+(f'  ({dup} duplicates skipped)' if dup else ''))
 json.dump({'total':total,'sets':index},open(os.path.join(OUT,'index.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1)
-print(f'{"Total":15} {total:6}')
+print(f'{"Total (cert)":15} {total:6}')

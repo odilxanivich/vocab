@@ -1648,3 +1648,26 @@
 만화책|n|comic book|komiks|комикс|A book of cartoons.|만화책을 읽어요.|I read comics.
 배터리|n|battery|batareya|аккумулятор|A power cell.|배터리가 다 됐어요.|The battery is dead.
 앞으로|ad|from now on|bundan keyin|впредь|In the future.|앞으로 잘 부탁해요.|I look forward to working with you.
+골목|n|alley|tor koʻcha|переулок|A narrow street.|골목에서 놀아요.|They play in the alley.
+남녀|n|men and women|erkak va ayol|мужчины и женщины|Both sexes.|남녀 공용|Unisex
+눈물|n|tears|koʻz yoshi|слёзы|Water from eyes.|눈물이 났어요.|Tears came out.
+눈썹|n|eyebrow|qosh|бровь|Hair above the eye.|눈썹이 진해요.|His eyebrows are thick.
+동쪽|n|east|sharq|восток|The east side.|해는 동쪽에서 떠요.|The sun rises in the east.
+만두|n|dumpling|chuchvara|пельмени|Filled dough.|만두를 빚었어요.|We made dumplings.
+모기|n|mosquito|chivin|комар|A biting insect.|모기에 물렸어요.|I got a mosquito bite.
+벌레|n|bug|qurt|насекомое|A small creature.|벌레가 있어요.|There's a bug.
+북쪽|n|north|shimol|север|The north side.|북쪽으로 가요.|Go north.
+서쪽|n|west|gʻarb|запад|The west side.|해는 서쪽으로 져요.|The sun sets in the west.
+소풍|n|picnic|piknik|пикник|An outing with food.|소풍을 갔어요.|We went on a picnic.
+시작|n|start|boshlanish|начало|The beginning.|시작이 반이다.|Starting is half the battle.
+싸움|n|fight|janjal|драка|A quarrel or fight.|싸움이 났어요.|A fight broke out.
+이불|n|blanket, comforter|koʻrpa|одеяло|A bed cover.|이불을 덮었어요.|I pulled up the blanket.
+재미|n|fun|qiziq|интерес|Enjoyment.|재미있어요.|It's fun.
+설거지|n|dishwashing|idish yuvish|мытьё посуды|Washing dishes.|설거지를 했어요.|I did the dishes.
+수영복|n|swimsuit|suzish kiyimi|купальник|Clothes for swimming.|수영복을 입었어요.|I put on a swimsuit.
+스포츠|n|sports|sport|спорт|Physical games.|스포츠를 좋아해요.|I like sports.
+아가씨|n|young lady|qiz|девушка|A young woman.|아가씨, 여기요.|Miss, over here.
+아니면|ad|or|yoki|или|Otherwise.|커피 아니면 차?|Coffee or tea?
+아무것|pr|anything|hech narsa|ничего|Any thing.|아무것도 없어요.|There's nothing.
+여학생|n|female student|qiz talaba|студентка|A girl student.|여학생이 많아요.|There are many female students.
+테이블|n|table|stol|стол|A table.|테이블에 놓으세요.|Put it on the table.

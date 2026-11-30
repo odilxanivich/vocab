@@ -1743,3 +1743,206 @@
 옷장|n|wardrobe|shkaf|шкаф|A closet for clothes.|옷장에 옷이 많아요.|There are many clothes in the wardrobe.
 이모|n|aunt (mother's sister)|xola|тётя (по матери)|Mother's sister.|이모가 오셨어요.|My aunt came.
 인사|n|greeting; personnel|salom; kadrlar|приветствие; кадры|A greeting; also HR.|인사를 했어요.|I said hello.
+사용법|n|instructions for use|foydalanish usuli|способ применения|How to use something.|사용법을 알려 주세요.|Show me how to use it.
+서커스|n|circus|sirk|цирк|A show with acrobats and animals.|서커스를 봤어요.|We watched the circus.
+소나무|n|pine tree|qaragʻay|сосна|An evergreen tree with needles.|소나무가 많아요.|There are many pine trees.
+승무원|n|flight attendant, crew|styuardessa, ekipaj|бортпроводник|A worker on a plane or train.|승무원이 친절해요.|The flight attendant is kind.
+쌍둥이|n|twins|egizaklar|близнецы|Two children born together.|쌍둥이 동생이 있어요.|I have twin siblings.
+앵무새|n|parrot|toʻtiqush|попугай|A colorful bird that can talk.|앵무새가 말을 해요.|The parrot talks.
+외로움|n|loneliness|yolgʻizlik|одиночество|Feeling alone.|외로움을 느껴요.|I feel lonely.
+외삼촌|n|uncle (mother's brother)|togʻa|дядя (по матери)|Mother's brother.|외삼촌 댁에 갔어요.|I went to my uncle's house.
+우체통|n|mailbox|pochta qutisi|почтовый ящик|A box for sending letters.|우체통에 편지를 넣었어요.|I put the letter in the mailbox.
+음식물|n|food (waste)|oziq-ovqat|пищевые продукты|Food items, often food waste.|음식물 쓰레기|Food waste
+이웃집|n|neighbor's house|qoʻshni uy|соседний дом|The house next door.|이웃집 아이와 놀아요.|I play with the neighbor's kid.
+직장인|n|office worker|xizmatchi|офисный работник|A person with a job.|직장인들이 바빠요.|Office workers are busy.
+차이점|n|difference|farq|различие|A point of difference.|차이점을 찾으세요.|Find the differences.
+청소년|n|teenager|oʻsmir|подросток|A young person.|청소년 요금|Youth fare
+충분히|ad|enough, sufficiently|yetarlicha|достаточно|As much as needed.|충분히 쉬세요.|Rest enough.
+한국식|n|Korean style|koreyscha uslub|по-корейски|In the Korean way.|한국식 아침|A Korean-style breakfast
+한밤중|n|midnight|yarim tun|полночь|The middle of the night.|한밤중에 깼어요.|I woke up in the middle of the night.
+한여름|n|midsummer|yoz oʻrtasi|разгар лета|The hottest part of summer.|한여름에는 너무 더워요.|It's too hot in midsummer.
+가난하다|a|to be poor|kambagʻal|бедный|Having little money.|가난한 사람을 도와요.|We help poor people.
+검사하다|v|to inspect, test|tekshirmoq|проверять|To examine.|눈을 검사했어요.|I had my eyes tested.
+근무하다|v|to work|ishlamoq|работать|To be on duty.|은행에서 근무해요.|I work at a bank.
+기대하다|v|to expect, look forward|kutmoq|ожидать|To hope for.|주말을 기대해요.|I'm looking forward to the weekend.
+나빠지다|v|to get worse|yomonlashmoq|ухудшаться|To become bad.|날씨가 나빠졌어요.|The weather got worse.
+방해하다|v|to disturb|xalaqit bermoq|мешать|To interrupt.|공부를 방해하지 마세요.|Don't disturb my studying.
+변화하다|v|to change|oʻzgarmoq|меняться|To become different.|도시가 빠르게 변화해요.|The city changes fast.
+수집하다|v|to collect|yigʻmoq|коллекционировать|To gather items.|우표를 수집해요.|I collect stamps.
+수학여행|n|school trip|maktab sayohati|школьная поездка|A trip with classmates.|경주로 수학여행을 갔어요.|We went on a school trip to Gyeongju.
+숨바꼭질|n|hide-and-seek|berkinmachoq|прятки|A hiding game.|숨바꼭질을 했어요.|We played hide-and-seek.
+없어지다|v|to disappear|yoʻqolmoq|исчезать|To be gone.|지갑이 없어졌어요.|My wallet is gone.
+응원하다|v|to cheer for|qoʻllab-quvvatlamoq|болеть за|To support a team.|우리 팀을 응원해요.|I cheer for our team.
+의논하다|v|to discuss|maslahatlashmoq|обсуждать|To talk over.|부모님과 의논했어요.|I discussed it with my parents.
+입학시험|n|entrance exam|kirish imtihoni|вступительный экзамен|An exam to enter a school.|입학시험을 봤어요.|I took the entrance exam.
+좋아지다|v|to get better|yaxshilanmoq|улучшаться|To improve.|건강이 좋아졌어요.|My health improved.
+주차하다|v|to park|toʻxtatmoq (mashina)|парковать|To leave a car.|여기 주차해도 돼요?|Can I park here?
+집중하다|v|to concentrate|diqqat qilmoq|сосредотачиваться|To focus.|수업에 집중하세요.|Focus on class.
+출국하다|v|to leave the country|mamlakatdan chiqmoq|выезжать из страны|To go abroad.|내일 출국해요.|I leave the country tomorrow.
+케이블카|n|cable car|kanat yoʻli|канатная дорога|A car on a cable.|케이블카를 탔어요.|We rode the cable car.
+활동하다|v|to be active|faoliyat yuritmoq|действовать|To take part actively.|가수로 활동해요.|She works as a singer.
+거짓말쟁이|n|liar|yolgʻonchi|лжец|A person who lies.|그는 거짓말쟁이예요.|He's a liar.
+말다툼하다|v|to quarrel|janjallashmoq|ссориться|To argue.|친구와 말다툼했어요.|I argued with a friend.
+자랑스럽다|a|to be proud|faxrli|гордый|Feeling pride.|아들이 자랑스러워요.|I'm proud of my son.
+강물|n|river water|daryo suvi|речная вода|Water of a river.|강물이 맑아요.|The river water is clear.
+대문|n|front gate|darvoza|ворота|The main gate of a house.|대문을 열었어요.|I opened the gate.
+속도|n|speed|tezlik|скорость|How fast.|속도를 줄이세요.|Slow down.
+손녀|n|granddaughter|nevara qiz|внучка|A child's daughter.|손녀가 귀여워요.|My granddaughter is cute.
+지폐|n|banknote|qogʻoz pul|банкнота|Paper money.|지폐로 냈어요.|I paid with a bill.
+동시에|ad|at the same time|bir vaqtda|одновременно|Simultaneously.|동시에 말했어요.|We spoke at the same time.
+동영상|n|video|video|видео|A moving picture.|동영상을 찍었어요.|I took a video.
+마우스|n|mouse (computer)|sichqoncha|мышь (компьютерная)|A device to move a pointer.|마우스를 클릭하세요.|Click the mouse.
+머릿속|n|in one's head|xayolda|в голове|In the mind.|머릿속이 복잡해요.|My mind is a mess.
+메뉴판|n|menu|menyu|меню|A list of dishes.|메뉴판 좀 주세요.|Can I have a menu?
+빗자루|n|broom|supurgi|метла|A brush for sweeping.|빗자루로 쓸었어요.|I swept with a broom.
+사우나|n|sauna|sauna|сауна|A hot room for sweating.|사우나에 갔어요.|I went to a sauna.
+여행객|n|traveler|sayohatchi|путешественник|A person on a trip.|여행객이 많아요.|There are many travelers.
+이벤트|n|event|tadbir|мероприятие|A special event or promotion.|이벤트에 참여했어요.|I joined the event.
+자꾸만|ad|repeatedly|qayta-qayta|всё время|Again and again.|자꾸만 생각나요.|I keep thinking about it.
+존댓말|n|honorific speech|hurmat shakli|вежливая речь|Polite speech.|존댓말을 쓰세요.|Use polite speech.
+기말고사|n|final exam|yakuniy imtihon|итоговый экзамен|The end-of-term exam.|기말고사가 끝났어요.|Finals are over.
+장바구니|n|shopping basket|xarid savati|корзина для покупок|A bag or basket for shopping.|장바구니를 들고 갔어요.|I took a shopping basket.
+젓가락질|n|using chopsticks|choʻp bilan ovqatlanish|пользование палочками|Handling chopsticks.|젓가락질을 잘해요.|I use chopsticks well.
+금메달|n|gold medal|oltin medal|золотая медаль|First-place medal.|금메달을 땄어요.|She won gold.
+가루|n|powder|kukun|порошок|Fine dry bits.|고춧가루|Red pepper powder
+가스|n|gas|gaz|газ|A gas fuel.|가스 냄새가 나요.|I smell gas.
+간호|n|nursing|hamshiralik|уход за больным|Caring for the sick.|간호사|A nurse
+개월|n|months (counter)|oy|месяцев|Counter for months.|3개월 동안|For three months
+걸레|n|rag|latta|тряпка|A cloth for cleaning.|걸레로 닦았어요.|I wiped it with a rag.
+교장|n|principal|maktab direktori|директор школы|Head of a school.|교장 선생님|The principal
+구석|n|corner|burchak|угол|An inside corner.|방 구석|A corner of the room
+국어|n|Korean language (subject)|ona tili|родной язык|The national language subject.|국어 시간|Korean class
+그녀|pr|she|u (ayol)|она|That woman.|그녀는 학생이에요.|She is a student.
+그들|pr|they|ular|они|Those people.|그들은 친구예요.|They are friends.
+기린|n|giraffe|jirafa|жираф|A tall animal with a long neck.|기린은 목이 길어요.|Giraffes have long necks.
+낙엽|n|fallen leaves|xazon|опавшие листья|Leaves on the ground.|낙엽이 떨어져요.|Leaves are falling.
+날개|n|wing|qanot|крыло|Part used for flying.|새의 날개|A bird's wings
+남성|n|male|erkak|мужчина|A man.|남성 의류|Men's clothing
+낮잠|n|nap|kunduzgi uyqu|дневной сон|A short daytime sleep.|낮잠을 잤어요.|I took a nap.
+너희|pr|you (plural)|sizlar|вы (мн.)|You all (casual).|너희 집|Your house
+노랑|n|yellow|sariq|жёлтый|Yellow color.|노랑 우산|A yellow umbrella
+다만|ad|only, but|faqat|только, однако|However; just.|다만 시간이 없어요.|It's just that I have no time.
+단추|n|button|tugma|пуговица|A clothing fastener.|단추가 떨어졌어요.|A button fell off.
+달러|n|dollar|dollar|доллар|US money.|달러로 바꿨어요.|I exchanged it for dollars.
+담배|n|cigarette|sigaret|сигарета|Tobacco to smoke.|담배를 끊었어요.|I quit smoking.
+둘째|n|second|ikkinchi|второй|Number two.|둘째 딸|Second daughter
+막내|n|youngest child|kenja|младший ребёнок|The last-born.|저는 막내예요.|I'm the youngest.
+만점|n|perfect score|toʻliq ball|высший балл|Full marks.|만점을 받았어요.|I got a perfect score.
+말씀|n|words (honorific)|soʻz (hurmat)|слова (вежл.)|Polite word for speech.|좋은 말씀 감사합니다.|Thank you for your kind words.
+멀미|n|motion sickness|chayqalish kasalligi|укачивание|Feeling sick in a vehicle.|배 멀미|Seasickness
+모임|n|gathering|yigʻin|встреча|A meeting of people.|동창 모임|A class reunion
+목욕|n|bath|choʻmilish|купание|Washing your body.|목욕을 했어요.|I took a bath.
+몸살|n|aches from fatigue|holsizlik|ломота|Body aches from tiredness.|몸살이 났어요.|I'm aching all over.
+문장|n|sentence|gap|предложение|A complete sentence.|문장을 만드세요.|Make a sentence.
+바퀴|n|wheel; lap|gʻildirak; aylana|колесо; круг|A wheel; also a round.|운동장을 한 바퀴 돌았어요.|I ran a lap of the field.
+박수|n|applause|qarsak|аплодисменты|Clapping.|박수를 쳤어요.|We applauded.
+반장|n|class president|sinf sardori|староста|Leader of a class.|반장이 됐어요.|I became class president.
+배추|n|napa cabbage|karam|пекинская капуста|Leafy vegetable for kimchi.|배추김치|Cabbage kimchi
+배탈|n|stomachache|qorin ogʻrigʻi|расстройство желудка|An upset stomach.|배탈이 났어요.|I have an upset stomach.
+버터|n|butter|sariyogʻ|сливочное масло|A dairy spread.|빵에 버터를 발라요.|I spread butter on bread.
+번개|n|lightning|chaqmoq|молния|A flash in a storm.|번개가 쳤어요.|Lightning struck.
+부인|n|wife (polite); denial|xotin (hurmat); inkor|супруга; отрицание|Someone's wife; also denial.|사장님 부인|The boss's wife
+비닐|n|plastic (vinyl)|polietilen|полиэтилен|Thin plastic.|비닐봉지|A plastic bag
+비자|n|visa|viza|виза|Permission to enter a country.|비자를 받았어요.|I got a visa.
+빙수|n|shaved ice|muz desert|пинсу|A shaved-ice dessert.|팥빙수|Red bean shaved ice
+빨대|n|straw|naycha|соломинка|A tube for drinking.|빨대로 마셨어요.|I drank with a straw.
+사고|n|accident; thinking|baxtsiz hodisa; fikrlash|авария; мышление|An accident; also thought.|교통사고|Traffic accident
+산책|n|walk|sayr|прогулка|A leisurely walk.|공원에서 산책해요.|I walk in the park.
+삼월|n|March|mart|март|The third month.|삼월에 봄이 와요.|Spring comes in March.
+삼촌|n|uncle|amaki|дядя|Father's brother.|삼촌 집에 갔어요.|I went to my uncle's.
+세배|n|New Year's bow|Yangi yil taʼzimi|новогодний поклон|A bow to elders on New Year.|세배를 했어요.|I did the New Year's bow.
+세일|n|sale|chegirma|распродажа|A discount sale.|세일 중이에요.|It's on sale.
+소설|n|novel|roman|роман|A long fiction book.|소설을 읽어요.|I read novels.
+속옷|n|underwear|ichki kiyim|нижнее бельё|Clothes worn under.|속옷을 갈아입었어요.|I changed my underwear.
+손톱|n|fingernail|tirnoq|ноготь|A nail on a finger.|손톱을 깎았어요.|I clipped my nails.
+손해|n|loss, damage|zarar|убыток|Harm or loss.|손해를 봤어요.|I suffered a loss.
+슬픔|n|sadness|qaygʻu|печаль|Sorrow.|슬픔을 이겨냈어요.|I overcame my sorrow.
+시월|n|October|oktyabr|октябрь|The tenth month.|시월에 단풍이 들어요.|Leaves turn in October.
+식구|n|family member|oila aʼzosi|член семьи|People living together.|식구가 몇 명이에요?|How many in your family?
+식탁|n|dining table|ovqat stoli|обеденный стол|A table for meals.|식탁에 앉았어요.|I sat at the table.
+신랑|n|groom|kuyov|жених|A man getting married.|신랑 신부|The bride and groom
+신부|n|bride; priest|kelin; ruhoniy|невеста; священник|A bride; also a priest.|신부가 예뻐요.|The bride is beautiful.
+실례|n|rudeness; example|odobsizlik; misol|невежливость; пример|Bad manners; also an actual example.|실례합니다.|Excuse me.
+십대|n|teens|oʻsmirlik|подростковый возраст|Ages 10–19.|십대 청소년|Teenagers
+십만|nu|hundred thousand|yuz ming|сто тысяч|100,000.|십만 원|100,000 won
+쏟다|v|to spill|toʻkmoq|проливать|To pour out by accident.|커피를 쏟았어요.|I spilled coffee.
+아무|pr|anyone, anything|hech kim, har kim|никто, любой|Any person or thing.|아무도 없어요.|There's no one.
+악수|n|handshake|qoʻl berib koʻrishish|рукопожатие|Shaking hands.|악수를 했어요.|We shook hands.
+안개|n|fog|tuman|туман|Clouds near the ground.|안개가 꼈어요.|It's foggy.
+안과|n|ophthalmology|koʻz shifoxonasi|офтальмология|Eye clinic.|안과에 갔어요.|I went to the eye doctor.
+애인|n|lover|sevgilisi|возлюбленный|A boyfriend or girlfriend.|애인이 있어요?|Do you have a partner?
+앨범|n|album|albom|альбом|A photo or music album.|새 앨범|A new album
+약사|n|pharmacist|farmatsevt|фармацевт|A person who gives medicine.|약사에게 물어보세요.|Ask the pharmacist.
+양쪽|n|both sides|ikki tomon|обе стороны|Both.|양쪽 다 좋아요.|Both are good.
+어서|ad|quickly; please|tez; marhamat|скорее; пожалуйста|Hurry; also used to welcome.|어서 오세요.|Welcome.
+여관|n|inn|mehmonxona (kichik)|гостиница|A small hotel.|여관에서 잤어요.|We stayed at an inn.
+열심|n|diligence|gʻayrat|усердие|Hard effort.|열심히 해요.|I work hard.
+영하|n|below zero|noldan past|ниже нуля|Below 0°C.|영하 10도|Minus 10 degrees
+오른|de|right|oʻng|правый|Right side.|오른손|Right hand
+왼손|n|left hand|chap qoʻl|левая рука|The left hand.|왼손잡이|Left-handed
+이발|n|haircut|soch oldirish|стрижка|Cutting hair.|이발소|Barbershop
+일기|n|diary; weather|kundalik; ob-havo|дневник; погода|A daily journal; also weather.|일기를 써요.|I write a diary.
+입술|n|lips|lab|губы|The edges of the mouth.|입술이 말랐어요.|My lips are dry.
+작업|n|work, task|ish|работа|A job being done.|작업 중이에요.|Work in progress.
+잔돈|n|small change|mayda pul|мелочь|Coins.|잔돈 있어요?|Do you have change?
+잠옷|n|pajamas|pijama|пижама|Clothes for sleeping.|잠옷을 입었어요.|I put on pajamas.
+점수|n|score|ball|баллы|Points.|점수가 높아요.|The score is high.
+조개|n|clam|mollyuska|моллюск|A shellfish.|조개를 캤어요.|We dug for clams.
+주먹|n|fist|musht|кулак|A closed hand.|주먹을 쥐었어요.|I made a fist.
+주차|n|parking|toʻxtash|парковка|Leaving a car.|주차 금지|No parking
+지방|n|region; fat|viloyat; yogʻ|регион; жир|An area; also body fat.|지방 도시|A regional city
+참새|n|sparrow|chumchuq|воробей|A small brown bird.|참새가 짹짹거려요.|Sparrows chirp.
+참외|n|Korean melon|koreys qovuni|корейская дыня|A yellow melon.|참외가 달아요.|The melon is sweet.
+창고|n|warehouse|ombor|склад|A storage building.|창고에 넣었어요.|I put it in the warehouse.
+처녀|n|maiden|qiz|девушка|An unmarried young woman.|처녀 시절|Her maiden days
+처럼|pa|like|kabi|как|In the same way as.|꽃처럼 예뻐요.|Pretty like a flower.
+천둥|n|thunder|momaqaldiroq|гром|The sound in a storm.|천둥이 쳐요.|It's thundering.
+첫째|n|first|birinchi|первый|Number one.|첫째 아들|The first son
+체육|n|physical education|jismoniy tarbiya|физкультура|PE.|체육 시간|PE class
+초급|n|beginner level|boshlangʻich daraja|начальный уровень|The first level.|초급 한국어|Beginner Korean
+출근|n|going to work|ishga borish|выход на работу|Arriving at work.|출근 시간|Commute time
+출발|n|departure|joʻnash|отправление|Leaving.|출발 시간|Departure time
+출석|n|attendance|davomat|посещаемость|Being present.|출석을 불렀어요.|The teacher took attendance.
+취직|n|getting a job|ishga joylashish|трудоустройство|Being employed.|취직 준비|Job preparation
+친절|n|kindness|mehribonlik|доброта|Being kind.|친절에 감사해요.|Thank you for your kindness.
+침실|n|bedroom|yotoqxona|спальня|A room for sleeping.|침실이 넓어요.|The bedroom is large.
+커튼|n|curtain|parda|штора|Cloth over windows.|커튼을 쳤어요.|I closed the curtains.
+퇴근|n|leaving work|ishdan ketish|уход с работы|Finishing work.|퇴근 시간|Quitting time
+튀김|n|fried food|qovurilgan taom|темпура|Deep-fried food.|새우튀김|Shrimp tempura
+팔월|n|August|avgust|август|The eighth month.|팔월은 더워요.|August is hot.
+학년|n|grade, year|sinf, kurs|курс, класс|Year in school.|몇 학년이에요?|What year are you in?
+학원|n|private academy|oʻquv markazi|частная школа|A cram school.|영어 학원|English academy
+개구리|n|frog|qurbaqa|лягушка|A small jumping animal.|개구리가 울어요.|Frogs are croaking.
+건너편|n|opposite side|qarama-qarshi tomon|противоположная сторона|Across.|길 건너편|Across the street
+그림자|n|shadow|soya|тень|A dark shape.|그림자가 길어요.|The shadow is long.
+길거리|n|street|koʻcha|улица|The street.|길거리 음식|Street food
+나뭇잎|n|leaf|barg|лист|A tree leaf.|나뭇잎이 떨어져요.|Leaves fall.
+도시락|n|lunch box|tushlik qutisi|ланч-бокс|A packed meal.|도시락을 쌌어요.|I packed a lunch.
+목걸이|n|necklace|marjon|ожерелье|Neck jewelry.|목걸이를 했어요.|I wore a necklace.
+바닷가|n|beach|dengiz boʻyi|берег моря|The seaside.|바닷가에 갔어요.|We went to the beach.
+비타민|n|vitamin|vitamin|витамин|A nutrient.|비타민을 먹어요.|I take vitamins.
+빨갛다|a|to be red|qizil|красный|Red in color.|사과가 빨개요.|The apple is red.
+사다리|n|ladder|narvon|лестница|Steps for climbing.|사다리에 올라갔어요.|I climbed the ladder.
+소나기|n|shower (rain)|jala|ливень|Sudden heavy rain.|소나기가 내렸어요.|A shower came down.
+소시지|n|sausage|kolbasa|колбаса|Processed meat.|소시지를 구웠어요.|I grilled sausages.
+손가방|n|handbag|qoʻl sumka|сумочка|A small bag.|손가방을 들었어요.|She carried a handbag.
+손잡다|v|to hold hands; to cooperate|qoʻl ushlashmoq; hamkorlik qilmoq|держаться за руки; сотрудничать|To hold hands; to join forces.|손잡고 걸었어요.|We walked hand in hand.
+아래쪽|n|lower side|pastki tomon|нижняя сторона|Below.|아래쪽을 보세요.|Look below.
+아마도|ad|probably|ehtimol|наверное|Likely.|아마도 비가 올 거예요.|It'll probably rain.
+아무리|ad|no matter how|qanchalik|как бы ни|However much.|아무리 바빠도 와요.|However busy, come.
+아무런|de|any|hech qanday|никакой|Any (with negative).|아무런 문제 없어요.|No problem at all.
+아버님|n|father (honorific)|ota (hurmat)|отец (вежл.)|A polite word for father.|아버님, 안녕하세요.|Hello, Father.
+양치질|n|brushing teeth|tish yuvish|чистка зубов|Cleaning teeth.|양치질을 했어요.|I brushed my teeth.
+어머님|n|mother (honorific)|ona (hurmat)|мать (вежл.)|A polite word for mother.|어머님께 드려요.|Give it to Mother.
+어젯밤|n|last night|kecha tunda|прошлой ночью|Yesterday night.|어젯밤에 잘 잤어요.|I slept well last night.
+언제나|ad|always|doim|всегда|At all times.|언제나 고마워요.|I'm always grateful.
+엉덩이|n|buttocks|dumba|ягодицы|The bottom.|엉덩이가 아파요.|My bottom hurts.
+옥수수|n|corn|makkajoʻxori|кукуруза|A yellow grain.|옥수수를 쪘어요.|I steamed corn.
+원숭이|n|monkey|maymun|обезьяна|A primate.|원숭이가 바나나를 먹어요.|The monkey eats a banana.
+이대로|ad|as it is|shunday|как есть|Like this.|이대로 두세요.|Leave it like this.
+저렇다|a|to be like that|shunday|такой|Like that.|저런 사람|That kind of person
+조금씩|ad|little by little|asta-sekin|понемногу|Bit by bit.|조금씩 나아져요.|It's getting better bit by bit.
+초콜릿|n|chocolate|shokolad|шоколад|A sweet.|초콜릿을 좋아해요.|I like chocolate.
+테이프|n|tape|lenta|лента|Sticky tape.|테이프로 붙였어요.|I taped it.
+페이지|n|page|sahifa|страница|A side of paper.|10페이지를 펴세요.|Open to page 10.
+한가지|n|one kind; the same|bir xil|одно; одинаковый|One thing; also alike.|한가지 질문|One question

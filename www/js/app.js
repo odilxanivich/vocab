@@ -10,7 +10,7 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const debounce=(f,ms)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>f(...a),ms)}};
 const hap=(s='LIGHT')=>{try{CAP.Haptics&&CAP.Haptics.impact({style:s})}catch{}};
 const SITE='odilxanivichinkorea.com',TG='https://t.me/odilxanivich';
-const POS={n:'noun',v:'verb',a:'adjective',ad:'adverb',pr:'pronoun',nu:'number',de:'determiner',in:'interjection',ex:'expression',id:'idiom',sl:'slang',pa:'particle',co:'conjunction',dn:'dependent noun'};
+const POS={n:'noun',v:'verb',a:'adjective',ad:'adverb',pr:'pronoun',nu:'number',de:'determiner',in:'interjection',ex:'expression',id:'idiom',sl:'slang',pa:'particle',co:'conjunction',dn:'dependent noun',pv:'proverb',di:'dialect'};
 const DAILY=5;
 const DEV=/[?&]dev=1/.test(location.search);       // web preview only: skip the internet lock
 function openLink(url){if(!/^https:\/\//.test(url||''))return;if(NATIVE)location.href=url;else window.open(url,'_blank','noopener')}
@@ -22,8 +22,10 @@ let S=JSON.parse(JSON.stringify(DEF)),INDEX=[],sets=new Map(),deck=[],idx=0,onli
 const save=debounce(()=>V.put('state.json',S).catch(()=>{}),350);
 const savePos=()=>{S.pos[S.filter]=idx;save()};
 const cur=()=>deck[idx];
-const TOTAL=()=>INDEX.reduce((a,s)=>a+s.count,0);
-const knownCount=()=>Object.keys(S.known).length;
+const CORE=()=>INDEX.filter(s=>!s.extra);                  // extra sets (e.g. Native Shibal) stay out of All words + certificate
+const isCore=k=>{const s=INDEX.find(x=>x.id===k.slice(0,k.lastIndexOf('-')));return!s||!s.extra};
+const TOTAL=()=>CORE().reduce((a,s)=>a+s.count,0);
+const knownCount=()=>Object.keys(S.known).filter(isCore).length;
 const today=()=>new Date().toISOString().slice(0,10);
 
 async function loadAll(){                         // sets ship inside the app (www/sets)
@@ -36,6 +38,7 @@ function build(keepKey){
   const f=S.filter,out=[];
   for(const s of INDEX){
     if(f!=='all'&&f!=='fav'&&f!==s.id)continue;
+    if(f==='all'&&s.extra)continue;
     const set=sets.get(s.id);if(!set)continue;
     for(const it of set.items){if(S.known[it.id]||(f==='fav'&&!S.fav[it.id]))continue;out.push({k:it.id,s:set,it})}
   }
@@ -70,7 +73,7 @@ function paintCard(){
 }
 function emptyHTML(){
   if(S.filter==='fav')return`<div class="none"><h2>No saved words</h2><p>Tap the heart under any word to keep it here.</p><button class="btn" data-go="all" style="width:200px">All words</button></div>`;
-  if(knownCount()>=TOTAL()&&INDEX.length>=7)return`<div class="none"><h2>All ${fmt(TOTAL())} words</h2><p>You finished every set. Your certificate is ready.</p><button class="btn pri" data-go="cert" style="width:240px">See certificate</button></div>`;
+  if(knownCount()>=TOTAL()&&CORE().length>=7)return`<div class="none"><h2>All ${fmt(TOTAL())} words</h2><p>You finished every set. Your certificate is ready.</p><button class="btn pri" data-go="cert" style="width:240px">See certificate</button></div>`;
   return`<div class="none"><h2>${esc(filterName())} is done</h2><p>Every word in this set is learned. Keep going with the rest.</p><button class="btn pri" data-go="all" style="width:240px">All words</button></div>`;
 }
 function paintActs(){const d=cur(),on=!!(d&&S.fav[d.k]);$('#aFav').classList.toggle('on',on);$('#aFav span').textContent=on?'Saved':'Save'}
@@ -149,7 +152,7 @@ $('#aKnow').onclick=async()=>{
 const MILES=[100,500,1000,2000,4000,6000,8000,10000,12000];
 function checkMile(){
   const n=knownCount();
-  if(n>=TOTAL()&&TOTAL()&&INDEX.length>=7){if(!S.cert)makeCert().then(()=>{$('#toast').classList.remove('show');setTimeout(pageCert,500)});return}
+  if(n>=TOTAL()&&TOTAL()&&CORE().length>=7){if(!S.cert)makeCert().then(()=>{$('#toast').classList.remove('show');setTimeout(pageCert,500)});return}
   const m=MILES.filter(x=>x<=n).pop();if(m&&m>(S.mile||0)){S.mile=m;save();setTimeout(()=>showMile(m),450)}
 }
 function showMile(n){
@@ -217,7 +220,7 @@ if(CAP.App)CAP.App.addListener('backButton',()=>{
 /* left: sets */
 function leftIn(id){let n=0;const s=sets.get(id);if(s)for(const it of s.items)if(!S.known[it.id])n++;return n}
 function openDrawer(){
-  const all=INDEX.reduce((a,s)=>a+leftIn(s.id),0),fav=Object.keys(S.fav).filter(k=>!S.known[k]).length;
+  const all=CORE().reduce((a,s)=>a+leftIn(s.id),0),fav=Object.keys(S.fav).filter(k=>!S.known[k]).length;
   const item=(id,t,n,sub)=>`<button class="dr${S.filter===id?' on':''}" data-f="${esc(id)}"><span><b>${esc(t)}</b>${sub?`<small>${esc(sub)}</small>`:''}</span><em>${fmt(n)}</em></button>`;
   L.drawer.innerHTML=`<div class="dh"><small>Korean</small><h2>Sets</h2></div>`+item('all','All words',all)+item('fav','Saved',fav)+'<div class="dsep"></div>'+
     INDEX.map(s=>{const left=leftIn(s.id);return item(s.id,s.title,left,left?`${fmt(s.count-left)} of ${fmt(s.count)} known`:'Finished')}).join('')+
@@ -326,7 +329,7 @@ function onboarding(){
 let lockedOnce=false;
 async function netState(){
   if(DEV)return false;
-    if(CAP.Network){try{const s=await CAP.Network.getStatus();return s.connected===true}catch{}}
+  if(CAP.Network){try{const s=await CAP.Network.getStatus();return s.connected===true}catch{}}
   return NATIVE?false:navigator.onLine;            // never lock a phone just because the check failed
 }
 async function checkNet(){

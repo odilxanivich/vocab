@@ -1057,3 +1057,4 @@
 잠시만|ex|just a moment|bir daqiqa|секундочку|Wait a moment.|잠시만요!|Just a moment!
 공부|n|study|oʻqish|учёба|Learning at school or alone.|공부가 재미있어요.|Studying is fun.
 다른 나라|n|another country|boshqa davlat|другая страна|A foreign country.|다른 나라에 가 보고 싶어요.|I want to visit other countries.
+손가락|n|finger|barmoq|палец|Part of the hand.|손가락을 다쳤어요.|I hurt my finger.
