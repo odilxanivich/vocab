@@ -4,6 +4,7 @@
 #   ./install.sh admin    admin panel  → http://localhost:4321  (app preview: /app/)
 #   ./install.sh apk      build debug APK + install on USB phone
 #   ./install.sh release  signed APK → GitHub Releases → landing page (1.1 → 2.1 → 3.1 …)
+#   ./install.sh build    rebuild word sets from content/*.txt
 #   ./install.sh config   regenerate www/js/config.js + capacitor.config.json from .env
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -16,7 +17,7 @@ need_node(){
 }
 
 env_file(){
-  [ -f .env ] || { cp .env.example .env; warn ".env created — fill SUPABASE_URL / SUPABASE_PUBLISHABLE_KEY / SUPABASE_SECRET_KEY"; }
+  [ -f .env ] || { cp .env.example .env; ok ".env created"; }
   # GITHUB_RAW empty → derive from git remote
   if ! grep -qE '^GITHUB_RAW=.+' .env; then
     url="$(git remote get-url origin 2>/dev/null || true)"
@@ -48,6 +49,8 @@ fonts(){
   [ -n "$p" ] && cp "$p" www/fonts/PretendardVariable.woff2 && ok "font: Pretendard (Hangul + Latin)" || warn "Pretendard not found"
   [ -n "$i" ] && cp "$i" www/fonts/inter-cyrillic.woff2 && ok "font: Inter (Cyrillic)" || warn "Inter not found"
 }
+
+build(){ command -v python3 >/dev/null || die "python3 required"; python3 content/build.py; ok "word sets → www/sets"; }
 
 android_ready(){ [ -n "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}" ] || [ -d "$HOME/Android/Sdk" ]; }
 
@@ -101,12 +104,13 @@ case "${1:-setup}" in
   setup)
     need_node; env_file
     npm install --no-audit --no-fund
-    fonts; config; node admin/server.js --index; android
+    fonts; config; build; android
     echo; ok "Done."
     echo "  Admin + web preview : ./install.sh admin   → http://localhost:4321"
     echo "  APK                 : ./install.sh apk"
     ;;
-  admin)  need_node; env_file; config; exec node admin/server.js ;;
+  admin)  need_node; env_file; config; build; exec node admin/server.js ;;
+  build)  build ;;
   config) need_node; env_file; config ;;
   apk)
     need_node; env_file; config
@@ -114,7 +118,7 @@ case "${1:-setup}" in
     command -v java >/dev/null || die "JDK 17 required: sudo apt install openjdk-17-jdk"
     [ -d node_modules ] || npm install --no-audit --no-fund
     [ -f www/fonts/PretendardVariable.woff2 ] || fonts
-    android
+    build; android
     (cd android && ./gradlew assembleDebug)
     APK=android/app/build/outputs/apk/debug/app-debug.apk
     cp "$APK" ./vocab-debug.apk; ok "APK: ./vocab-debug.apk"
@@ -147,7 +151,7 @@ case "${1:-setup}" in
     git rev-parse -q --verify "refs/tags/v$VER" >/dev/null && die "v$VER already exists"
     echo "Releasing Vocab $VER (previous: ${PREV:-none})"
     read -rp "What's new (separate items with ;): " NOTES
-    android
+    build; android
     sed -i -E "s/versionCode [0-9]+/versionCode $CODE/; s/versionName \"[^\"]*\"/versionName \"$VER\"/" android/app/build.gradle
     npx cap build android --keystorepath "$PWD/$KS" --keystorepass "$KP" --keystorealias vocab --keystorealiaspass "$KP" --androidreleasetype APK
     APK="$(ls -t android/app/build/outputs/apk/release/*.apk 2>/dev/null | grep -v unsigned | head -1)"
@@ -166,5 +170,5 @@ case "${1:-setup}" in
     ok "Vocab $VER released · SHA-256 $SHA"
     echo "  Page updates in ~1 min. If an old debug build is on your phone, uninstall it once (different signature)."
     ;;
-  *) die "Unknown command: $1  (setup | admin | apk | release | config)" ;;
+  *) die "Unknown command: $1  (setup | admin | build | apk | release | config)" ;;
 esac

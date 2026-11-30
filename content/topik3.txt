@@ -1,0 +1,1745 @@
+철로|n|railroad track|temir yoʻl izi|железнодорожные пути|The metal rails that trains run on.|철로 옆으로 걸으면 위험해요.|Walking next to the railroad tracks is dangerous.
+얹다|v|to put on top|ustiga qoʻymoq|класть сверху|To place something on top of something else.|가방을 선반 위에 얹었어요.|I put the bag on the shelf.
+대걸레|n|mop|shvabra|швабра|A long stick with cloth at the end for cleaning floors.|대걸레로 바닥을 닦았어요.|I mopped the floor.
+조명|n|lighting|yoritish|освещение|The lights used to make a place bright.|이 식당은 조명이 예뻐요.|This restaurant has nice lighting.
+점검하다|v|to inspect, check|tekshirmoq|проверять, осматривать|To look at something carefully to see if it works.|매달 엘리베이터를 점검해요.|They inspect the elevator every month.
+탑승하다|v|to board|chiqmoq (samolyot, kemaga)|садиться (на борт)|To get on a plane, ship or train.|승객들이 비행기에 탑승했어요.|The passengers boarded the plane.
+퇴장하다|v|to exit, leave (a venue)|chiqib ketmoq|покидать (зал)|To leave a stage, room or event.|공연이 끝나고 관객이 퇴장했어요.|The audience left after the show.
+단골|n|regular (customer)|doimiy mijoz|постоянный клиент|A person who often goes to the same shop.|저는 이 빵집 단골이에요.|I'm a regular at this bakery.
+식료품|n|groceries|oziq-ovqat mahsulotlari|продукты питания|Food and things bought for the kitchen.|마트에서 식료품을 샀어요.|I bought groceries at the supermarket.
+분류하다|v|to sort, classify|saralamoq, tasniflamoq|сортировать|To put things into groups by type.|쓰레기를 종류별로 분류하세요.|Sort the trash by type.
+보도|n|sidewalk; news report|trotuar; xabar|тротуар; репортаж|A walkway; the same word also means a news report.|보도에 자전거를 세우지 마세요.|Don't park bicycles on the sidewalk.
+제거하다|v|to remove|olib tashlamoq|удалять|To take something away completely.|얼룩을 깨끗하게 제거했어요.|I removed the stain completely.
+창턱|n|windowsill|deraza tokchasi|подоконник|The flat shelf at the bottom of a window.|창턱에 화분을 놓았어요.|I put a plant pot on the windowsill.
+설치하다|v|to install|oʻrnatmoq|устанавливать|To put equipment in place so it can be used.|에어컨을 새로 설치했어요.|We installed a new air conditioner.
+양동이|n|bucket|chelak|ведро|An open container with a handle for carrying water.|양동이에 물을 담았어요.|I filled the bucket with water.
+공구|n|tool|asbob|инструмент|An instrument used for repairing or building.|공구로 의자를 고쳤어요.|I fixed the chair with tools.
+고정하다|v|to fix in place|mahkamlamoq|закреплять|To attach something so it does not move.|선반을 벽에 고정했어요.|I fixed the shelf to the wall.
+줄짓다|v|to stand in a line|qator boʻlib turmoq|выстраиваться в ряд|To form a line one after another.|사람들이 줄지어 기다려요.|People are waiting in a line.
+진행|n|progress, proceeding|olib borish, jarayon|ход, проведение|The act of moving forward with something.|회의가 진행 중이에요.|The meeting is in progress.
+출처|n|source|manba|источник|Where information comes from.|자료의 출처를 쓰세요.|Write the source of the data.
+근원|n|origin, root|ildiz, manba|источник, корень|The place or thing something starts from.|문제의 근원을 찾아야 해요.|We need to find the root of the problem.
+직접적|n|direct|bevosita|прямой|Without anything between.|직접적인 영향을 받았어요.|It was directly affected.
+원래|ad|originally|asli, aslida|изначально|At first; before changes.|원래 계획은 달랐어요.|The original plan was different.
+출신|n|origin, background|kelib chiqish|происхождение|The place or school a person comes from.|그는 서울 출신이에요.|He is from Seoul.
+거절하다|v|to refuse, reject|rad etmoq|отказывать|To say no to an offer or request.|부탁을 거절했어요.|I turned down the request.
+거부하다|v|to refuse|rad etmoq|отвергать|To strongly refuse to accept.|그는 사과를 거부했어요.|He refused to apologize.
+반영하다|v|to reflect|aks ettirmoq|отражать|To show or include something in a result.|의견을 반영해서 바꿨어요.|We changed it to reflect the opinions.
+나타내다|v|to show, express|koʻrsatmoq, ifodalamoq|показывать, выражать|To make something seen or known.|이 색은 기쁨을 나타내요.|This color expresses joy.
+참고|n|reference|maʼlumot uchun, maslahat|справка|Something used for help or information.|참고로 말씀드릴게요.|I'll tell you for your reference.
+접속하다|v|to access, connect|ulanmoq|подключаться|To connect to a website or network.|사이트에 접속이 안 돼요.|I can't access the site.
+연체료|n|late fee|kechikish jarimasi|пеня|Money paid for returning or paying late.|책을 늦게 내서 연체료를 냈어요.|I paid a late fee for returning the book late.
+금지하다|v|to forbid|taqiqlamoq|запрещать|To not allow something.|여기서는 흡연을 금지해요.|Smoking is forbidden here.
+획득하다|v|to obtain, win|qoʻlga kiritmoq|получать, добывать|To get something through effort.|금메달을 획득했어요.|She won a gold medal.
+철사|n|wire|sim|проволока|A thin piece of metal like a string.|철사로 묶었어요.|I tied it with wire.
+일련|n|a series|bir qator|ряд, серия|Things that happen one after another.|일련의 사건이 있었어요.|There was a series of incidents.
+영구적|n|permanent|doimiy|постоянный|Lasting forever.|영구적인 해결책이 필요해요.|We need a permanent solution.
+인쇄|n|printing|bosma, chop etish|печать|Producing text or pictures on paper.|문서를 인쇄해 주세요.|Please print the document.
+소유하다|v|to own|egalik qilmoq|владеть|To have something as your property.|그는 집을 두 채 소유하고 있어요.|He owns two houses.
+연장하다|v|to extend|uzaytirmoq|продлевать|To make something last longer.|비자를 연장했어요.|I extended my visa.
+재개하다|v|to resume|qayta boshlamoq|возобновлять|To start again after a stop.|공사를 다음 주에 재개해요.|Construction resumes next week.
+제약|n|restriction|cheklov|ограничение|A limit on what you can do.|시간 제약이 있어요.|There is a time limit.
+규제|n|regulation|tartibga solish, cheklov|регулирование|Rules that control something.|정부가 규제를 강화했어요.|The government tightened regulations.
+연체되다|v|to be overdue|kechiktirilmoq|быть просроченным|To be late in paying or returning.|월세가 두 달 연체됐어요.|The rent is two months overdue.
+기한|n|deadline, time limit|muddat|срок|The time by which something must be done.|기한 안에 내야 해요.|You must submit it by the deadline.
+보호|n|protection|himoya|защита|Keeping something safe.|자연 보호가 중요해요.|Protecting nature is important.
+관리|n|management, upkeep|boshqaruv, parvarish|управление, уход|Taking care of something so it stays good.|건강 관리를 잘하세요.|Take good care of your health.
+유지|n|maintenance|saqlash|поддержание|Keeping something in the same state.|건물 유지 비용이 많이 들어요.|Building maintenance costs a lot.
+귀중하다|a|to be valuable|qimmatli boʻlmoq|ценный|Worth a lot.|귀중한 시간을 내 주셔서 감사해요.|Thank you for your valuable time.
+휴관|n|closure (of a facility)|yopiq kun (muassasa)|выходной (учреждения)|A day when a museum or library is closed.|박물관은 월요일에 휴관이에요.|The museum is closed on Mondays.
+수용하다|v|to accommodate, accept|sigʻdirmoq, qabul qilmoq|вмещать, принимать|To have room for, or to accept.|이 강당은 500명을 수용할 수 있어요.|This hall can hold 500 people.
+설치|n|installation|oʻrnatish|установка|Putting equipment in place.|설치는 무료예요.|Installation is free.
+투입구|n|slot, inlet|tushirish teshigi|щель, приёмник|An opening where you put coins or cards.|동전을 투입구에 넣으세요.|Put the coin in the slot.
+부착되다|v|to be attached|biriktirilmoq|прикрепляться|To be fixed onto something.|라벨이 상자에 부착돼 있어요.|A label is attached to the box.
+권유|n|recommendation, urging|taklif, undash|рекомендация, уговор|Advising someone to do something.|친구의 권유로 운동을 시작했어요.|I started exercising at a friend's suggestion.
+현대|n|modern times|zamonaviy davr|современность|The present age.|현대 미술을 좋아해요.|I like modern art.
+비평가|n|critic|tanqidchi|критик|A person who judges films, books or art.|비평가들이 그 영화를 칭찬했어요.|Critics praised that film.
+기금|n|fund|jamgʻarma|фонд|Money collected for a purpose.|장학 기금을 만들었어요.|They set up a scholarship fund.
+중개인|n|broker, agent|vositachi, dallol|посредник, агент|A person who helps people buy or sell.|부동산 중개인과 집을 봤어요.|I looked at houses with a real estate agent.
+졸업장|n|diploma|diplom|диплом|A paper showing you finished school.|졸업장을 받았어요.|I received my diploma.
+적합하다|a|to be suitable|mos boʻlmoq|подходящий|Right for a purpose.|이 일에 적합한 사람을 찾고 있어요.|We're looking for the right person for this job.
+기재하다|v|to write down, list|qayd etmoq|вписывать, указывать|To write information in a document.|주소를 정확히 기재하세요.|Write your address correctly.
+이전하다|v|to relocate|koʻchirmoq|переезжать, переносить|To move a company or office to a new place.|회사가 부산으로 이전했어요.|The company relocated to Busan.
+지점|n|branch (office)|filial|филиал|One office of a company in another place.|은행 지점이 가까워요.|The bank branch is close.
+유망하다|a|to be promising|istiqbolli boʻlmoq|перспективный|Likely to be successful.|그는 유망한 선수예요.|He is a promising athlete.
+지원자|n|applicant|nomzod, ariza beruvchi|кандидат, соискатель|A person who applies for a job or school.|지원자가 100명이 넘어요.|There are over 100 applicants.
+개인적|n|personal|shaxsiy|личный|Relating to one person.|개인적인 질문을 해도 돼요?|May I ask a personal question?
+확신|n|certainty|ishonch|уверенность|A strong feeling that something is true.|성공할 거라고 확신해요.|I'm sure we'll succeed.
+담당하다|v|to be in charge of|masʼul boʻlmoq|отвечать за|To have responsibility for something.|저는 홍보를 담당하고 있어요.|I'm in charge of publicity.
+다루다|v|to handle, deal with|muomala qilmoq|обращаться, иметь дело|To use, manage or treat something.|이 기계는 조심해서 다루세요.|Handle this machine with care.
+조각품|n|sculpture|haykal|скульптура|A piece of art made by carving or shaping.|공원에 조각품이 많아요.|There are many sculptures in the park.
+전시하다|v|to exhibit|namoyish qilmoq|выставлять|To show things for people to see.|박물관에서 옛날 그림을 전시해요.|The museum is exhibiting old paintings.
+조립하다|v|to assemble|yigʻmoq (qismlardan)|собирать|To put parts together to make something.|책상을 직접 조립했어요.|I assembled the desk myself.
+훑어보다|v|to skim, browse|koʻz yugurtirmoq|просматривать|To look through something quickly.|신문을 훑어봤어요.|I skimmed the newspaper.
+거닐다|v|to stroll|sayr qilmoq|прогуливаться|To walk slowly for pleasure.|바닷가를 거닐었어요.|We strolled along the beach.
+상세하다|a|to be detailed|batafsil boʻlmoq|подробный|Including many small facts.|상세한 정보는 홈페이지를 보세요.|See the website for detailed information.
+마감|n|deadline, closing|muddat tugashi|окончание приёма, дедлайн|The final time for something.|신청 마감은 금요일이에요.|The application deadline is Friday.
+제출|n|submission|topshirish|подача, сдача|Handing in a document or work.|과제 제출은 내일까지예요.|Assignments are due by tomorrow.
+청구서|n|bill, invoice|hisob-varaq|счёт|A paper showing how much you must pay.|전기 요금 청구서가 왔어요.|The electricity bill arrived.
+배포하다|v|to distribute|tarqatmoq|распространять|To give things out to many people.|안내서를 배포했어요.|They handed out guidebooks.
+부동산|n|real estate|koʻchmas mulk|недвижимость|Land and buildings.|부동산에서 집을 구했어요.|I found a house through a real estate agency.
+상업|n|commerce|tijorat|торговля|Buying and selling goods.|이 지역은 상업 지역이에요.|This area is a commercial district.
+회계사|n|accountant|buxgalter|бухгалтер|A person who manages financial records.|형은 회계사예요.|My older brother is an accountant.
+학사|n|bachelor's degree|bakalavr|бакалавр|A first university degree.|학사 학위를 받았어요.|I received a bachelor's degree.
+회계학|n|accounting (study)|buxgalteriya hisobi (fan)|бухучёт (наука)|The study of financial records.|대학에서 회계학을 공부해요.|I study accounting at university.
+부담|n|burden|yuk, ogʻirlik|бремя, нагрузка|Something heavy to carry or pay.|학비가 부담이 돼요.|Tuition is a burden.
+압박|n|pressure|bosim|давление|A force or stress pushing on someone.|시험 압박이 커요.|The exam pressure is high.
+해양|n|ocean, marine|okean, dengiz|океан, морской|The sea, especially large areas of it.|해양 생물을 보호해야 해요.|We must protect marine life.
+생태계|n|ecosystem|ekotizim|экосистема|All living things in an area and their environment.|쓰레기가 생태계를 파괴해요.|Trash destroys the ecosystem.
+가까스로|ad|barely, narrowly|zoʻrgʻa|едва, с трудом|With great difficulty.|가까스로 기차를 탔어요.|I barely caught the train.
+주장하다|v|to claim, insist|daʼvo qilmoq|утверждать, настаивать|To say firmly that something is true.|그는 자기가 옳다고 주장해요.|He insists he is right.
+선거|n|election|saylov|выборы|Choosing leaders by voting.|다음 달에 선거가 있어요.|There is an election next month.
+경비|n|expenses; security guard|xarajat; qorovul|расходы; охранник|Money spent; also a guard.|여행 경비가 많이 들었어요.|The trip expenses were high.
+계정|n|account (online)|akkaunt, hisob|аккаунт|A user's record on a website or bank.|새 계정을 만들었어요.|I created a new account.
+해당하다|v|to correspond to, apply|tegishli boʻlmoq|соответствовать|To match or belong to a category.|해당하는 곳에 표시하세요.|Mark where it applies.
+참고하다|v|to refer to|maʼlumot uchun foydalanmoq|ссылаться, учитывать|To use something for information.|이 자료를 참고하세요.|Refer to this material.
+환급하다|v|to refund|qaytarib bermoq (pul)|возвращать (деньги)|To give money back.|세금을 환급해 줘요.|They refund the tax.
+잠재적|n|potential|salohiyatli|потенциальный|Possible in the future.|잠재적인 고객이 많아요.|There are many potential customers.
+명시하다|v|to state clearly|aniq koʻrsatmoq|чётко указывать|To write something clearly.|계약서에 가격을 명시했어요.|The price is stated in the contract.
+소매점|n|retail store|chakana savdo doʻkoni|розничный магазин|A shop that sells to the public.|이 제품은 소매점에서 살 수 있어요.|You can buy this product at retail stores.
+표적|n|target|nishon|мишень, цель|Something aimed at.|노인들이 사기의 표적이 돼요.|The elderly become targets of fraud.
+절도|n|theft|oʻgʻirlik|кража|The crime of stealing.|절도 사건이 늘었어요.|Theft cases have increased.
+도둑질|n|stealing|oʻgʻirlik|воровство|The act of stealing.|도둑질은 나쁜 일이에요.|Stealing is wrong.
+위협|n|threat|tahdid|угроза|Something that may cause harm.|환경 오염은 큰 위협이에요.|Pollution is a big threat.
+승인되다|v|to be approved|tasdiqlanmoq|быть одобренным|To be officially accepted.|신청이 승인됐어요.|The application was approved.
+공격|n|attack|hujum|нападение, атака|An act of trying to hurt or damage.|해킹 공격을 받았어요.|We were hacked.
+암호화|n|encryption|shifrlash|шифрование|Changing data into a secret code.|정보는 암호화해서 보내요.|Information is sent encrypted.
+예방|n|prevention|oldini olish|профилактика|Stopping something bad before it happens.|감기 예방을 위해 손을 씻어요.|I wash my hands to prevent colds.
+저지하다|v|to stop, block|toʻxtatmoq|препятствовать|To stop someone from doing something.|경찰이 시위대를 저지했어요.|The police stopped the protesters.
+신중하다|a|to be careful, prudent|ehtiyotkor boʻlmoq|осторожный, вдумчивый|Thinking carefully before acting.|중요한 결정은 신중하게 하세요.|Make important decisions carefully.
+드러내다|v|to reveal|oshkor qilmoq|раскрывать|To let something hidden be seen.|그는 감정을 잘 드러내지 않아요.|He doesn't show his feelings much.
+기여하다|v|to contribute|hissa qoʻshmoq|вносить вклад|To help make something happen.|사회 발전에 기여하고 싶어요.|I want to contribute to society.
+부정적|n|negative|salbiy|отрицательный|Bad or not hopeful.|부정적인 생각을 버리세요.|Let go of negative thoughts.
+화합|n|harmony|ahillik|согласие|Living or working together peacefully.|팀의 화합이 중요해요.|Team harmony is important.
+배제되다|v|to be excluded|chetlatilmoq|исключаться|To be left out.|그 의견은 회의에서 배제됐어요.|That opinion was excluded from the meeting.
+마음가짐|n|attitude, mindset|ruhiy holat, munosabat|настрой|The way you think about something.|새로운 마음가짐으로 시작해요.|I'm starting with a new mindset.
+발전시키다|v|to develop|rivojlantirmoq|развивать|To make something grow or improve.|기술을 발전시켜야 해요.|We must develop the technology.
+신뢰하다|v|to trust|ishonmoq|доверять|To believe someone is honest.|저는 그 사람을 신뢰해요.|I trust that person.
+상사|n|boss, superior|boshliq|начальник|A person above you at work.|상사에게 보고했어요.|I reported to my boss.
+정책|n|policy|siyosat|политика|A plan of action by a government or company.|정부가 새 정책을 발표했어요.|The government announced a new policy.
+상기시키다|v|to remind|eslatmoq|напоминать|To make someone remember.|약속을 상기시켜 줘서 고마워요.|Thanks for reminding me of the appointment.
+개장|n|opening (of a venue)|ochilish|открытие|The first opening of a place.|수영장이 다음 주에 개장해요.|The pool opens next week.
+개점|n|store opening|doʻkon ochilishi|открытие магазина|The opening of a new shop.|개점 기념 할인을 해요.|They have an opening sale.
+편의 시설|n|amenities|qulayliklar|удобства|Facilities that make life easier.|호텔에 편의 시설이 많아요.|The hotel has many amenities.
+감독하다|v|to supervise, direct|nazorat qilmoq; rejissyorlik qilmoq|руководить, режиссировать|To watch over work; also to direct a film.|공사를 감독했어요.|I supervised the construction.
+제시하다|v|to present, propose|taqdim etmoq|предъявлять, предлагать|To show or offer something.|좋은 해결책을 제시했어요.|He proposed a good solution.
+유입|n|influx|oqib kelish|приток|A large arrival of people or things.|관광객 유입이 늘었어요.|The influx of tourists increased.
+경영자|n|executive, business owner|rahbar, boshqaruvchi|руководитель|A person who runs a company.|그는 젊은 경영자예요.|He is a young executive.
+예방책|n|preventive measure|oldini olish chorasi|меры предосторожности|Something done to prevent a problem.|예방책을 세워야 해요.|We need preventive measures.
+도용|n|theft (of identity, ideas)|oʻgʻirlash (maʼlumot)|кража (данных, идей)|Using someone else's things without permission.|개인 정보 도용을 조심하세요.|Beware of identity theft.
+감염|n|infection|yuqtirish, infeksiya|заражение|Getting a disease from germs.|감염을 막으려고 마스크를 써요.|I wear a mask to prevent infection.
+손상|n|damage|zarar, shikast|повреждение|Harm done to something.|비 때문에 손상이 생겼어요.|There was damage from the rain.
+확신하다|v|to be sure|ishonch hosil qilmoq|быть уверенным|To believe something completely.|그가 올 거라고 확신해요.|I'm sure he'll come.
+불법|n|illegality|noqonuniylik|незаконность|Being against the law.|불법 주차는 안 돼요.|Illegal parking is not allowed.
+고려하다|v|to consider|eʼtiborga olmoq|учитывать|To think about something before deciding.|가격을 고려해서 골랐어요.|I chose it considering the price.
+원격|n|remote|masofaviy|дистанционный|From a distance.|원격 수업을 들었어요.|I took a remote class.
+생산성|n|productivity|unumdorlik|производительность|How much work is done in a time.|생산성을 높여야 해요.|We need to raise productivity.
+통근하다|v|to commute|ishga qatnamoq|ездить на работу|To travel to and from work.|매일 지하철로 통근해요.|I commute by subway every day.
+재택근무|n|working from home|uydan ishlash|удалённая работа|Doing your job at home.|요즘 재택근무를 해요.|I'm working from home these days.
+표준|n|standard|standart|стандарт|A usual level used for comparison.|표준 크기예요.|It's the standard size.
+식별하다|v|to identify|aniqlamoq, farqlamoq|опознавать|To recognize and tell apart.|얼굴로 사람을 식별해요.|It identifies people by their face.
+외화|n|foreign currency|chet el valyutasi|иностранная валюта|Money of another country.|공항에서 외화를 바꿨어요.|I exchanged foreign currency at the airport.
+최초|n|the first (ever)|eng birinchi|первый (впервые)|The very first one.|한국 최초의 여성 대통령이에요.|She is Korea's first female president.
+견적|n|estimate, quote|narx hisob-kitobi|смета|An estimated price for work.|수리 견적을 받았어요.|I got a repair quote.
+보증|n|guarantee, warranty|kafolat|гарантия|A promise that something will work.|이 제품은 1년 보증이에요.|This product has a one-year warranty.
+출력|n|printout, output|chop etish, chiqish|распечатка, вывод|Printing; also what a machine produces.|문서를 출력해 주세요.|Please print the document.
+확언하다|v|to affirm|qatʼiy aytmoq|утверждать|To say firmly that something is true.|그는 약속을 지키겠다고 확언했어요.|He affirmed that he would keep his promise.
+정확성|n|accuracy|aniqlik|точность|Being exactly correct.|이 시계는 정확성이 높아요.|This watch is highly accurate.
+착수하다|v|to start, undertake|kirishmoq|приступать|To begin a big task.|새 프로젝트에 착수했어요.|We started a new project.
+입증하다|v|to prove|isbotlamoq|доказывать|To show that something is true.|실력을 입증했어요.|She proved her ability.
+조명 기구|n|light fixture|yoritish moslamasi|осветительный прибор|A lamp or device that gives light.|천장에 조명 기구를 달았어요.|We hung a light fixture on the ceiling.
+단골손님|n|regular customer|doimiy mijoz|постоянный посетитель|A customer who often visits the same place.|그분은 우리 가게 단골손님이에요.|He is a regular at our shop.
+상호|n|mutual; business name|oʻzaro; firma nomi|взаимный; название фирмы|Done by both sides; also a shop's name.|상호 협력이 필요해요.|Mutual cooperation is needed.
+모금|n|fundraising|xayriya yigʻish|сбор средств|Collecting money for a cause.|학생들이 모금 활동을 했어요.|Students did fundraising.
+지점장|n|branch manager|filial rahbari|управляющий филиалом|The head of a company branch.|지점장님과 면담했어요.|I met with the branch manager.
+과세|n|taxation|soliq solish|налогообложение|Putting a tax on something.|이 상품은 과세 대상이에요.|This item is taxable.
+수납|n|storage; receipt of payment|saqlash; toʻlov qabul qilish|хранение; приём оплаты|Putting things away; also receiving payment.|수납 공간이 넓어요.|There's plenty of storage space.
+생산|n|production|ishlab chiqarish|производство|Making goods.|공장에서 생산을 늘렸어요.|The factory increased production.
+능력|n|ability|qobiliyat|способность|The power or skill to do something.|그는 능력이 뛰어나요.|He is very capable.
+상당히|ad|considerably|ancha|значительно|Quite a lot.|가격이 상당히 올랐어요.|Prices went up considerably.
+노동력|n|labor force|ishchi kuchi|рабочая сила|The workers available.|노동력이 부족해요.|There's a labor shortage.
+청량음료|n|soft drink|salqin ichimlik|прохладительный напиток|A cold, sweet, non-alcoholic drink.|청량음료를 너무 많이 마시지 마세요.|Don't drink too many soft drinks.
+미치다|v|to reach, affect; to go crazy|taʼsir qilmoq; aqldan ozmoq|влиять; сходить с ума|To have an effect on; also to go mad.|날씨가 기분에 영향을 미쳐요.|Weather affects mood.
+탄산음료|n|carbonated drink|gazli ichimlik|газированный напиток|A drink with bubbles.|탄산음료는 이에 안 좋아요.|Fizzy drinks are bad for teeth.
+분리|n|separation|ajratish|разделение|Dividing something into parts.|쓰레기 분리 배출을 해요.|We separate the trash.
+떼다|v|to detach, take off|koʻchirib olmoq|отрывать, снимать|To remove something attached.|벽에서 포스터를 뗐어요.|I took the poster off the wall.
+적재|n|loading|yuklash|погрузка|Putting goods onto a vehicle.|트럭에 짐을 적재했어요.|We loaded cargo onto the truck.
+사항|n|matters, details|bandlar, masalalar|пункты, вопросы|Items or points to note.|주의 사항을 읽어 주세요.|Please read the precautions.
+너비|n|width|kenglik|ширина|How wide something is.|책상의 너비를 쟀어요.|I measured the width of the desk.
+식단|n|diet, menu|ovqatlanish rejasi|рацион, меню|A plan of meals.|건강한 식단을 짰어요.|I planned a healthy diet.
+저장|n|saving, storing|saqlash (fayl, zaxira)|сохранение|Keeping data or goods for later.|파일을 저장하세요.|Save the file.
+소모하다|v|to consume, use up|sarflamoq|расходовать|To use something until it is gone.|에너지를 많이 소모했어요.|I used up a lot of energy.
+재사용|n|reuse|qayta foydalanish|повторное использование|Using something again.|병은 재사용할 수 있어요.|Bottles can be reused.
+인수하다|v|to take over, acquire|sotib olmoq, qabul qilib olmoq|приобретать, принимать|To take control of a company or goods.|큰 회사가 작은 회사를 인수했어요.|A big company acquired a small one.
+가전제품|n|home appliances|maishiy texnika|бытовая техника|Electric machines used at home.|가전제품을 할인해요.|Home appliances are on sale.
+제조업체|n|manufacturer|ishlab chiqaruvchi|производитель|A company that makes products.|자동차 제조업체에서 일해요.|I work at a car manufacturer.
+증거|n|evidence|dalil|доказательство|Something that shows what is true.|증거가 없어요.|There's no evidence.
+전념|n|devotion, concentration|butunlay berilish|полная отдача|Giving all your attention to one thing.|공부에 전념하고 있어요.|I'm devoting myself to studying.
+헌신|n|dedication|fidoyilik|преданность|Giving yourself fully for others.|어머니의 헌신에 감사해요.|I'm grateful for my mother's devotion.
+존재감|n|presence|borligi sezilishi|присутствие|How much someone is noticed.|그 배우는 존재감이 커요.|That actor has a strong presence.
+수익성|n|profitability|daromadlilik|рентабельность|How much profit something makes.|수익성이 낮은 사업이에요.|It's a low-profit business.
+확고히|ad|firmly|qatʼiy|твёрдо|In a strong, fixed way.|자리를 확고히 지켰어요.|They firmly held their position.
+설립하다|v|to establish, found|tashkil etmoq|основывать|To start a company or organization.|그는 1990년에 회사를 설립했어요.|He founded the company in 1990.
+식기세척기|n|dishwasher|idish yuvish mashinasi|посудомоечная машина|A machine that washes dishes.|식기세척기를 샀어요.|We bought a dishwasher.
+통화량|n|call volume; money supply|qoʻngʻiroqlar soni; pul massasi|объём звонков; денежная масса|The amount of calls, or of money in circulation.|오전에 통화량이 많아요.|Call volume is high in the morning.
+번거롭다|a|to be troublesome|ovora, mashaqqatli|хлопотный|Annoying because it needs effort.|서류 준비가 번거로워요.|Preparing documents is a hassle.
+제철|n|in season|mavsumi|сезон (для продуктов)|The best time of year for a food.|딸기는 지금이 제철이에요.|Strawberries are in season now.
+유기농|n|organic farming|organik|органический|Grown without chemicals.|유기농 채소를 사요.|I buy organic vegetables.
+생산하다|v|to produce|ishlab chiqarmoq|производить|To make goods.|이 공장은 자동차를 생산해요.|This factory produces cars.
+방부제|n|preservative|konservant|консервант|A chemical that keeps food from going bad.|방부제가 없는 빵이에요.|This bread has no preservatives.
+최소|n|minimum|eng kam|минимум|The smallest amount.|최소 두 명이 필요해요.|At least two people are needed.
+지중해|n|the Mediterranean|Oʻrta yer dengizi|Средиземное море|The sea between Europe and Africa.|지중해 음식을 좋아해요.|I like Mediterranean food.
+조리하다|v|to cook|pishirmoq|готовить|To prepare food with heat.|고기를 충분히 조리하세요.|Cook the meat thoroughly.
+설문지|n|questionnaire|soʻrovnoma|анкета|A paper with survey questions.|설문지를 작성해 주세요.|Please fill out the questionnaire.
+지문|n|fingerprint; passage|barmoq izi; matn|отпечаток; текст|The mark of a finger; also a reading passage.|지문으로 문을 열어요.|I open the door with my fingerprint.
+개조|n|remodeling|qayta jihozlash|переделка|Changing a building or object.|집을 개조했어요.|We remodeled the house.
+환기|n|ventilation|shamollatish|проветривание|Letting fresh air into a room.|창문을 열고 환기하세요.|Open the window to air out the room.
+유감스럽다|a|to be regrettable|afsuslanarli|прискорбный|Unfortunate; causing regret.|유감스럽게도 취소됐어요.|Unfortunately, it was cancelled.
+임대차|n|lease|ijara|аренда|Renting property.|임대차 계약을 했어요.|We signed a lease.
+출시하다|v|to release, launch|sotuvga chiqarmoq|выпускать|To put a new product on sale.|새 휴대폰을 출시했어요.|They launched a new phone.
+수정|n|revision|tuzatish|исправление|Correcting or changing something.|보고서를 수정했어요.|I revised the report.
+인근|n|vicinity|atrof, yaqin|окрестности|The area nearby.|인근 주민들이 모였어요.|Nearby residents gathered.
+상의하다|v|to consult|maslahatlashmoq|советоваться|To talk with someone before deciding.|부모님과 상의할게요.|I'll talk it over with my parents.
+논의하다|v|to discuss|muhokama qilmoq|обсуждать|To talk about a matter seriously.|문제를 함께 논의했어요.|We discussed the problem together.
+운영|n|operation, management|boshqarish|управление, работа|Running a business or system.|가게 운영이 어려워요.|Running the shop is hard.
+공급업체|n|supplier|yetkazib beruvchi|поставщик|A company that supplies goods.|공급업체를 바꿨어요.|We changed suppliers.
+정원사|n|gardener|bogʻbon|садовник|A person who takes care of gardens.|정원사가 나무를 잘랐어요.|The gardener trimmed the trees.
+특정하다|a|to be specific|muayyan|определённый|Particular; not general.|특정한 날에만 열어요.|It opens only on certain days.
+재발급|n|reissue|qayta berish|перевыпуск|Issuing a document again.|카드 재발급을 신청했어요.|I applied for a card reissue.
+민감하다|a|to be sensitive|sezgir boʻlmoq|чувствительный|Reacting strongly; delicate.|피부가 민감해요.|My skin is sensitive.
+대체하다|v|to substitute|oʻrnini bosmoq|заменять (собой)|To use something instead of another.|기계가 사람을 대체해요.|Machines replace people.
+초과하다|v|to exceed|oshib ketmoq|превышать|To go above a limit.|무게가 초과했어요.|It's over the weight limit.
+순환하다|v|to circulate|aylanmoq|циркулировать|To move around in a cycle.|피가 몸속을 순환해요.|Blood circulates in the body.
+제공량|n|serving size|porsiya miqdori|размер порции|The amount in one serving.|1회 제공량은 100그램이에요.|One serving is 100 grams.
+구성되다|v|to be composed of|tashkil topmoq|состоять из|To be made of parts.|이 책은 10장으로 구성돼요.|This book consists of 10 chapters.
+다양성|n|diversity|xilma-xillik|разнообразие|Having many different kinds.|문화의 다양성을 존중해요.|We respect cultural diversity.
+제작|n|production, making|tayyorlash, ishlab chiqish|изготовление|Making films, programs or goods.|영화 제작에 2년 걸렸어요.|The film took two years to make.
+꽃꽂이|n|flower arranging|gul kompozitsiyasi|составление букетов|The art of arranging flowers.|꽃꽂이를 배워요.|I'm learning flower arranging.
+인상적|n|impressive|taassurot qoldiruvchi|впечатляющий|Leaving a strong impression.|그 장면이 인상적이었어요.|That scene was impressive.
+능가하다|v|to surpass|ortda qoldirmoq|превосходить|To be better than.|제자가 스승을 능가했어요.|The student surpassed the teacher.
+유연하다|a|to be flexible|moslashuvchan boʻlmoq|гибкий|Able to bend or change easily.|근무 시간이 유연해요.|The working hours are flexible.
+지연하다|v|to delay|kechiktirmoq|задерживать|To make something late.|비행기가 지연됐어요.|The flight was delayed.
+잔여물|n|residue|qoldiq|остаток|What remains after something is used.|그릇에 잔여물이 남았어요.|Residue was left in the bowl.
+만료되다|v|to expire|muddati tugamoq|истекать|To reach the end of a valid period.|비자가 만료됐어요.|My visa expired.
+기부금|n|donation|xayriya puli|пожертвование|Money given to help others.|기부금을 냈어요.|I made a donation.
+활용하다|v|to make use of|qoʻllamoq|использовать|To use something well.|시간을 잘 활용하세요.|Make good use of your time.
+적절하다|a|to be appropriate|munosib boʻlmoq|уместный|Proper for the situation.|적절한 시간에 연락하세요.|Contact them at an appropriate time.
+연회|n|banquet|ziyofat|банкет|A large formal dinner.|호텔에서 연회가 열렸어요.|A banquet was held at the hotel.
+휴가지|n|vacation spot|dam olish joyi|место отдыха|A place to go on holiday.|제주도는 인기 있는 휴가지예요.|Jeju is a popular vacation spot.
+위치하다|v|to be located|joylashmoq|располагаться|To be in a certain place.|학교는 시내에 위치해 있어요.|The school is located downtown.
+외딴|de|remote, isolated|chekka|отдалённый|Far away from others.|외딴 섬에 살아요.|They live on a remote island.
+독립|n|independence|mustaqillik|независимость|Not being controlled by others.|독립 기념일이에요.|It's Independence Day.
+일류|n|first-class|birinchi darajali|первоклассный|Of the highest quality.|일류 호텔에 묵었어요.|We stayed at a first-class hotel.
+확보하다|v|to secure|taʼminlamoq|обеспечивать|To get and keep something needed.|자리를 미리 확보했어요.|I secured seats in advance.
+제외하다|v|to exclude|chiqarib tashlamoq|исключать|To leave out.|주말을 제외하고 매일 열어요.|It's open every day except weekends.
+지시|n|instruction, order|koʻrsatma|указание|An order telling someone what to do.|상사의 지시를 따랐어요.|I followed my boss's instructions.
+더욱이|ad|furthermore|ustiga-ustak|более того|In addition; even more.|더욱이 날씨도 좋았어요.|Furthermore, the weather was nice.
+운송|n|transportation|tashish|перевозка|Moving goods or people.|운송 비용이 비싸요.|Shipping costs are high.
+실내악|n|chamber music|kamera musiqasi|камерная музыка|Music for a small group of instruments.|실내악 공연을 봤어요.|I saw a chamber music concert.
+협회|n|association|uyushma|ассоциация|An organized group with a shared aim.|그는 의사 협회 회원이에요.|He's a member of the medical association.
+정중히|ad|politely|odob bilan|вежливо|In a polite, respectful way.|정중히 거절했어요.|I politely declined.
+뒤풀이|n|after-party|keyingi yigʻilish|афтепати|A party after an event.|공연 끝나고 뒤풀이를 했어요.|We had an after-party after the show.
+효과적|n|effective|samarali|эффективный|Producing the wanted result.|효과적인 방법을 찾았어요.|I found an effective method.
+연속|n|in a row|ketma-ket|подряд|One after another.|3일 연속 비가 왔어요.|It rained three days in a row.
+전문적|n|professional|professional|профессиональный|Needing expert knowledge.|전문적인 도움이 필요해요.|You need professional help.
+구매|n|purchase|xarid|покупка|Buying something.|온라인 구매가 늘었어요.|Online purchases increased.
+제의|n|offer|taklif|предложение (официальное)|A formal offer.|일자리 제의를 받았어요.|I got a job offer.
+권고하다|v|to advise, urge|tavsiya qilmoq (rasmiy)|рекомендовать (официально)|To officially advise.|의사가 휴식을 권고했어요.|The doctor advised rest.
+현장|n|site, scene|joy, voqea joyi|место (событий)|The place where something happens.|사고 현장에 경찰이 왔어요.|Police came to the accident scene.
+청구하다|v|to charge, bill|hisob yubormoq|выставлять счёт|To ask for payment.|수리비를 청구했어요.|They billed us for the repair.
+결함|n|defect|nuqson|дефект|A fault in something.|제품에 결함이 있어요.|The product has a defect.
+수송하다|v|to transport|tashimoq|перевозить|To carry goods or people.|헬기로 환자를 수송했어요.|The patient was transported by helicopter.
+관계자|n|official, person concerned|masʼul shaxs|ответственное лицо|A person connected to a matter.|관계자 외 출입 금지.|Authorized personnel only.
+공무원|n|civil servant|davlat xizmatchisi|госслужащий|A person who works for the government.|형은 공무원이에요.|My older brother is a civil servant.
+파견하다|v|to dispatch|yubormoq (xizmatga)|командировать|To send someone for a task.|직원을 해외에 파견했어요.|They sent employees abroad.
+폐쇄|n|closure|yopish|закрытие|Shutting a place or road.|도로 폐쇄로 길이 막혔어요.|The road closure caused traffic.
+구성|n|composition, structure|tuzilish|структура, состав|How parts are put together.|글의 구성이 좋아요.|The essay is well structured.
+정렬|n|alignment, sorting|tartiblash|выравнивание, сортировка|Putting things in order or in a line.|이름순으로 정렬했어요.|I sorted them by name.
+주최자|n|organizer, host|tashkilotchi|организатор|A person or group that holds an event.|주최자가 인사말을 했어요.|The organizer gave a welcome speech.
+속편|n|sequel|davomi (film)|продолжение (фильма)|A film or book that continues a story.|그 영화의 속편이 나왔어요.|The sequel to that film came out.
+마찬가지|n|the same|xuddi shunday|то же самое|Equally; the same.|저도 마찬가지예요.|Same for me.
+청구 기호|n|call number (library)|kitob shifri|шифр книги|The number used to find a book in a library.|청구 기호를 보고 책을 찾았어요.|I found the book by its call number.
+인수|n|acquisition, takeover|sotib olish|приобретение|Taking over a company or goods.|회사 인수가 끝났어요.|The company takeover is complete.
+재발급하다|v|to reissue|qayta bermoq|перевыпускать|To issue a document again.|여권을 재발급했어요.|I had my passport reissued.
+중단하다|v|to stop, suspend|toʻxtatmoq|прекращать|To stop something in the middle.|공사를 중단했어요.|They halted construction.
+최적화하다|v|to optimize|optimallashtirmoq|оптимизировать|To make something work as well as possible.|앱을 최적화했어요.|We optimized the app.
+최적|n|optimal|eng maqbul|оптимальный|The best possible.|최적의 방법을 찾았어요.|We found the optimal way.
+위반|n|violation|buzish|нарушение|Breaking a rule or law.|교통 법규 위반이에요.|It's a traffic violation.
+되풀이하다|v|to repeat|takrorlamoq|повторять|To do or say again.|같은 실수를 되풀이하지 마세요.|Don't repeat the same mistake.
+개정되다|v|to be revised|qayta koʻrib chiqilmoq|пересматриваться|For a law or rule to be changed.|법이 개정됐어요.|The law was revised.
+허가증|n|permit|ruxsatnoma|разрешение (документ)|A document giving permission.|주차 허가증이 필요해요.|You need a parking permit.
+사직하다|v|to resign|isteʼfo bermoq|уходить в отставку|To leave your job officially.|그는 회사를 사직했어요.|He resigned from the company.
+물러나다|v|to step back, step down|chekinmoq|отступать; уходить с поста|To move back; also to leave a position.|사장이 자리에서 물러났어요.|The president stepped down.
+따라잡다|v|to catch up|quvib yetmoq|догонять|To reach someone ahead of you.|친구를 따라잡았어요.|I caught up with my friend.
+무역|n|trade|savdo|торговля (внешняя)|Buying and selling between countries.|두 나라는 무역을 해요.|The two countries trade.
+박람회|n|fair, expo|yarmarka, koʻrgazma|ярмарка, выставка|A large exhibition of products.|취업 박람회에 갔어요.|I went to a job fair.
+노점상|n|street vendor|koʻcha sotuvchisi|уличный торговец|A person selling goods on the street.|노점상에서 떡볶이를 샀어요.|I bought tteokbokki from a street stall.
+탐사하다|v|to explore|tadqiq qilmoq|исследовать|To travel to discover something.|우주를 탐사해요.|They explore space.
+탐사자|n|explorer|tadqiqotchi|исследователь|A person who explores.|탐사자들이 동굴에 들어갔어요.|The explorers entered the cave.
+저조하다|a|to be sluggish, low|past, sust|низкий, вялый|Lower than expected.|판매가 저조해요.|Sales are sluggish.
+고용하다|v|to hire|yollamoq|нанимать|To give someone a job.|직원을 두 명 고용했어요.|We hired two employees.
+수하물|n|baggage|bagaj|багаж|Bags carried on a trip.|수하물을 찾았어요.|I picked up my baggage.
+감지하다|v|to detect|aniqlamoq, sezmoq|обнаруживать|To notice something, often by a machine.|센서가 움직임을 감지해요.|The sensor detects movement.
+봉급|n|salary|maosh|жалованье|Money paid regularly for work.|봉급이 올랐어요.|My salary went up.
+급여|n|pay, wages|ish haqi|заработная плата|Money received for work.|급여는 매달 25일에 나와요.|Pay comes out on the 25th.
+시간제|n|part-time|soatbay|почасовой|Work paid by the hour.|시간제로 일해요.|I work part-time.
+행정실|n|administrative office|maʼmuriyat xonasi|администрация|The office that handles school or company paperwork.|행정실에서 서류를 받았어요.|I got the papers from the admin office.
+논하다|v|to discuss, argue|muhokama qilmoq|рассуждать|To discuss a topic seriously.|환경 문제를 논했어요.|We discussed environmental issues.
+채택하다|v|to adopt|qabul qilmoq|принимать (решение)|To choose and start using.|새 방법을 채택했어요.|We adopted a new method.
+접근법|n|approach|yondashuv|подход|A way of dealing with something.|다른 접근법이 필요해요.|We need a different approach.
+사려 깊다|a|to be thoughtful|eʼtiborli boʻlmoq|заботливый, вдумчивый|Careful about others' feelings.|그는 사려 깊은 사람이에요.|He is a thoughtful person.
+세심하다|a|to be meticulous|sinchkov boʻlmoq|внимательный, тщательный|Paying attention to small details.|세심하게 확인했어요.|I checked it carefully.
+추적|n|tracking|kuzatish|отслеживание|Following where something goes.|택배 추적이 가능해요.|You can track the parcel.
+장치|n|device|qurilma|устройство|A machine or tool for a purpose.|안전 장치가 있어요.|There's a safety device.
+진보적|n|progressive|ilgʻor|прогрессивный|Supporting new ideas and change.|진보적인 생각을 가졌어요.|He has progressive ideas.
+차지하다|v|to occupy, take up|egallamoq|занимать|To take a space or share.|짐이 공간을 많이 차지해요.|The luggage takes up a lot of space.
+연간|n|annual|yillik|годовой|For one year.|연간 매출이 늘었어요.|Annual sales rose.
+위원회|n|committee|qoʻmita|комитет|A group chosen to make decisions.|위원회가 결정했어요.|The committee decided.
+보장하다|v|to guarantee|kafolatlamoq|гарантировать|To promise something will happen.|품질을 보장합니다.|We guarantee the quality.
+순조롭다|a|to go smoothly|silliq kechmoq|гладкий, благополучный|Without problems.|일이 순조롭게 진행돼요.|Things are going smoothly.
+매끄럽다|a|to be smooth|silliq boʻlmoq|гладкий|Having an even surface; also flowing well.|피부가 매끄러워요.|The skin is smooth.
+장악하다|v|to take control|egallab olmoq|захватывать контроль|To get full control of.|시장을 장악했어요.|They dominated the market.
+일시적|n|temporary|vaqtinchalik|временный|Lasting only a short time.|일시적인 문제예요.|It's a temporary problem.
+변천|n|transition, change over time|oʻzgarish|изменение (со временем)|Changes over a long time.|도시의 변천을 보여 줘요.|It shows how the city changed.
+과도기|n|transitional period|oʻtish davri|переходный период|A time of change from one state to another.|지금은 과도기예요.|We're in a transition period.
+중점|n|emphasis, focus|asosiy eʼtibor|акцент|The most important point.|안전에 중점을 둬요.|We focus on safety.
+조달|n|procurement|taʼminot|снабжение|Getting supplies needed.|자금 조달이 어려워요.|Raising funds is hard.
+수입하다|v|to import|import qilmoq|импортировать|To bring goods in from another country.|과일을 수입해요.|We import fruit.
+판매원|n|salesperson|sotuvchi|продавец|A person who sells goods.|판매원이 친절했어요.|The salesperson was kind.
+말투|n|way of speaking|gapirish ohangi|манера речи|How someone talks.|말투가 부드러워요.|He speaks gently.
+항공편|n|flight (service)|reys|рейс|A scheduled plane trip.|항공편을 예약했어요.|I booked a flight.
+불구하다|v|despite (in -에도 불구하고)|qaramay|несмотря на|Used as "in spite of".|비에도 불구하고 경기를 했어요.|They played despite the rain.
+유통기한|n|expiration date|yaroqlilik muddati|срок годности|The last date to sell or eat food.|유통기한이 지났어요.|It's past the expiration date.
+협상|n|negotiation|muzokara|переговоры|Talking to reach an agreement.|가격 협상을 했어요.|We negotiated the price.
+합병|n|merger|qoʻshilish|слияние|Two companies joining into one.|두 은행이 합병했어요.|The two banks merged.
+자선|n|charity|xayriya|благотворительность|Helping people in need.|자선 행사에 참여했어요.|I joined a charity event.
+관대하다|a|to be generous|saxiy boʻlmoq|великодушный|Kind and forgiving.|그는 관대한 사람이에요.|He's a generous person.
+보조금|n|subsidy, grant|subsidiya|субсидия|Money given by the government to help.|정부 보조금을 받았어요.|We received a government subsidy.
+농기계|n|farm machinery|qishloq xoʻjaligi texnikasi|сельхозтехника|Machines used on farms.|농기계로 벼를 베요.|They cut rice with farm machines.
+공공장소|n|public place|jamoat joyi|общественное место|A place open to everyone.|공공장소에서는 조용히 하세요.|Be quiet in public places.
+평가하다|v|to evaluate|baholamoq|оценивать|To judge the value of.|그의 능력을 높이 평가해요.|I think highly of his ability.
+강조하다|v|to emphasize|taʼkidlamoq|подчёркивать|To show something is important.|선생님이 발음을 강조했어요.|The teacher stressed pronunciation.
+성원하다|v|to support, cheer|qoʻllab-quvvatlamoq|поддерживать|To give support and encouragement.|많이 성원해 주세요.|Please give us your support.
+호명하다|v|to call by name|nomini chaqirmoq|вызывать по имени|To call out someone's name.|이름을 호명하면 나오세요.|Come forward when your name is called.
+지명하다|v|to nominate, designate|tayinlamoq|назначать|To choose someone for a role.|그를 대표로 지명했어요.|They named him representative.
+연설|n|speech|nutq|речь|A formal talk to an audience.|대통령의 연설을 들었어요.|I listened to the president's speech.
+수송|n|transport|tashish|перевозка|Carrying goods or people.|수송 수단이 필요해요.|We need transportation.
+소지품|n|belongings|shaxsiy buyumlar|личные вещи|Things you carry.|소지품을 잘 챙기세요.|Keep your belongings with you.
+차량|n|vehicle|transport vositasi|транспортное средство|A car, bus or truck.|차량 통행이 많아요.|There's a lot of traffic.
+물품|n|goods, items|buyumlar|товары, вещи|Things, articles.|분실 물품을 찾아가세요.|Please collect lost items.
+성능|n|performance (of a machine)|samaradorlik|производительность|How well a machine works.|이 컴퓨터는 성능이 좋아요.|This computer performs well.
+팬미팅|n|fan meeting|muxlislar uchrashuvi|фан-встреча|An event where fans meet a star.|팬미팅 표를 샀어요.|I bought a fan meeting ticket.
+사적|n|private, personal|shaxsiy|частный, личный|Relating to personal matters.|사적인 질문은 하지 마세요.|Don't ask personal questions.
+출연진|n|cast|ijrochilar tarkibi|актёрский состав|The actors in a show.|출연진이 화려해요.|The cast is star-studded.
+선택지|n|option, choice|tanlov varianti|вариант выбора|One of the possible choices.|선택지가 많지 않아요.|There aren't many options.
+장려하다|v|to encourage, promote|ragʻbatlantirmoq|поощрять|To support people to do something.|정부가 출산을 장려해요.|The government encourages childbirth.
+실적|n|results, performance|natijalar|показатели|Work results achieved.|올해 실적이 좋아요.|This year's results are good.
+성취|n|achievement|yutuq|достижение|Something done successfully.|성취감을 느꼈어요.|I felt a sense of achievement.
+수상자|n|award winner|mukofot sohibi|лауреат|A person who wins a prize.|올해 수상자가 발표됐어요.|This year's winners were announced.
+마련하다|v|to prepare, arrange|tayyorlamoq|подготавливать|To get something ready.|돈을 마련했어요.|I raised the money.
+삽화|n|illustration|rasm (kitobda)|иллюстрация|A picture in a book.|이 책은 삽화가 예뻐요.|This book has pretty illustrations.
+건축|n|architecture, construction|meʼmorchilik|архитектура, строительство|Designing and building structures.|건축을 전공해요.|I major in architecture.
+출판|n|publishing|nashr|издание|Producing books for sale.|책 출판을 축하해요.|Congratulations on publishing your book.
+합병하다|v|to merge|birlashmoq|сливаться|For companies to join together.|두 회사가 합병했어요.|The two companies merged.
+신생 기업|n|startup|startap|стартап|A newly started company.|신생 기업에 투자했어요.|I invested in a startup.
+판명되다|v|to turn out, be proven|maʼlum boʻlmoq|оказываться|To be found to be true.|소문은 거짓으로 판명됐어요.|The rumor turned out to be false.
+경영진|n|management (team)|rahbariyat|руководство|The people who run a company.|경영진이 회의했어요.|Management held a meeting.
+기자 회견|n|press conference|matbuot anjumani|пресс-конференция|A meeting where reporters ask questions.|기자 회견을 열었어요.|They held a press conference.
+채용|n|hiring|ishga olish|набор (персонала)|Taking on new employees.|신입 사원 채용을 해요.|They're hiring new employees.
+해내다|v|to accomplish|uddalamoq|справляться|To succeed in doing something hard.|드디어 해냈어요!|I finally did it!
+불만족|n|dissatisfaction|norozilik|неудовлетворённость|Not being satisfied.|고객의 불만족이 커요.|Customer dissatisfaction is high.
+인정|n|recognition; humanity|tan olish; mehr|признание; человечность|Accepting as true; also warm feelings.|노력을 인정받았어요.|My efforts were recognized.
+인지|n|recognition, awareness|anglash|осознание|Knowing or noticing.|문제를 인지했어요.|We recognized the problem.
+전설적|n|legendary|afsonaviy|легендарный|Very famous, like a legend.|전설적인 가수예요.|She's a legendary singer.
+시연하다|v|to demonstrate|namoyish etmoq|демонстрировать|To show how something works.|새 제품을 시연했어요.|They demonstrated the new product.
+수여하다|v|to award|topshirmoq (mukofot)|вручать|To give a prize officially.|졸업장을 수여했어요.|Diplomas were awarded.
+제어판|n|control panel|boshqaruv paneli|панель управления|A board with controls for a machine.|제어판에서 설정을 바꾸세요.|Change the settings in the control panel.
+작동시키다|v|to operate, start (a machine)|ishga tushirmoq|запускать|To make a machine work.|기계를 작동시켰어요.|I started the machine.
+전시실|n|exhibition room|koʻrgazma zali|выставочный зал|A room where things are displayed.|2층 전시실로 가세요.|Go to the exhibition room on the 2nd floor.
+포장재|n|packaging material|qadoqlash materiali|упаковочный материал|Material used to wrap goods.|포장재를 줄입시다.|Let's reduce packaging.
+기기|n|device|qurilma|устройство|An electronic machine.|전자 기기를 끄세요.|Turn off electronic devices.
+주문서|n|order form|buyurtma varaqasi|бланк заказа|A form for ordering goods.|주문서를 작성했어요.|I filled out the order form.
+기입하다|v|to fill in|yozib qoʻymoq|вписывать|To write information in blanks.|빈칸에 이름을 기입하세요.|Write your name in the blank.
+역도|n|weightlifting|ogʻir atletika|тяжёлая атлетика|The sport of lifting heavy weights.|역도에서 금메달을 땄어요.|She won gold in weightlifting.
+개최하다|v|to host, hold|oʻtkazmoq (tadbir)|проводить (мероприятие)|To hold an event.|한국이 올림픽을 개최했어요.|Korea hosted the Olympics.
+논의|n|discussion|muhokama|обсуждение|Talking about a matter.|논의 끝에 결정했어요.|We decided after discussion.
+과잉|n|excess|ortiqcha|избыток|Too much.|과잉 청구된 요금을 돌려받았어요.|I got back the overcharged fee.
+경쟁업체|n|competitor (company)|raqobatchi firma|конкурент|A rival business.|경쟁업체보다 싸요.|It's cheaper than competitors.
+산업|n|industry|sanoat|промышленность|Businesses that produce goods.|자동차 산업이 발달했어요.|The car industry is developed.
+보상하다|v|to compensate|tovon toʻlamoq|компенсировать|To pay for loss or damage.|피해를 보상했어요.|They compensated for the damage.
+숙박|n|lodging|tunash|проживание|Staying overnight.|숙박 요금이 포함돼요.|Lodging is included.
+태양 전지판|n|solar panel|quyosh paneli|солнечная панель|A panel that turns sunlight into power.|지붕에 태양 전지판을 달았어요.|We put solar panels on the roof.
+구독|n|subscription|obuna|подписка|Paying regularly to receive something.|유튜브 채널을 구독했어요.|I subscribed to the YouTube channel.
+주요하다|a|to be major, main|asosiy|главный|Most important.|주요한 내용을 정리했어요.|I summarized the main points.
+이점|n|advantage|afzallik|преимущество|A benefit.|이 방법은 이점이 많아요.|This method has many advantages.
+자금|n|funds|mablagʻ|средства|Money for a purpose.|사업 자금이 부족해요.|Business funds are short.
+접수|n|reception, registration|qabul|приём (заявок)|Receiving applications.|접수는 9시부터예요.|Registration starts at 9.
+퍼레이드|n|parade|parad|парад|A public procession.|퍼레이드를 구경했어요.|We watched the parade.
+소식지|n|newsletter|axborot varaqasi|бюллетень|A small regular news publication.|학교 소식지를 받았어요.|I got the school newsletter.
+제기하다|v|to raise (an issue)|koʻtarmoq (masala)|поднимать (вопрос)|To bring up a problem.|문제를 제기했어요.|He raised an issue.
+운송하다|v|to transport|tashimoq|перевозить|To carry goods.|배로 화물을 운송해요.|They ship cargo by boat.
+실험실|n|laboratory|laboratoriya|лаборатория|A room for experiments.|실험실에서 연구해요.|We do research in the lab.
+광고 회사|n|advertising agency|reklama agentligi|рекламное агентство|A company that makes ads.|광고 회사에 다녀요.|I work at an ad agency.
+장비|n|equipment|jihoz|снаряжение|Tools needed for an activity.|등산 장비를 샀어요.|I bought hiking gear.
+재배치하다|v|to rearrange|qayta joylashtirmoq|переставлять|To place again in a new way.|가구를 재배치했어요.|I rearranged the furniture.
+교정보다|v|to proofread|tahrir qilmoq|вычитывать|To check text for errors.|원고를 교정봤어요.|I proofread the manuscript.
+후보|n|candidate|nomzod|кандидат|A person chosen for possible selection.|대통령 후보가 셋이에요.|There are three presidential candidates.
+검토하다|v|to review|koʻrib chiqmoq|рассматривать|To examine carefully.|계약서를 검토했어요.|I reviewed the contract.
+증명서|n|certificate|guvohnoma|справка, сертификат|An official paper proving something.|재학 증명서를 발급받았어요.|I got a certificate of enrollment.
+재생 에너지|n|renewable energy|qayta tiklanadigan energiya|возобновляемая энергия|Energy from sun, wind, water.|재생 에너지를 사용해요.|We use renewable energy.
+효율성|n|efficiency|samaradorlik|эффективность|Working well without waste.|효율성을 높였어요.|We raised efficiency.
+사기|n|fraud; morale|firibgarlik; ruhiyat|мошенничество; боевой дух|Cheating; also the spirit of a group.|전화 사기를 조심하세요.|Beware of phone scams.
+요약|n|summary|qisqacha mazmun|резюме, краткое изложение|A short version of the main points.|내용을 요약했어요.|I summarized the content.
+견적서|n|written estimate|smeta|смета|A document showing estimated costs.|견적서를 보내 주세요.|Please send an estimate.
+청사진|n|blueprint|loyiha, chizma|чертёж, план|A detailed plan.|미래의 청사진을 그렸어요.|They drew up a blueprint for the future.
+자문|n|consultation, advice|maslahat|консультация|Expert advice.|전문가에게 자문을 구했어요.|We consulted an expert.
+위원|n|committee member|aʼzo (qoʻmita)|член комитета|A member of a committee.|그는 심사 위원이에요.|He's a judge on the panel.
+고문|n|advisor; torture|maslahatchi; qiynoq|советник; пытка|An advisor (also means torture).|법률 고문을 만났어요.|I met a legal advisor.
+투자|n|investment|sarmoya|инвестиция|Putting money in to make profit.|주식에 투자했어요.|I invested in stocks.
+오찬|n|luncheon|tushlik ziyofati|обед (официальный)|A formal lunch.|대사관에서 오찬을 했어요.|We had a luncheon at the embassy.
+감독관|n|supervisor, inspector|nazoratchi|надзиратель|A person who supervises.|시험 감독관이 들어왔어요.|The exam proctor came in.
+조수|n|assistant|yordamchi|помощник|A person who helps.|요리사의 조수로 일해요.|I work as a chef's assistant.
+채용 공고|n|job posting|ish eʼloni|объявление о вакансии|A notice that a company is hiring.|채용 공고를 봤어요.|I saw the job posting.
+상환|n|repayment|toʻlab qaytarish|погашение|Paying back money.|대출 상환이 끝났어요.|I finished repaying the loan.
+지침|n|guidelines|koʻrsatma|руководство, инструкция|Instructions on what to do.|안전 지침을 따르세요.|Follow the safety guidelines.
+에피소드|n|episode|epizod|эпизод|One part of a series; a story.|재미있는 에피소드가 있어요.|There's a funny story.
+장식물|n|ornament|bezak|украшение|An object used to decorate.|크리스마스 장식물을 달았어요.|We hung Christmas ornaments.
+적갈색|n|reddish brown|qizgʻish jigarrang|красно-коричневый|A color between red and brown.|적갈색 가방이에요.|It's a reddish-brown bag.
+밤색|n|chestnut brown|toʻq jigarrang|каштановый|The color of chestnuts.|밤색 머리예요.|She has chestnut hair.
+회계|n|accounting|buxgalteriya|бухгалтерия|Keeping financial records.|회계 업무를 해요.|I do accounting work.
+수석|n|top, chief|birinchi, bosh|первый, главный|Ranked first; the head.|수석으로 졸업했어요.|She graduated top of her class.
+예산|n|budget|byudjet|бюджет|A plan for money.|예산이 부족해요.|The budget is short.
+긴급하다|a|to be urgent|favqulodda|экстренный|Needing immediate action.|긴급한 상황이에요.|It's an emergency.
+조수석|n|passenger seat|haydovchi yonidagi oʻrindiq|переднее пассажирское сиденье|The seat next to the driver.|조수석에 앉았어요.|I sat in the passenger seat.
+보수|n|pay; repair; conservative|haq; taʼmir; konservativ|вознаграждение; ремонт; консервативный|Payment; repairs; or conservative (politics).|보수가 좋은 일이에요.|It's a well-paid job.
+초과 근무|n|overtime|qoʻshimcha ish|сверхурочная работа|Working beyond normal hours.|초과 근무를 했어요.|I worked overtime.
+잔업|n|overtime work|ortiqcha ish|сверхурочная|Extra work after hours.|오늘 잔업이 있어요.|I have overtime today.
+엄격하다|a|to be strict|qattiqqoʻl|строгий|Following rules firmly.|아버지는 엄격하세요.|My father is strict.
+안뜰|n|courtyard|hovli|внутренний двор|An open area inside a building.|안뜰에 나무가 있어요.|There's a tree in the courtyard.
+승인|n|approval|tasdiq|одобрение|Official permission.|승인을 받았어요.|We got approval.
+소비하다|v|to consume|isteʼmol qilmoq|потреблять|To use up goods or energy.|전기를 많이 소비해요.|It consumes a lot of electricity.
+분실되다|v|to be lost|yoʻqolmoq|теряться|For something to be lost.|가방이 분실됐어요.|The bag was lost.
+스테이플러|n|stapler|stepler|степлер|A tool that joins papers with staples.|스테이플러로 찍었어요.|I stapled it.
+보관함|n|storage box, locker|saqlash qutisi|ячейка хранения|A box or locker for keeping things.|물품 보관함에 넣었어요.|I put it in a locker.
+출간되다|v|to be published|nashr etilmoq|выходить в свет|For a book to come out.|새 소설이 출간됐어요.|A new novel was published.
+의료|n|medical care|tibbiyot|медицина|Health care services.|의료 보험이 있어요?|Do you have medical insurance?
+단독 주택|n|detached house|alohida uy|частный дом|A house standing alone.|단독 주택에 살아요.|We live in a detached house.
+부통령|n|vice president|vitse-prezident|вице-президент|The person second to the president.|부통령이 연설했어요.|The vice president gave a speech.
+단정하다|a|to be neat|ozoda, tartibli|опрятный|Tidy and proper.|옷차림이 단정해요.|He's neatly dressed.
+원뿔|n|cone|konus|конус|A shape with a round base and a point.|도로에 원뿔형 표지를 놓았어요.|They put traffic cones on the road.
+긁어모으다|v|to rake up, scrape together|yigʻib olmoq|сгребать|To gather by scraping.|낙엽을 긁어모았어요.|I raked up the fallen leaves.
+오솔길|n|path, trail|soʻqmoq|тропинка|A narrow path in the woods.|숲속 오솔길을 걸었어요.|I walked a path in the forest.
+뻗다|v|to stretch out|choʻzmoq|протягивать|To extend arms, legs or branches.|팔을 뻗었어요.|I stretched out my arm.
+식기|n|tableware|idish-tovoq|посуда|Dishes and utensils.|식기를 정리했어요.|I put away the dishes.
+이용자|n|user|foydalanuvchi|пользователь|A person who uses a service.|이용자가 많아요.|There are many users.
+체격|n|build, physique|gavda tuzilishi|телосложение|The size and shape of a body.|체격이 좋아요.|He has a good build.
+조리실|n|kitchen (facility)|oshxona (muassasa)|кухня (служебная)|A room where food is cooked.|조리실은 출입 금지예요.|No entry to the kitchen.
+보증금|n|deposit|garov puli|залог|Money paid as security.|보증금이 천만 원이에요.|The deposit is 10 million won.
+마케팅|n|marketing|marketing|маркетинг|Promoting and selling products.|마케팅 부서에서 일해요.|I work in marketing.
+이익|n|profit, benefit|foyda|прибыль, выгода|Money gained; an advantage.|이익이 늘었어요.|Profits increased.
+소프트웨어|n|software|dasturiy taʼminot|программное обеспечение|Computer programs.|불법 소프트웨어를 쓰지 마세요.|Don't use pirated software.
+사이버|n|cyber|kiber|кибер|Related to the internet.|사이버 공간에서도 예절을 지켜요.|Be polite online, too.
+핸드볼|n|handball|qoʻl toʻpi|гандбол|A team sport throwing a ball into a goal.|핸드볼 선수예요.|He's a handball player.
+경제적|n|economic|iqtisodiy|экономический|Related to money or saving.|경제적으로 어려워요.|Things are hard financially.
+행복도|n|happiness level|baxtlilik darajasi|уровень счастья|How happy people are.|행복도 조사를 했어요.|They surveyed happiness levels.
+투수|n|pitcher|pitcher (beysbol)|питчер|The baseball player who throws the ball.|그는 유명한 투수예요.|He's a famous pitcher.
+사격|n|shooting (sport)|oʻq otish|стрельба|Firing guns at a target.|사격 선수예요.|She's a shooter.
+승마|n|horseback riding|ot minish|верховая езда|Riding horses.|승마를 배우고 있어요.|I'm learning horseback riding.
+양궁|n|archery|kamondan otish|стрельба из лука|Shooting arrows at a target.|한국은 양궁을 잘해요.|Korea is good at archery.
+유도|n|judo|dzyudo|дзюдо|A martial art of throws.|유도를 배워요.|I learn judo.
+육상|n|track and field|yengil atletika|лёгкая атлетика|Running, jumping and throwing sports.|육상 대회에 나갔어요.|I competed in track and field.
+눈썰매|n|snow sled|chana|санки|A sled for sliding on snow.|눈썰매를 탔어요.|I rode a sled.
+코스모스|n|cosmos (flower)|kosmeya|космея|A flower that blooms in autumn.|길가에 코스모스가 피었어요.|Cosmos bloomed by the road.
+피서|n|summer getaway|yozgi dam olish|летний отдых|Escaping the summer heat.|바다로 피서를 갔어요.|We escaped the heat at the sea.
+너구리|n|raccoon dog|yenotsimon it|енотовидная собака|A small wild animal like a raccoon.|산에 너구리가 살아요.|Raccoon dogs live in the mountains.
+항공|n|aviation|aviatsiya|авиация|Flying and airlines.|항공 회사에 다녀요.|I work for an airline.
+유람선|n|cruise ship|sayr kemasi|прогулочный теплоход|A boat for sightseeing trips.|한강 유람선을 탔어요.|I rode a Han River cruise.
+황사|n|yellow dust|sariq chang|жёлтая пыль|Dust blown from deserts in spring.|오늘 황사가 심해요.|The yellow dust is bad today.
+찹쌀|n|glutinous rice|yopishqoq guruch|клейкий рис|Sticky rice.|찹쌀로 떡을 만들어요.|We make rice cakes with sticky rice.
+사랑니|n|wisdom tooth|aql tishi|зуб мудрости|The last back tooth.|사랑니를 뽑았어요.|I had my wisdom tooth pulled.
+상금|n|prize money|pul mukofoti|денежный приз|Money given as a prize.|상금으로 백만 원을 받았어요.|I won a million won in prize money.
+조식|n|breakfast (hotel)|nonushta (mehmonxona)|завтрак (в отеле)|A formal word for breakfast.|조식은 7시부터예요.|Breakfast is from 7.
+이비인후과|n|ENT clinic|LOR shifokori|отоларинголог|A clinic for ear, nose and throat.|목이 아파서 이비인후과에 갔어요.|I went to an ENT clinic for my sore throat.
+외과|n|surgery (department)|jarrohlik|хирургия|The medical field of operations.|외과 의사예요.|He's a surgeon.
+물리치료|n|physical therapy|fizioterapiya|физиотерапия|Treatment using exercise and massage.|물리치료를 받아요.|I'm getting physical therapy.
+출입국관리사무소|n|immigration office|migratsiya xizmati|иммиграционная служба|The office for visas and stays.|출입국관리사무소에서 비자를 연장했어요.|I extended my visa at the immigration office.
+잇몸|n|gums|milk|дёсны|The flesh around your teeth.|잇몸에서 피가 나요.|My gums are bleeding.
+변호하다|v|to defend (legally)|himoya qilmoq (sudda)|защищать (в суде)|To speak for someone in court.|변호사가 그를 변호했어요.|The lawyer defended him.
+프로그래밍|n|programming|dasturlash|программирование|Writing computer programs.|프로그래밍을 배워요.|I'm learning programming.
+재우다|v|to marinate; to put to sleep|marinadlamoq; uxlatmoq|мариновать; укладывать спать|To soak meat in sauce; also to put a child to sleep.|고기를 양념에 재웠어요.|I marinated the meat.
+무치다|v|to season (vegetables)|ziravor bilan aralashtirmoq|заправлять (овощи)|To mix vegetables with seasoning.|시금치를 무쳤어요.|I seasoned the spinach.
+뒤집개|n|spatula|kapgir|лопатка|A flat tool for turning food.|뒤집개로 전을 뒤집었어요.|I flipped the pancake with a spatula.
+제도|n|system, institution|tizim|система|An established way of doing things.|교육 제도가 바뀌었어요.|The education system changed.
+무예|n|martial arts|jang sanʼati|боевые искусства|Traditional fighting skills.|태권도는 한국의 무예예요.|Taekwondo is a Korean martial art.
+그림 문자|n|pictogram|piktogramma|пиктограмма|A symbol made of a picture.|화장실 그림 문자를 봤어요.|I saw the restroom pictogram.
+스승|n|teacher, mentor|ustoz|учитель, наставник|A respected teacher.|스승의 날에 선물을 드렸어요.|I gave a gift on Teachers' Day.
+민요|n|folk song|xalq qoʻshigʻi|народная песня|A traditional song.|아리랑은 한국 민요예요.|Arirang is a Korean folk song.
+번지 점프|n|bungee jumping|banji-jamping|банджи-джампинг|Jumping from a height on an elastic rope.|번지 점프를 해 봤어요.|I've tried bungee jumping.
+팬 사인회|n|fan signing event|muxlislarga dastxat|автограф-сессия|An event where stars sign for fans.|팬 사인회에 갔어요.|I went to a fan signing.
+시식|n|food sampling|tatib koʻrish|дегустация|Tasting food before buying.|마트에서 시식을 했어요.|I tried a sample at the mart.
+주간|n|daytime; week|kunduz; hafta|дневное время; неделя|Daytime; also weekly.|주간 근무를 해요.|I work the day shift.
+야간|n|nighttime|tun|ночное время|The night hours.|야간 근무가 힘들어요.|The night shift is hard.
+한과|n|Korean traditional sweets|koreyscha shirinliklar|корейские сладости|Traditional Korean confections.|명절에 한과를 먹어요.|We eat traditional sweets on holidays.
+한지|n|Korean paper|koreys qogʻozi|корейская бумага|Traditional paper made from mulberry bark.|한지로 등을 만들었어요.|I made a lantern with hanji.
+유아|n|infant|goʻdak|младенец|A very young child.|유아용 의자예요.|It's an infant chair.
+도끼|n|axe|bolta|топор|A tool for cutting wood.|도끼로 나무를 잘랐어요.|I cut wood with an axe.
+부리|n|beak|tumshuq|клюв|A bird's mouth.|새가 부리로 먹이를 먹어요.|The bird eats with its beak.
+배다|v|to soak in; to become pregnant|singmoq; homilador boʻlmoq|пропитываться; забеременеть|For a smell to sink in; also to conceive.|옷에 냄새가 뱄어요.|The smell soaked into my clothes.
+아우|n|younger brother (old)|uka (eskicha)|младший брат (уст.)|An old word for a younger sibling.|형만 한 아우 없다.|No younger brother beats the elder.
+우애|n|sibling love|aka-ukalik mehr|братская любовь|Affection between siblings.|형제의 우애가 깊어요.|The brothers are very close.
+성묘|n|visiting ancestors' graves|ajdodlar qabrini ziyorat|посещение могил предков|Visiting family graves on holidays.|추석에 성묘를 가요.|We visit our ancestors' graves at Chuseok.
+서예|n|calligraphy|xattotlik|каллиграфия|The art of beautiful handwriting.|서예를 배워요.|I learn calligraphy.
+두뇌|n|brain, intellect|miya, aql|мозг, ум|The brain; mental ability.|두뇌 게임을 해요.|I play brain games.
+변비|n|constipation|ich qotishi|запор|Difficulty going to the bathroom.|변비에 좋은 음식이에요.|This food is good for constipation.
+설사|n|diarrhea|ich ketishi|диарея|Watery bowel movements.|배탈이 나서 설사를 해요.|I have diarrhea from a stomach upset.
+야자수|n|palm tree|palma|пальма|A tall tree in warm places.|해변에 야자수가 있어요.|There are palm trees on the beach.
+벼|n|rice plant|sholi|рисовое растение|The plant that rice grows on.|논에 벼가 자라요.|Rice is growing in the paddy.
+타조|n|ostrich|tuyaqush|страус|A very large bird that cannot fly.|타조는 빨리 달려요.|Ostriches run fast.
+투우사|n|bullfighter|matador|тореадор|A person who fights bulls.|스페인의 투우사를 봤어요.|I saw a Spanish bullfighter.
+허수아비|n|scarecrow|qoʻrqinchoq|пугало|A figure that scares birds from fields.|논에 허수아비가 서 있어요.|A scarecrow stands in the paddy.
+소화불량|n|indigestion|hazmsizlik|несварение|Trouble digesting food.|소화불량으로 약을 먹었어요.|I took medicine for indigestion.
+인후통|n|sore throat|tomoq ogʻrigʻi|боль в горле|Pain in the throat.|인후통이 심해요.|My sore throat is bad.
+하마|n|hippopotamus|begemot|бегемот|A large animal that lives in rivers.|하마는 물을 좋아해요.|Hippos love water.
+철|n|iron (metal); season|temir; mavsum|железо; сезон|A hard metal; also a season.|철로 만든 다리예요.|It's a bridge made of iron.
+저고리|n|jeogori (hanbok jacket)|jeogori (hanbok koʻylagi)|чогори (верх ханбока)|The top jacket of a hanbok.|저고리가 예뻐요.|The jeogori is pretty.
+고름|n|hanbok ribbon|hanbok bogʻichi|завязка ханбока|The ribbon that ties a hanbok jacket.|고름을 예쁘게 맸어요.|I tied the ribbon neatly.
+벗|n|friend (literary)|doʻst (adabiy)|друг (книжн.)|An old word for friend.|책은 좋은 벗이에요.|Books are good friends.
+금전|n|money|pul|деньги|Money, as a formal word.|금전 문제로 다퉜어요.|They fought over money.
+산악|n|mountains|togʻlar|горы|Mountain areas.|산악 지역이에요.|It's a mountainous area.
+살갗|n|skin|teri|кожа|The skin of the body.|살갗이 탔어요.|My skin got sunburned.
+서신|n|letter (formal)|maktub|письмо (офиц.)|A formal letter.|서신을 보냈어요.|I sent a letter.
+육류|n|meat (category)|goʻsht mahsulotlari|мясные продукты|Kinds of meat.|육류를 줄였어요.|I cut down on meat.
+의복|n|clothing|kiyim-kechak|одежда|Clothes (formal).|전통 의복을 입었어요.|They wore traditional clothing.
+학식|n|learning; school cafeteria food|bilim; talabalar oshxonasi|учёность; студенческая еда|Knowledge; also slang for campus cafeteria meals.|학식이 싸고 맛있어요.|The campus cafeteria food is cheap and tasty.
+개업하다|v|to open a business|ish ochmoq|открывать бизнес|To start a new shop or office.|식당을 개업했어요.|They opened a restaurant.
+대기하다|v|to wait, stand by|kutib turmoq|ожидать|To wait ready.|잠시 대기해 주세요.|Please stand by.
+망각하다|v|to forget|unutmoq|забывать|To forget (formal).|과거를 망각하면 안 돼요.|We must not forget the past.
+수령하다|v|to receive|qabul qilib olmoq|получать|To receive officially.|택배를 수령했어요.|I received the parcel.
+준수하다|v|to observe (rules)|rioya qilmoq|соблюдать|To follow rules.|규칙을 준수하세요.|Observe the rules.
+착용하다|v|to wear|kiymoq (taqmoq)|надевать|To put on (formal).|안전모를 착용하세요.|Wear a helmet.
+청결하다|a|to be clean|ozoda|чистый|Neat and hygienic.|주방을 청결하게 유지해요.|We keep the kitchen clean.
+쾌청하다|a|to be clear (weather)|ochiq havo|ясный|Clear and fine.|날씨가 쾌청해요.|The weather is clear.
+돌연|ad|suddenly|toʻsatdan|внезапно|All of a sudden (formal).|그는 돌연 사라졌어요.|He suddenly disappeared.
+아리랑|n|Arirang|Arirang (xalq qoʻshigʻi)|Ариран|A famous Korean folk song.|아리랑을 불렀어요.|We sang Arirang.
+근접하다|v|to be close to|yaqin boʻlmoq|приближаться|To be near.|역에 근접해 있어요.|It's close to the station.
+프러포즈|n|proposal (marriage)|turmush taklifi|предложение руки|Asking someone to marry.|프러포즈를 받았어요.|I got a marriage proposal.
+혼인하다|v|to marry|nikohlanmoq|вступать в брак|To get married (formal).|두 사람은 혼인했어요.|The two married.
+가래|n|phlegm|balgʻam|мокрота|Thick mucus from the throat.|기침할 때 가래가 나와요.|Phlegm comes up when I cough.
+궁중|n|royal court|saroy|королевский двор|The inside of a royal palace.|궁중 음식을 먹어 봤어요.|I tried royal court cuisine.
+다도|n|tea ceremony|choy marosimi|чайная церемония|The traditional way of serving tea.|다도를 배웠어요.|I learned the tea ceremony.
+매매|n|buying and selling|oldi-sotdi|купля-продажа|Trading goods or property.|집 매매 계약을 했어요.|We signed a house sale contract.
+병명|n|name of illness|kasallik nomi|название болезни|The name of a disease.|병명을 알았어요.|We learned the name of the illness.
+부록|n|appendix, supplement|ilova|приложение|Extra material at the end of a book.|부록에 답이 있어요.|The answers are in the appendix.
+산모|n|new mother|tugʻgan ayol|роженица|A woman who has just given birth.|산모와 아기가 건강해요.|The mother and baby are healthy.
+영혼|n|soul|ruh|душа|The spirit of a person.|영혼이 맑아요.|She has a pure soul.
+원고|n|manuscript|qoʻlyozma|рукопись|A text before printing.|원고를 마감했어요.|I finished the manuscript.
+장군|n|general|general|генерал|A high-ranking army officer.|이순신 장군은 유명해요.|Admiral Yi Sun-sin is famous.
+전세|n|jeonse (key-money lease)|jonse (garov ijara)|чонсе (аренда с залогом)|Renting a home with a large deposit and no monthly rent.|전세로 살아요.|I live on a jeonse lease.
+첨단|n|cutting edge|ilgʻor|передовой|The most advanced.|첨단 기술이에요.|It's cutting-edge technology.
+헐다|v|to tear down; to wear out|buzmoq; eskirmoq|сносить; изнашиваться|To demolish; also to become worn.|낡은 집을 헐었어요.|They tore down the old house.
+가야금|n|gayageum|kayagim (koreys cholgʻusi)|каягым|A Korean string instrument.|가야금을 연주해요.|She plays the gayageum.
+굽히다|v|to bend|egmoq|сгибать|To make something bend.|허리를 굽혀 인사했어요.|I bowed by bending at the waist.
+머리말|n|preface|soʻzboshi|предисловие|The introduction of a book.|머리말을 읽었어요.|I read the preface.
+메아리|n|echo|aks-sado|эхо|A sound that comes back.|산에서 메아리가 들렸어요.|We heard an echo in the mountains.
+반기다|v|to welcome|xursandlik bilan kutib olmoq|радостно встречать|To greet with joy.|강아지가 저를 반겼어요.|The puppy welcomed me.
+시스템|n|system|tizim|система|An organized way things work.|시스템이 바뀌었어요.|The system changed.
+양로원|n|nursing home|qariyalar uyi|дом престарелых|A home for elderly people.|양로원에서 봉사했어요.|I volunteered at a nursing home.
+우주선|n|spaceship|kosmik kema|космический корабль|A vehicle that travels to space.|우주선이 발사됐어요.|The spaceship was launched.
+한국학|n|Korean studies|koreyashunoslik|корееведение|The study of Korea.|한국학을 전공해요.|I major in Korean studies.
+명상하다|v|to meditate|meditatsiya qilmoq|медитировать|To sit quietly and focus the mind.|아침마다 명상해요.|I meditate every morning.
+은퇴하다|v|to retire|nafaqaga chiqmoq|уходить на пенсию|To stop working because of age.|아버지가 은퇴하셨어요.|My father retired.
+주무르다|v|to massage, knead|uqalamoq|разминать|To press and rub with hands.|어깨를 주물러 드렸어요.|I massaged his shoulders.
+곡식|n|grain|don|зерно|Rice, wheat, beans, etc.|가을에 곡식을 거둬요.|We harvest grain in fall.
+광야|n|wilderness|choʻl, dasht|пустошь|A vast empty land.|광야를 걸었어요.|We walked across the wilderness.
+국악|n|Korean traditional music|koreys milliy musiqasi|корейская традиционная музыка|Traditional music of Korea.|국악 공연을 봤어요.|I saw a traditional music performance.
+굽이|n|bend, curve|burilish|изгиб|A turn in a road or river.|산길이 굽이굽이 이어져요.|The mountain road winds on and on.
+산중|n|in the mountains|togʻ ichida|в горах|Deep in the mountains.|산중에 절이 있어요.|There's a temple in the mountains.
+산후|n|postpartum|tugʻruqdan keyingi|послеродовой|After childbirth.|산후 조리를 해요.|She's recovering after giving birth.
+센서|n|sensor|sensor|датчик|A device that detects changes.|센서가 고장 났어요.|The sensor broke.
+장염|n|enteritis, stomach bug|ichak yalligʻlanishi|энтерит|Inflammation of the intestines.|장염에 걸렸어요.|I caught a stomach bug.
+찻잎|n|tea leaves|choy barglari|чайные листья|Leaves used to make tea.|찻잎을 땄어요.|I picked tea leaves.
+화랑|n|art gallery|rasm galereyasi|галерея|A gallery for art.|화랑에서 전시를 봤어요.|I saw an exhibition at a gallery.
+환율|n|exchange rate|valyuta kursi|курс валют|The value of one currency in another.|환율이 올랐어요.|The exchange rate went up.
+간병인|n|caregiver|parvarishchi|сиделка|A person who cares for the sick.|간병인을 구했어요.|We found a caregiver.
+건축물|n|building, structure|inshoot|сооружение|A built structure.|오래된 건축물이 많아요.|There are many old buildings.
+고가구|n|antique furniture|antik mebel|антикварная мебель|Old valuable furniture.|고가구를 모아요.|I collect antique furniture.
+고미술|n|ancient art|qadimiy sanʼat|древнее искусство|Old art works.|고미술 전시회예요.|It's an exhibition of ancient art.
+고시원|n|tiny study room (lodging)|kichik ijara xona|косивон|A very small rented room.|고시원에서 살았어요.|I lived in a gosiwon.
+교직원|n|school staff|maktab xodimlari|сотрудники школы|Teachers and school workers.|교직원 회의가 있어요.|There's a staff meeting.
+냉찜질|n|cold compress|sovuq kompress|холодный компресс|Applying something cold to an injury.|발목에 냉찜질을 했어요.|I put a cold compress on my ankle.
+동양화|n|Oriental painting|sharq rassomligi|восточная живопись|Traditional East Asian painting.|동양화를 배워요.|I learn Oriental painting.
+레이저|n|laser|lazer|лазер|A strong beam of light.|레이저 치료를 받았어요.|I had laser treatment.
+은제품|n|silverware|kumush buyum|изделие из серебра|Items made of silver.|은제품을 닦았어요.|I polished the silverware.
+제스처|n|gesture|imo-ishora|жест|A body movement that means something.|제스처를 섞어서 말해요.|He talks with gestures.
+최첨단|n|state-of-the-art|eng ilgʻor|самый передовой|The most advanced.|최첨단 장비를 갖췄어요.|It has state-of-the-art equipment.
+피에로|n|clown|masxaraboz|клоун|A circus clown.|피에로가 웃겨요.|The clown is funny.
+한의사|n|Korean medicine doctor|anʼanaviy tabib|врач восточной медицины|A doctor of traditional Korean medicine.|한의사에게 진찰받았어요.|I saw a Korean medicine doctor.
+황금빛|n|golden|oltin rang|золотистый|Shining like gold.|황금빛 들판이에요.|It's a golden field.
+꾸벅꾸벅|ad|nodding off|mudrab|клюя носом|Nodding while dozing.|꾸벅꾸벅 졸았어요.|I kept nodding off.
+사물놀이|n|samulnori|samulnori (zarbli musiqa)|самульнори|Korean percussion quartet music.|사물놀이 공연을 봤어요.|I saw a samulnori performance.
+프로펠러|n|propeller|parrak|пропеллер|Spinning blades on a plane or boat.|프로펠러가 돌아요.|The propeller spins.
+색동저고리|n|rainbow-striped jacket|rangli yengli hanbok|чогори с радужными рукавами|A hanbok jacket with striped sleeves.|아이가 색동저고리를 입었어요.|The child wore a rainbow-striped jacket.
+현금자동입출금기|n|ATM|bankomat|банкомат|A machine to withdraw money.|현금자동입출금기에서 돈을 찾았어요.|I got money from the ATM.
+대책|n|countermeasure|chora|меры|A plan to deal with a problem.|대책이 필요해요.|We need measures.
+은혜|n|grace, kindness|yaxshilik|милость|A kindness you owe someone.|은혜를 잊지 않을게요.|I won't forget your kindness.
+가축|n|livestock|chorva|скот|Farm animals.|가축을 키워요.|They raise livestock.
+간접|n|indirect|bilvosita|косвенный|Not direct.|간접 흡연도 해로워요.|Secondhand smoke is harmful too.
+갈등|n|conflict|ziddiyat|конфликт|A struggle between people or ideas.|세대 간 갈등이 있어요.|There's conflict between generations.
+거래|n|transaction|bitim|сделка|Buying and selling.|거래가 성사됐어요.|The deal went through.
+과연|ad|indeed; I wonder|haqiqatan; qiziq|действительно; интересно|As expected; also used to wonder.|과연 성공할까요?|I wonder if it'll succeed.
+달리|ad|differently|boshqacha|иначе|In another way.|생각과 달리 쉬웠어요.|Unlike I thought, it was easy.
+대중|n|the public|xalq ommasi|массы|Ordinary people.|대중교통을 이용하세요.|Use public transportation.
+마루|n|wooden floor|yogʻoch pol|деревянный пол|A wooden floor in a Korean house.|마루에 앉았어요.|I sat on the wooden floor.
+세기|n|century|asr|век|A period of 100 years.|21세기예요.|It's the 21st century.
+소아|n|child (medical)|bola (tibbiy)|ребёнок (мед.)|A child, in medical terms.|소아 환자가 많아요.|There are many child patients.
+먼동|n|dawn|tong|рассвет|The first light of morning.|먼동이 텄어요.|Dawn broke.
+고사|n|exam; refusal; old event|imtihon; rad etish|экзамен; отказ|An exam; also declining politely.|중간고사를 봤어요.|I took the midterm.
+소득|n|income|daromad|доход|Money earned.|소득이 늘었어요.|Income increased.
+소비|n|consumption|isteʼmol|потребление|Using goods or money.|소비를 줄여야 해요.|We need to cut consumption.
+수면|n|sleep|uyqu|сон|Sleep (formal).|수면이 부족해요.|I'm short on sleep.
+수준|n|level, standard|daraja|уровень|A degree of quality.|한국어 수준이 높아요.|Her Korean level is high.
+수출|n|export|eksport|экспорт|Selling goods abroad.|자동차 수출이 늘었어요.|Car exports rose.
+양보|n|concession, yielding|yon berish|уступка|Letting others go first.|양보가 필요해요.|Compromise is needed.
+용서|n|forgiveness|kechirim|прощение|Forgiving someone.|용서를 빌었어요.|I asked for forgiveness.
+의논|n|discussion|maslahatlashuv|обсуждение|Talking over a matter.|가족과 의논했어요.|I discussed it with family.
+자원|n|resources|resurslar|ресурсы|Natural materials.|자원을 아껴 써야 해요.|We must save resources.
+철학|n|philosophy|falsafa|философия|The study of ideas about life.|철학을 전공했어요.|I majored in philosophy.
+체온|n|body temperature|tana harorati|температура тела|How warm your body is.|체온을 쟀어요.|I took my temperature.
+통계|n|statistics|statistika|статистика|Numbers that describe data.|통계에 따르면 인구가 줄었어요.|According to statistics, the population fell.
+피로|n|fatigue|charchoq|усталость|Tiredness.|피로가 쌓였어요.|Fatigue built up.
+형태|n|form, shape|shakl|форма|The shape of something.|다양한 형태가 있어요.|There are various forms.
+감기다|v|to be wound; to close (eyes)|oʻralmoq; yumilmoq|наматываться; закрываться|To be wrapped; also for eyes to close.|눈이 자꾸 감겨요.|My eyes keep closing.
+객관적|n|objective|obyektiv|объективный|Not based on feelings.|객관적으로 판단하세요.|Judge objectively.
+거칠다|a|to be rough|dagʻal|грубый|Not smooth.|손이 거칠어요.|My hands are rough.
+근로자|n|worker|ishchi|работник|A person who works for pay.|외국인 근로자가 많아요.|There are many foreign workers.
+다듬다|v|to trim, polish|tartibga keltirmoq|подравнивать, шлифовать|To make neat.|글을 다듬었어요.|I polished the writing.
+당하다|v|to suffer, undergo|duchor boʻlmoq|подвергаться|To experience something bad.|사기를 당했어요.|I was scammed.
+더구나|ad|moreover|buning ustiga|к тому же|What's more.|더구나 비까지 왔어요.|What's more, it even rained.
+덮이다|v|to be covered|qoplanmoq|покрываться|To be under a cover.|산이 눈으로 덮였어요.|The mountain is covered with snow.
+따라서|ad|therefore|shuning uchun|следовательно|As a result.|따라서 계획을 바꿨어요.|Therefore, we changed the plan.
+마침내|ad|at last|nihoyat|наконец|Finally.|마침내 꿈을 이뤘어요.|At last, I achieved my dream.
+몰리다|v|to be crowded, flock|toʻplanmoq|стекаться|For many people to gather.|사람들이 몰렸어요.|People flocked in.
+묻히다|v|to be buried|koʻmilmoq|быть похороненным|To be put under ground.|보물이 땅에 묻혀 있어요.|Treasure is buried in the ground.
+불경기|n|recession|turgʻunlik|спад, рецессия|A time of bad economy.|불경기라서 장사가 안 돼요.|Business is slow due to the recession.
+비추다|v|to shine on|yoritmoq|освещать|To cast light on.|햇빛이 방을 비춰요.|Sunlight shines into the room.
+빼앗다|v|to take away|tortib olmoq|отнимать|To take by force.|동생 장난감을 빼앗았어요.|He took his brother's toy.
+사회적|n|social|ijtimoiy|социальный|Related to society.|사회적 문제가 돼요.|It becomes a social problem.
+살피다|v|to examine, look around|kuzatmoq|осматривать|To look carefully.|주위를 살폈어요.|I looked around carefully.
+앞두다|v|to have ahead|oldida turmoq|иметь впереди|To have something coming soon.|시험을 앞두고 있어요.|I have an exam coming up.
+입히다|v|to dress (someone)|kiydirmoq|одевать|To put clothes on someone.|아이에게 옷을 입혔어요.|I dressed the child.
+잠기다|v|to be locked; to be submerged|qulflanmoq; choʻkmoq|быть запертым; затопляться|To be locked; also to be under water.|문이 잠겼어요.|The door is locked.
+지휘자|n|conductor|dirijyor|дирижёр|The leader of an orchestra.|지휘자가 무대에 올랐어요.|The conductor came on stage.
+함부로|ad|carelessly|oʻylamasdan|небрежно|Without care.|함부로 말하지 마세요.|Don't speak carelessly.
+해결책|n|solution|yechim|решение|A way to fix a problem.|해결책을 찾았어요.|We found a solution.
+호기심|n|curiosity|qiziquvchanlik|любопытство|Wanting to know.|아이들은 호기심이 많아요.|Kids are very curious.
+흔하다|a|to be common|keng tarqalgan|распространённый|Seen often.|흔한 이름이에요.|It's a common name.
+독특하다|a|to be unique|oʻziga xos|своеобразный|Unlike others.|맛이 독특해요.|The taste is unique.
+뛰어나다|a|to be outstanding|ajoyib|выдающийся|Much better than others.|실력이 뛰어나요.|His skills are outstanding.
+망설이다|v|to hesitate|ikkilanmoq|колебаться|To pause before deciding.|망설이지 말고 말하세요.|Speak without hesitating.
+머무르다|v|to stay|qolmoq|оставаться|To remain in a place.|호텔에 머물렀어요.|I stayed at a hotel.
+모색하다|v|to seek, explore|izlamoq|искать (пути)|To look for a way.|해결 방안을 모색해요.|We're seeking a solution.
+모집하다|v|to recruit|yollamoq, toʻplamoq|набирать|To gather people.|회원을 모집해요.|We're recruiting members.
+몰라보다|v|to fail to recognize|tanimaslik|не узнать|To not recognize someone.|너무 변해서 몰라봤어요.|You changed so much I didn't recognize you.
+무너지다|v|to collapse|qulamoq|рушиться|To fall down.|건물이 무너졌어요.|The building collapsed.
+보살피다|v|to look after|gʻamxoʻrlik qilmoq|ухаживать|To take care of.|부모님을 보살펴요.|I look after my parents.
+쓰러지다|v|to collapse, fall|yiqilmoq|падать|To fall down.|나무가 쓰러졌어요.|The tree fell down.
+씩씩하다|a|to be brave, spirited|botir|бодрый, смелый|Strong and cheerful.|아이가 씩씩해요.|The child is spirited.
+올바르다|a|to be right|toʻgʻri|правильный|Correct and proper.|올바른 방법을 써요.|Use the right method.
+운영하다|v|to run, operate|yuritmoq|управлять|To manage a business.|식당을 운영해요.|I run a restaurant.
+인정하다|v|to admit, recognize|tan olmoq|признавать|To accept as true.|실수를 인정했어요.|I admitted my mistake.
+일정하다|a|to be regular|bir xil|постоянный|Fixed and steady.|온도가 일정해요.|The temperature is constant.
+지나치다|v|to go too far; to pass by|haddan oshmoq; oʻtib ketmoq|чрезмерный; проходить мимо|To be excessive; also to pass by.|지나친 운동은 해로워요.|Too much exercise is harmful.
+투자하다|v|to invest|sarmoya kiritmoq|инвестировать|To put money in for profit.|주식에 투자했어요.|I invested in stocks.
+즉|ad|that is|yaʼni|то есть|In other words.|즉, 내일 출발해요.|That is, we leave tomorrow.
+가상|n|virtual, imaginary|virtual|виртуальный|Not real.|가상 현실을 체험했어요.|I tried virtual reality.
+각종|n|all kinds|har xil|всевозможный|Various kinds.|각종 행사가 열려요.|All kinds of events are held.
+간격|n|gap, interval|oraliq|интервал|The space between things.|간격을 두고 앉으세요.|Sit with space between you.
+감각|n|sense|sezgi|чувство|The ability to feel.|패션 감각이 좋아요.|She has a good fashion sense.
+감상|n|appreciation|tomosha qilish|восприятие|Enjoying art or music.|음악 감상이 취미예요.|My hobby is listening to music.
+강연|n|lecture|maʼruza|лекция (публичная)|A public talk.|유명한 작가의 강연을 들었어요.|I heard a famous writer's talk.
+강조|n|emphasis|taʼkid|акцент|Stressing importance.|선생님이 발음을 강조했어요.|The teacher stressed pronunciation.
+개선|n|improvement|yaxshilash|улучшение|Making better.|서비스 개선이 필요해요.|The service needs improvement.
+개최|n|hosting (event)|oʻtkazish|проведение|Holding an event.|올림픽 개최 도시예요.|It's the Olympic host city.
+건설|n|construction|qurilish|строительство|Building something.|다리 건설이 끝났어요.|Construction of the bridge is done.
+결코|ad|never|aslo|ни в коем случае|Not at all (with negative).|결코 포기하지 않을 거예요.|I will never give up.
+계층|n|class, stratum|tabaqa|слой, класс|A level in society.|모든 계층이 참여했어요.|All social classes took part.
+공포|n|fear|qoʻrquv|страх|Strong fear.|공포 영화를 봤어요.|I watched a horror movie.
+과로|n|overwork|ortiqcha ish|переутомление|Working too much.|과로로 쓰러졌어요.|He collapsed from overwork.
+과식|n|overeating|koʻp yeyish|переедание|Eating too much.|과식은 건강에 나빠요.|Overeating is bad for health.
+괜히|ad|for no reason|bekordan-bekorga|зря|Without reason.|괜히 왔어요.|I came for nothing.
+구별|n|distinction|farqlash|различие|Telling apart.|두 쌍둥이는 구별이 안 돼요.|You can't tell the twins apart.
+국가|n|nation, country|davlat|государство|A country.|국가 대표 선수예요.|He's on the national team.
+국민|n|citizens, people|xalq|народ, граждане|The people of a country.|국민의 의견을 들어요.|They listen to the people.
+군대|n|army|armiya|армия|Military forces.|형이 군대에 갔어요.|My brother joined the army.
+그저|ad|just, merely|shunchaki|просто|Only; simply.|그저 웃기만 했어요.|He just smiled.
+기둥|n|pillar|ustun|колонна|A tall support.|기둥이 튼튼해요.|The pillar is sturdy.
+기호|n|symbol; taste|belgi; did|символ; вкус|A sign; also personal preference.|기호에 맞게 드세요.|Eat to your taste.
+노동|n|labor|mehnat|труд|Physical work.|노동 시간을 줄였어요.|They reduced working hours.
+눈치|n|tact, sense|fahm|чутьё|Sensing others' feelings.|눈치가 빨라요.|She's quick to read the room.
+다수|n|majority|koʻpchilik|большинство|Most people.|다수의 의견을 따랐어요.|We followed the majority opinion.
+닳다|v|to wear out|eskirmoq|изнашиваться|To be worn by use.|신발이 닳았어요.|My shoes are worn out.
+대개|ad|usually|odatda|обычно|In most cases.|대개 주말에 쉬어요.|I usually rest on weekends.
+대량|n|large quantity|koʻp miqdor|большое количество|A large amount.|대량으로 주문했어요.|I ordered in bulk.
+대형|n|large-size|katta hajmli|крупный|Big in size.|대형 마트에 갔어요.|I went to a big-box store.
+덜다|v|to reduce, take some off|kamaytirmoq|убавлять|To take away part.|밥을 좀 덜었어요.|I took some rice off my plate.
+도중|n|on the way, midway|yoʻlda|по пути|In the middle of.|오는 도중에 만났어요.|I met him on the way.
+동기|n|motive; peer|sabab; kursdosh|мотив; однокурсник|A reason; also someone who started at the same time.|공부 동기가 뭐예요?|What motivates you to study?
+뚫다|v|to pierce|teshmoq|пробивать|To make a hole.|귀를 뚫었어요.|I got my ears pierced.
+마디|n|joint; phrase|boʻgʻim; soʻz|сустав; слово|A joint; also a short word.|한 마디도 안 했어요.|He didn't say a word.
+매연|n|exhaust fumes|tutun|выхлопные газы|Smoke from cars.|매연이 심해요.|The exhaust fumes are bad.
+맨발|n|bare feet|yalangoyoq|босиком|Feet without shoes.|맨발로 걸었어요.|I walked barefoot.
+맨손|n|bare hands|yalangʻoch qoʻl|голые руки|Hands without gloves or tools.|맨손으로 잡았어요.|I caught it with bare hands.
+미혼|n|unmarried|turmush qurmagan|холостой|Not married.|저는 미혼이에요.|I'm single.
+바탕|n|basis, background|asos|основа|The foundation.|경험을 바탕으로 썼어요.|I wrote based on experience.
+반성|n|reflection, regret|oʻzini tahlil qilish|раскаяние|Thinking about your faults.|깊이 반성하고 있어요.|I'm deeply reflecting on it.
+반응|n|reaction|munosabat|реакция|A response.|반응이 좋아요.|The response is good.
+발명|n|invention|ixtiro|изобретение|Making something new.|전화의 발명|The invention of the telephone
+방해|n|disturbance|xalaqit|помеха|Getting in the way.|방해하지 마세요.|Don't disturb me.
+범위|n|range, scope|doira|диапазон|The extent of something.|시험 범위가 넓어요.|The exam covers a lot.
+범인|n|criminal|jinoyatchi|преступник|A person who committed a crime.|범인이 잡혔어요.|The criminal was caught.
+범죄|n|crime|jinoyat|преступление|An illegal act.|범죄가 줄었어요.|Crime decreased.
+변명|n|excuse|bahona|оправдание|A reason given to avoid blame.|변명하지 마세요.|Don't make excuses.
+보람|n|worth, reward|mamnuniyat|удовлетворение|A good feeling from effort.|보람 있는 일이에요.|It's rewarding work.
+보충|n|supplement|toʻldirish|дополнение|Adding what is lacking.|보충 수업을 들어요.|I take supplementary classes.
+부장|n|department head|boʻlim boshligʻi|начальник отдела|The head of a department.|부장님께 보고했어요.|I reported to the department head.
+분량|n|amount|miqdor|объём|How much.|숙제 분량이 많아요.|There's a lot of homework.
+불평|n|complaint|shikoyat|жалоба|Saying you're unhappy.|불평만 해요.|He only complains.
+불행|n|unhappiness|baxtsizlik|несчастье|Bad luck.|불행 중 다행이에요.|It's a blessing in disguise.
+비만|n|obesity|semizlik|ожирение|Being very overweight.|비만은 병이에요.|Obesity is a disease.
+상식|n|common sense|umumiy bilim|здравый смысл|Basic knowledge everyone has.|그건 상식이에요.|That's common sense.
+설득|n|persuasion|ishontirish|убеждение|Convincing someone.|설득에 성공했어요.|I succeeded in persuading them.
+설문|n|survey|soʻrov|опрос|Asking questions.|설문에 답했어요.|I answered the survey.
+성실|n|diligence|halollik|добросовестность|Being honest and hardworking.|성실이 중요해요.|Diligence matters.
+세대|n|generation|avlod|поколение|People born around the same time.|세대 차이가 있어요.|There's a generation gap.
+세월|n|time, years|yillar|годы, время|The passing of time.|세월이 빨라요.|Time flies.
+소감|n|impressions|taassurot|впечатления|What you feel about something.|수상 소감을 말했어요.|She gave her acceptance speech.
+소망|n|wish|orzu|желание|A hope.|제 소망은 건강이에요.|My wish is good health.
+소수|n|minority|ozchilik|меньшинство|A small number.|소수 의견도 들어요.|We also listen to the minority.
+소재|n|material; subject|material; mavzu|материал; тема|Material or subject matter.|영화의 소재가 특이해요.|The film's subject is unusual.
+속담|n|proverb|maqol|пословица|A traditional saying.|한국 속담을 배웠어요.|I learned Korean proverbs.
+솜씨|n|skill|mahorat|мастерство|Skill with hands.|요리 솜씨가 좋아요.|She's a skilled cook.
+수단|n|means|vosita|средство|A way to do something.|교통 수단이 다양해요.|There are various means of transport.
+수명|n|lifespan|umr|продолжительность жизни|How long something lives.|평균 수명이 늘었어요.|Average lifespan increased.
+승리|n|victory|gʻalaba|победа|Winning.|우리 팀이 승리했어요.|Our team won.
+신체|n|body|tana|тело|The physical body.|신체 검사를 받았어요.|I had a physical exam.
+실천|n|practice, action|amalga oshirish|осуществление|Putting into action.|실천이 중요해요.|Action is what matters.
+실험|n|experiment|tajriba|эксперимент|A scientific test.|실험을 했어요.|We did an experiment.
+얕다|a|to be shallow|sayoz|мелкий|Not deep.|물이 얕아요.|The water is shallow.
+억양|n|intonation|intonatsiya|интонация|The rise and fall of the voice.|억양이 자연스러워요.|Your intonation is natural.
+언론|n|the press, media|matbuot|СМИ|Newspapers, TV and the news.|언론에 보도됐어요.|It was reported in the media.
+엉망|n|mess|tartibsizlik|бардак|A very bad state.|방이 엉망이에요.|The room is a mess.
+여가|n|leisure|boʻsh vaqt|досуг|Free time.|여가 시간에 뭐 해요?|What do you do in your free time?
+연상|n|older; association|katta yoshli; assotsiatsiya|старше; ассоциация|Being older; also association of ideas.|연상의 여자 친구예요.|She's an older girlfriend.
+영역|n|area, field|soha|сфера|A field or area.|새로운 영역에 도전해요.|I'm challenging a new field.
+예외|n|exception|istisno|исключение|Something not following the rule.|예외는 없어요.|There are no exceptions.
+완성|n|completion|yakunlash|завершение|Finishing.|작품이 완성됐어요.|The work is complete.
+요구|n|demand|talab|требование|Asking strongly.|요구를 받아들였어요.|They accepted the demand.
+요청|n|request|soʻrov|запрос|Asking formally.|요청을 거절했어요.|They declined the request.
+욕심|n|greed, desire|ochkoʻzlik|жадность|Wanting too much.|욕심이 많아요.|He's greedy.
+운명|n|fate|taqdir|судьба|What will happen in life.|운명을 믿어요?|Do you believe in fate?
+워낙|ad|originally, so much|shu qadar|настолько, изначально|To begin with; so very.|워낙 바빠서 못 갔어요.|I was just too busy to go.
+의욕|n|motivation|ishtiyoq|мотивация|Desire to do something.|의욕이 없어요.|I have no motivation.
+이리|ad|this way|bu yerga|сюда|Toward here.|이리 오세요.|Come here.
+이만|ad|this much (to end)|shu bilan|на этом|To this extent; used to end.|오늘은 이만 할게요.|Let's stop here for today.
+일부|n|part|bir qism|часть|A part of the whole.|일부만 봤어요.|I only saw part of it.
+잇다|v|to connect|ulamoq|соединять|To join.|두 줄을 이었어요.|I joined the two strings.
+잔뜩|ad|full, a lot|toʻla|полно|In large amount.|잔뜩 먹었어요.|I ate a lot.
+장사|n|business, trade|savdo|торговля|Selling goods.|장사가 잘 돼요.|Business is good.
+재산|n|property, wealth|mulk|имущество|What someone owns.|재산이 많아요.|He has a lot of wealth.
+전망|n|view; outlook|manzara; istiqbol|вид; перспектива|A view; also future prospects.|전망이 좋아요.|The view is good.
+절반|n|half|yarmi|половина|One of two equal parts.|절반을 먹었어요.|I ate half.
+절약|n|saving|tejash|экономия|Using less.|에너지 절약이 필요해요.|We need to save energy.
+절차|n|procedure|tartib|процедура|Steps to follow.|절차가 복잡해요.|The procedure is complicated.
+제법|ad|quite, pretty|ancha|довольно|Better than expected.|한국어를 제법 잘해요.|He speaks Korean pretty well.
+지위|n|status, position|maqom|положение|Social rank.|사회적 지위가 높아요.|He has high social status.
+지출|n|expenditure|xarajat|расходы|Money spent.|지출을 줄였어요.|I reduced spending.
+채식|n|vegetarian diet|vegetarianlik|вегетарианство|Eating only plants.|채식을 해요.|I'm vegetarian.
+최대|n|maximum|eng katta|максимум|The biggest.|최대 50% 할인이에요.|Up to 50% off.
+최저|n|minimum, lowest|eng past|минимум|The lowest.|최저 기온이 영하예요.|The low is below zero.
+최종|n|final|yakuniy|окончательный|The last.|최종 결과가 나왔어요.|The final result is out.
+통신|n|communications|aloqa|связь|Sending messages by phone or net.|통신 요금이 비싸요.|Phone bills are expensive.
+특성|n|characteristic|xususiyat|особенность|A special quality.|지역의 특성을 살렸어요.|They used the region's features.
+평균|n|average|oʻrtacha|среднее|The middle value.|평균 점수가 80점이에요.|The average score is 80.
+필수|n|essential|majburiy|обязательный|Necessary.|필수 과목이에요.|It's a required subject.
+할부|n|installments|boʻlib toʻlash|рассрочка|Paying in parts.|3개월 할부로 샀어요.|I bought it in 3 installments.
+현상|n|phenomenon|hodisa|явление|Something that happens.|이상한 현상이 생겼어요.|A strange phenomenon occurred.
+형편|n|circumstances|ahvol|обстоятельства|One's situation, often financial.|형편이 어려워요.|Things are tight financially.
+호감|n|good impression|xayrixohlik|симпатия|Liking someone.|그에게 호감이 있어요.|I like him.
+화재|n|fire (disaster)|yongʻin|пожар|A destructive fire.|화재가 발생했어요.|A fire broke out.
+흔히|ad|commonly|odatda|часто|Often.|흔히 볼 수 있어요.|You can see it often.
+가꾸다|v|to tend, grow|parvarish qilmoq|ухаживать, выращивать|To take care of plants or yourself.|정원을 가꿔요.|I tend the garden.
+가리다|v|to cover; to be picky|yopmoq; tanlamoq|закрывать; быть разборчивым|To hide; also to be choosy.|손으로 얼굴을 가렸어요.|I covered my face with my hands.
+간신히|ad|barely|zoʻrgʻa|еле-еле|With great difficulty.|간신히 시험에 합격했어요.|I barely passed the exam.
+갇히다|v|to be trapped|qamalib qolmoq|быть запертым|To be locked in.|엘리베이터에 갇혔어요.|I got stuck in the elevator.
+감동적|n|moving, touching|taʼsirli|трогательный|Making you feel deeply.|감동적인 영화예요.|It's a moving film.
+감추다|v|to hide|yashirmoq|прятать|To keep out of sight.|비밀을 감췄어요.|I hid the secret.
+거두다|v|to gather, achieve|yigʻmoq; erishmoq|собирать; достигать|To collect; also to achieve results.|좋은 성과를 거뒀어요.|We achieved good results.
+거치다|v|to pass through|orqali oʻtmoq|проходить через|To go via a place or step.|대전을 거쳐서 왔어요.|I came via Daejeon.
+겹치다|v|to overlap|ustma-ust tushmoq|совпадать, накладываться|To happen at the same time.|약속이 겹쳤어요.|My appointments overlapped.
+귀하다|a|to be precious, rare|qimmatli|ценный, редкий|Valuable and rare.|귀한 손님이 오셨어요.|An honored guest came.
+그다지|ad|not very|unchalik|не очень|Not so much.|그다지 어렵지 않아요.|It's not that hard.
+글쓴이|n|writer (of a text)|muallif|автор (текста)|The person who wrote a text.|글쓴이의 생각을 고르세요.|Choose the writer's opinion.
+나뉘다|v|to be divided|boʻlinmoq|делиться|To be split.|두 팀으로 나뉘었어요.|We were split into two teams.
+나들이|n|outing|sayr|прогулка|A short trip out.|가족과 나들이를 갔어요.|I went on an outing with family.
+내놓다|v|to put out; to present|chiqarib qoʻymoq|выставлять|To put outside; also to offer.|쓰레기를 밖에 내놓았어요.|I put the trash outside.
+내쫓다|v|to kick out|haydab chiqarmoq|выгонять|To force someone out.|고양이를 내쫓았어요.|They chased the cat out.
+넓히다|v|to widen|kengaytirmoq|расширять|To make wider.|시야를 넓혀요.|Broaden your horizons.
+넘치다|v|to overflow|toshmoq|переливаться|To spill over.|물이 넘쳤어요.|The water overflowed.
+놀리다|v|to tease|masxara qilmoq|дразнить|To make fun of.|친구를 놀리지 마세요.|Don't tease your friend.
+늦추다|v|to delay, loosen|kechiktirmoq|откладывать; ослаблять|To make later.|출발을 늦췄어요.|We delayed our departure.
+단기간|n|short period|qisqa muddat|короткий срок|A short time.|단기간에 살을 뺐어요.|I lost weight in a short time.
+당분간|ad|for the time being|hozircha|пока что|For now.|당분간 쉬려고 해요.|I'm going to rest for a while.
+도리어|ad|on the contrary|aksincha|наоборот|Instead, against expectation.|도리어 화를 냈어요.|He got angry instead.
+도무지|ad|(not) at all|umuman|совсем (не)|Completely (with negative).|도무지 모르겠어요.|I have no idea at all.
+도저히|ad|(not) possibly|aslo|никак|In no way.|도저히 못 하겠어요.|I just can't do it.
+되도록|ad|as much as possible|imkon qadar|по возможности|If possible.|되도록 빨리 오세요.|Come as soon as possible.
+뒤집다|v|to flip over|agʻdarmoq|переворачивать|To turn upside down.|전을 뒤집었어요.|I flipped the pancake.
+따지다|v|to argue; to calculate|tortishmoq; hisoblamoq|спорить; подсчитывать|To question sharply; also to calculate.|잘못을 따졌어요.|I questioned their mistake.
+때때로|ad|sometimes|baʼzan|иногда|Now and then.|때때로 외로워요.|I'm lonely sometimes.
+뜻밖에|ad|unexpectedly|kutilmaganda|неожиданно|Surprisingly.|뜻밖에 선물을 받았어요.|I unexpectedly got a gift.
+망치다|v|to ruin|buzmoq|портить|To spoil.|시험을 망쳤어요.|I blew the exam.
+망하다|v|to go bankrupt, be ruined|sinmoq|разоряться|To fail completely.|가게가 망했어요.|The shop went under.
+맞히다|v|to get right; to hit|toʻgʻri topmoq; tekkizmoq|угадывать; попадать|To guess correctly; to hit a target.|정답을 맞혔어요.|I got the answer right.
+먹히다|v|to be eaten|yeyilmoq|быть съеденным|To be eaten.|쥐가 고양이에게 먹혔어요.|The mouse was eaten by the cat.
+모범생|n|model student|namunali oʻquvchi|образцовый ученик|A well-behaved student.|그는 모범생이에요.|He's a model student.
+무관심|n|indifference|befarqlik|безразличие|Not caring.|정치에 무관심해요.|He's indifferent to politics.
+무조건|ad|unconditionally|soʻzsiz|безусловно|No matter what.|무조건 가야 해요.|I have to go no matter what.
+물리다|v|to be bitten|chaqilmoq|быть укушенным|To get bitten.|모기에 물렸어요.|I got bitten by a mosquito.
+밝히다|v|to reveal; to light up|oshkor qilmoq; yoritmoq|раскрывать; освещать|To make clear or bright.|진실을 밝혔어요.|They revealed the truth.
+버티다|v|to hold out|chidamoq|выдерживать|To endure.|끝까지 버텼어요.|I held out to the end.
+부상자|n|injured person|yarador|пострадавший|A person who was hurt.|부상자가 많아요.|There are many injured.
+부작용|n|side effect|nojoʻya taʼsir|побочный эффект|An unwanted effect.|약의 부작용이 있어요.|The medicine has side effects.
+부주의|n|carelessness|ehtiyotsizlik|небрежность|Not paying attention.|부주의로 사고가 났어요.|The accident was due to carelessness.
+부치다|v|to send; to fry|joʻnatmoq; qovurmoq|отправлять; жарить|To mail; also to fry pancakes.|소포를 부쳤어요.|I mailed a parcel.
+붙잡다|v|to grab, hold|ushlab olmoq|хватать|To catch hold of.|손을 붙잡았어요.|I grabbed his hand.
+비치다|v|to be reflected; to show through|aks etmoq|отражаться, просвечивать|To be shown or reflected.|거울에 얼굴이 비쳐요.|My face is reflected in the mirror.
+사투리|n|dialect|sheva|диалект|A regional way of speaking.|부산 사투리를 써요.|He speaks Busan dialect.
+살리다|v|to save; to make the most of|qutqarmoq; foydalanmoq|спасать; использовать|To keep alive; to use well.|장점을 살리세요.|Make the most of your strengths.
+삼키다|v|to swallow|yutmoq|глотать|To take down the throat.|약을 삼켰어요.|I swallowed the pill.
+새우다|v|to stay up (all night)|tunni bedor oʻtkazmoq|не спать всю ночь|To not sleep all night.|밤을 새웠어요.|I stayed up all night.
+생필품|n|daily necessities|kundalik ehtiyojlar|предметы первой необходимости|Things needed every day.|생필품을 샀어요.|I bought daily necessities.
+선진국|n|developed country|rivojlangan davlat|развитая страна|A rich, advanced country.|한국은 선진국이에요.|Korea is a developed country.
+손쉽다|a|to be easy|oson|лёгкий|Simple to do.|손쉽게 만들 수 있어요.|You can make it easily.
+수시로|ad|frequently, anytime|tez-tez|постоянно|At any time, often.|수시로 확인하세요.|Check frequently.
+시리다|a|to be cold, ache from cold|muzlamoq|мёрзнуть, ныть от холода|Feeling cold and painful.|이가 시려요.|My teeth are sensitive to cold.
+식히다|v|to cool down|sovutmoq|охлаждать|To make cooler.|국을 식혀서 드세요.|Let the soup cool before eating.
+신제품|n|new product|yangi mahsulot|новый продукт|A newly released product.|신제품이 나왔어요.|A new product came out.
+실용적|n|practical|amaliy|практичный|Useful in daily life.|실용적인 가방이에요.|It's a practical bag.
+여기다|v|to regard|deb hisoblamoq|считать|To think of as.|가족처럼 여겨요.|I think of them as family.
+여전히|ad|still|hamon|по-прежнему|As before.|여전히 예뻐요.|You're still pretty.
+연하다|a|to be tender; light|yumshoq; och|нежный; светлый|Soft; also pale in color.|고기가 연해요.|The meat is tender.
+외치다|v|to shout|baqirmoq|кричать|To yell.|이름을 외쳤어요.|I shouted his name.
+위하다|v|to be for|uchun|ради|For the sake of.|가족을 위해 일해요.|I work for my family.
+의하다|v|to be due to, according to|… ga koʻra|согласно, по причине|By; according to.|조사에 의하면 …|According to the survey …
+이기적|n|selfish|xudbin|эгоистичный|Thinking only of yourself.|이기적인 사람이에요.|He's a selfish person.
+이끌다|v|to lead|yetaklamoq|вести|To guide a group.|팀을 이끌었어요.|She led the team.
+이따금|ad|occasionally|vaqti-vaqti bilan|изредка|Now and then.|이따금 전화해요.|He calls occasionally.
+이롭다|a|to be beneficial|foydali|полезный|Good for you.|몸에 이로운 음식이에요.|It's food that's good for you.
+이만큼|ad|this much|shuncha|столько|To this extent.|이만큼 컸어요.|It grew this big.
+익히다|v|to cook; to master|pishirmoq; oʻzlashtirmoq|готовить; осваивать|To cook thoroughly; also to learn well.|고기를 익혀 드세요.|Cook the meat before eating.
+적극적|n|active, proactive|faol|активный|Taking action eagerly.|적극적으로 참여했어요.|I took part actively.
+적어도|ad|at least|hech boʻlmasa|по крайней мере|No less than.|적어도 한 시간 걸려요.|It takes at least an hour.
+점잖다|a|to be dignified|vazmin|солидный|Calm and well-mannered.|그분은 점잖아요.|He's a dignified man.
+접히다|v|to be folded|buklanmoq|складываться|To get folded.|종이가 접혔어요.|The paper got folded.
+지겹다|a|to be tiresome|joniga tegmoq|надоедать|Boring from repetition.|비가 지겨워요.|I'm sick of the rain.
+찍히다|v|to be photographed; to be stamped|suratga tushmoq|быть сфотографированным|To be photographed or marked.|사진에 이상하게 찍혔어요.|I came out weird in the photo.
+차리다|v|to set (table); to open (shop)|tuzatmoq (dasturxon); ochmoq|накрывать (стол); открывать|To prepare a meal; also to open a business.|저녁을 차렸어요.|I set the dinner table.
+택하다|v|to choose|tanlamoq|выбирать|To select.|쉬운 길을 택했어요.|I took the easy path.
+합치다|v|to combine|birlashtirmoq|объединять|To put together.|돈을 합쳤어요.|We pooled our money.
+현대인|n|modern people|zamonaviy odamlar|современные люди|People living today.|현대인은 바빠요.|Modern people are busy.
+혼내다|v|to scold|urishmoq|ругать|To tell off.|선생님이 혼냈어요.|The teacher scolded me.
+환하다|a|to be bright|yorugʻ|светлый|Full of light.|방이 환해요.|The room is bright.
+힘쓰다|v|to strive|harakat qilmoq|стараться|To put in effort.|환경 보호에 힘써요.|We strive to protect the environment.
+가라앉다|v|to sink; to calm down|choʻkmoq; tinchlanmoq|тонуть; успокаиваться|To go down; also to settle.|배가 가라앉았어요.|The ship sank.
+간섭하다|v|to interfere|aralashmoq|вмешиваться|To get involved where unwanted.|간섭하지 마세요.|Don't interfere.
+감소하다|v|to decrease|kamaymoq|сокращаться|To become less.|인구가 감소하고 있어요.|The population is decreasing.
+개선하다|v|to improve|yaxshilamoq|улучшать|To make better.|제도를 개선했어요.|They improved the system.
+고소하다|a|to be nutty, savory|xushboʻy (yongʻoqsimon)|ароматный (ореховый)|Tasting like roasted nuts.|참기름이 고소해요.|Sesame oil is nutty.
+과장하다|v|to exaggerate|boʻrttirmoq|преувеличивать|To make bigger than it is.|이야기를 과장하지 마세요.|Don't exaggerate the story.
+괴롭히다|v|to bully, bother|qiynamoq|мучить, донимать|To make someone suffer.|친구를 괴롭히면 안 돼요.|You must not bully friends.
+굉장하다|a|to be tremendous|ajoyib, ulkan|потрясающий|Very great.|경치가 굉장해요.|The view is tremendous.
+교통수단|n|means of transportation|transport vositasi|транспортное средство|Ways to travel.|지하철은 편한 교통수단이에요.|The subway is convenient transport.
+끊어지다|v|to be cut off|uzilmoq|обрываться|To break or stop.|전화가 끊어졌어요.|The call was cut off.
+남녀노소|n|people of all ages|katta-kichik|стар и млад|Men and women, old and young.|남녀노소 모두 좋아해요.|People of all ages love it.
+낭비하다|v|to waste|isrof qilmoq|тратить впустую|To use carelessly.|시간을 낭비하지 마세요.|Don't waste time.
+넘어가다|v|to go over; to be fooled|oʻtmoq; aldanmoq|переходить; поддаваться|To cross over; also to be tricked.|다음 주제로 넘어갈게요.|Let's move to the next topic.
+느긋하다|a|to be relaxed|xotirjam|неторопливый|Calm and unhurried.|느긋하게 쉬었어요.|I rested in a relaxed way.
+느끼하다|a|to be greasy|yogʻli|жирный|Too oily.|음식이 느끼해요.|The food is greasy.
+단단하다|a|to be firm, hard|qattiq|твёрдый|Hard and strong.|땅이 단단해요.|The ground is firm.
+달아나다|v|to run away|qochib ketmoq|убегать|To escape.|도둑이 달아났어요.|The thief ran away.
+대신하다|v|to replace|oʻrnini bosmoq|заменять|To act instead of.|제가 대신할게요.|I'll do it instead.
+들어주다|v|to grant, listen to|bajarmoq; tinglamoq|выполнять (просьбу)|To accept a request.|부탁을 들어줬어요.|She granted my request.
+망가지다|v|to break|buzilmoq|ломаться|To stop working.|우산이 망가졌어요.|My umbrella broke.
+몰려들다|v|to throng|toʻplanib kelmoq|стекаться|To gather in crowds.|사람들이 몰려들었어요.|People thronged in.
+문의하다|v|to inquire|soʻramoq|запрашивать|To ask for information.|전화로 문의하세요.|Inquire by phone.
+물러서다|v|to step back|orqaga chekinmoq|отступать|To move back.|한 걸음 물러섰어요.|I stepped back one pace.
+물려주다|v|to hand down|meros qoldirmoq|передавать по наследству|To pass to the next generation.|아버지가 시계를 물려주셨어요.|My father handed down his watch.
+바로잡다|v|to correct|tuzatmoq|исправлять|To make right.|잘못을 바로잡았어요.|I corrected the mistake.
+반짝이다|v|to sparkle|yaltiramoq|сверкать|To shine brightly.|별이 반짝여요.|The stars sparkle.
+발휘하다|v|to display (ability)|namoyon qilmoq|проявлять|To show your ability.|실력을 발휘했어요.|She showed her skills.
+배려하다|v|to be considerate|eʼtiborli boʻlmoq|проявлять заботу|To think of others.|다른 사람을 배려하세요.|Be considerate of others.
+분명하다|a|to be clear|aniq|ясный|Obvious and certain.|이유가 분명해요.|The reason is clear.
+분석하다|v|to analyze|tahlil qilmoq|анализировать|To study in detail.|자료를 분석했어요.|I analyzed the data.
+불쌍하다|a|to be pitiful|bechora|жалкий|Making you feel sorry.|강아지가 불쌍해요.|I feel sorry for the puppy.
+붙잡히다|v|to be caught|qoʻlga tushmoq|быть пойманным|To be grabbed.|범인이 붙잡혔어요.|The criminal was caught.
+빨개지다|v|to turn red|qizarmoq|краснеть|To become red.|얼굴이 빨개졌어요.|My face turned red.
+빼앗기다|v|to be robbed of|tortib olinmoq|лишиться|To have taken away.|지갑을 빼앗겼어요.|My wallet was taken.
+사고방식|n|way of thinking|fikrlash tarzi|образ мышления|How you think.|사고방식이 달라요.|We think differently.
+사로잡다|v|to captivate|maftun etmoq|покорять|To attract strongly.|관객의 마음을 사로잡았어요.|It captivated the audience.
+살아가다|v|to live on|yashab bormoq|жить дальше|To go on living.|함께 살아가요.|We live on together.
+살아나다|v|to come back to life|tirilmoq|оживать|To revive.|꽃이 다시 살아났어요.|The flower came back to life.
+살아남다|v|to survive|omon qolmoq|выживать|To stay alive.|사고에서 살아남았어요.|He survived the accident.
+색다르다|a|to be different, novel|oʻzgacha|необычный|Unusual in a fresh way.|색다른 경험이었어요.|It was a different experience.
+소심하다|a|to be timid|qoʻrqoq|робкий|Too shy or cautious.|저는 소심해요.|I'm timid.
+신선하다|a|to be fresh|yangi|свежий|New and fresh.|채소가 신선해요.|The vegetables are fresh.
+실시하다|v|to carry out|oʻtkazmoq|проводить|To put into effect.|조사를 실시했어요.|They carried out a survey.
+실천하다|v|to put into practice|amalga oshirmoq|претворять|To act on.|계획을 실천하세요.|Put your plan into action.
+얌전하다|a|to be well-behaved|odobli|тихий, послушный|Calm and polite.|아이가 얌전해요.|The child is well-behaved.
+얻어먹다|v|to get treated (food)|tekin ovqatlanmoq|угощаться за чужой счёт|To eat something paid by others.|선배한테 밥을 얻어먹었어요.|My senior treated me to a meal.
+염려하다|v|to worry|tashvishlanmoq|беспокоиться|To be concerned.|염려하지 마세요.|Don't worry.
+예측하다|v|to predict|bashorat qilmoq|прогнозировать|To say what will happen.|결과를 예측하기 어려워요.|It's hard to predict the result.
+우아하다|a|to be elegant|nafis|элегантный|Graceful.|그녀는 우아해요.|She's elegant.
+우울하다|a|to be depressed|tushkun|подавленный|Feeling low.|비가 오면 우울해요.|I feel down when it rains.
+위대하다|a|to be great|buyuk|великий|Very important and admirable.|위대한 왕이었어요.|He was a great king.
+유익하다|a|to be beneficial|foydali|полезный|Useful.|유익한 시간이었어요.|It was a useful time.
+응모하다|v|to enter (contest)|ishtirok etmoq|подавать на конкурс|To apply for a contest.|이벤트에 응모했어요.|I entered the event.
+의존하다|v|to depend on|tayanmoq|зависеть|To rely on.|부모님께 의존해요.|I depend on my parents.
+이름나다|v|to become famous|mashhur boʻlmoq|прославиться|To be well-known.|이름난 식당이에요.|It's a famous restaurant.
+인상하다|v|to raise (prices)|oshirmoq|повышать (цены)|To increase a price.|요금을 인상했어요.|They raised fares.
+잡아먹다|v|to prey on; to take up|yeb qoʻymoq|съедать; отнимать|To catch and eat; also to use up time.|시간을 많이 잡아먹어요.|It takes up a lot of time.
+초래하다|v|to cause|keltirib chiqarmoq|вызывать|To bring about.|큰 문제를 초래했어요.|It caused a big problem.
+추구하다|v|to pursue|intilmoq|стремиться|To seek.|행복을 추구해요.|We pursue happiness.
+추진하다|v|to push ahead|olib bormoq|продвигать|To carry forward a plan.|사업을 추진하고 있어요.|We're pushing the project forward.
+캄캄하다|a|to be pitch-dark|qop-qorongʻi|кромешный|Very dark.|밖이 캄캄해요.|It's pitch dark outside.
+판단하다|v|to judge|baholamoq|судить|To form an opinion.|잘 판단하세요.|Judge wisely.
+평등하다|a|to be equal|teng|равный|Having the same rights.|모든 사람은 평등해요.|All people are equal.
+평범하다|a|to be ordinary|oddiy|обычный|Not special.|평범한 하루였어요.|It was an ordinary day.
+풍부하다|a|to be abundant|boy|обильный|Plentiful.|경험이 풍부해요.|She has rich experience.
+화려하다|a|to be fancy|dabdabali|яркий, роскошный|Colorful and showy.|옷이 화려해요.|The clothes are flashy.
+확대하다|v|to expand|kengaytirmoq|расширять|To make bigger.|사진을 확대했어요.|I enlarged the photo.
+내려다보다|v|to look down|pastga qaramoq|смотреть вниз|To look from above.|산에서 마을을 내려다봤어요.|I looked down at the village from the mountain.
+뒤떨어지다|v|to fall behind|ortda qolmoq|отставать|To be behind.|유행에 뒤떨어졌어요.|It's out of style.
+따라다니다|v|to follow around|ergashib yurmoq|ходить следом|To follow everywhere.|동생이 저를 따라다녀요.|My sibling follows me around.
+뛰어내리다|v|to jump down|sakrab tushmoq|спрыгивать|To jump off.|버스에서 뛰어내렸어요.|I jumped off the bus.
+이루어지다|v|to come true|amalga oshmoq|сбываться|To be achieved.|꿈이 이루어졌어요.|My dream came true.
+벌|n|punishment; bee; set|jazo; ari; toʻplam|наказание; пчела; комплект|A penalty; also a bee or a set of clothes.|벌을 받았어요.|I was punished.
+빚|n|debt|qarz|долг|Money owed.|빚을 다 갚았어요.|I paid off my debt.
+삶|n|life|hayot|жизнь|The way you live.|행복한 삶을 살고 싶어요.|I want to live a happy life.
+감소|n|decrease|kamayish|уменьшение|Becoming less.|인구 감소가 문제예요.|Population decline is a problem.
+감탄|n|admiration|hayrat|восхищение|Being impressed.|경치에 감탄했어요.|I admired the view.
+강변|n|riverside|daryo boʻyi|берег реки|The bank of a river.|강변을 산책했어요.|I walked along the river.
+경영|n|management|boshqaruv|менеджмент|Running a business.|경영학을 공부해요.|I study business management.
+고백|n|confession|eʼtirof|признание|Telling your feelings or secret.|사랑 고백을 받았어요.|I got a love confession.
+고집|n|stubbornness|qaysarlik|упрямство|Not changing your mind.|고집이 세요.|He's stubborn.
+고통|n|pain|azob|боль, страдание|Suffering.|고통을 참았어요.|I endured the pain.
+곤란|n|difficulty|qiyinchilik|затруднение|A hard situation.|곤란한 질문이에요.|It's a tough question.
+골치|n|headache (trouble)|bosh ogʻriq (muammo)|головная боль (проблема)|A troublesome matter.|골치 아픈 문제예요.|It's a headache of a problem.
+곱다|a|to be fine, pretty|chiroyli|красивый, нежный|Beautiful and delicate.|피부가 고와요.|Her skin is fine.
+공동|n|joint, common|umumiy|совместный|Shared.|공동 작업을 했어요.|We did joint work.
+관련|n|relation|aloqa|связь|Connection.|일과 관련된 질문이에요.|It's a work-related question.
+관점|n|point of view|nuqtai nazar|точка зрения|A way of looking at.|관점이 달라요.|Our viewpoints differ.
+관찰|n|observation|kuzatish|наблюдение|Watching carefully.|곤충을 관찰했어요.|I observed insects.
+구입|n|purchase|xarid|покупка|Buying.|티켓 구입은 온라인으로 하세요.|Buy tickets online.
+국내|n|domestic|mamlakat ichi|внутренний|Inside the country.|국내 여행을 했어요.|I traveled domestically.
+규모|n|scale|koʻlam|масштаб|Size.|규모가 커요.|The scale is large.
+근육|n|muscle|mushak|мышца|Body tissue for movement.|근육이 아파요.|My muscles ache.
+급히|ad|hurriedly|shoshilib|спешно|In a hurry.|급히 나갔어요.|He left in a hurry.
+긋다|v|to draw (a line)|chizmoq|проводить (линию)|To make a line.|밑줄을 그으세요.|Underline it.
+기부|n|donation|xayriya|пожертвование|Giving to help.|기부를 했어요.|I made a donation.
+기초|n|foundation|asos|основы|The basic level.|기초부터 배워요.|I learn from the basics.
+끝내|ad|in the end|oxir-oqibat|в конце концов|Finally (often negative).|끝내 오지 않았어요.|He never came in the end.
+내기|n|bet|garov|пари|A wager.|내기에서 졌어요.|I lost the bet.
+농촌|n|farm village|qishloq|деревня|A farming area.|농촌에서 자랐어요.|I grew up in a farming village.
+단속|n|crackdown|nazorat|контроль, облава|Enforcing rules.|음주 운전 단속을 해요.|They crack down on drunk driving.
+단위|n|unit|birlik|единица|A unit of measure.|돈의 단위가 원이에요.|The currency unit is won.
+담당|n|charge, responsibility|masʼullik|ответственность|Being in charge.|담당 선생님이에요.|She's the teacher in charge.
+답변|n|answer|javob|ответ|A reply.|답변을 기다려요.|I'm waiting for an answer.
+대여|n|rental|ijara|прокат|Renting out.|자전거 대여가 가능해요.|Bike rental is available.
+도난|n|theft|oʻgʻirlik|кража|Having something stolen.|도난 신고를 했어요.|I reported the theft.
+동시|n|same time|bir vaqtda|одновременно|At once.|동시에 도착했어요.|We arrived at the same time.
+뜯다|v|to tear off, open|yirtib ochmoq|отрывать, вскрывать|To pull open.|봉투를 뜯었어요.|I tore open the envelope.
+마치|ad|as if|xuddi|как будто|Like; as though.|마치 꿈 같아요.|It's like a dream.
+매장|n|store|doʻkon|магазин|A sales floor.|매장에 사람이 많아요.|The store is crowded.
+맺다|v|to form (relationship); to bear (fruit)|oʻrnatmoq; meva bermoq|завязывать; плодоносить|To make a connection; to bear fruit.|좋은 관계를 맺었어요.|We formed a good relationship.
+모형|n|model|maket|модель|A small copy.|비행기 모형을 만들었어요.|I made a model airplane.
+몰다|v|to drive; to herd|haydamoq|водить; гнать|To drive a car; to herd animals.|차를 몰고 왔어요.|I drove here.
+몹시|ad|very, extremely|juda|очень|Greatly.|몹시 추워요.|It's extremely cold.
+문명|n|civilization|sivilizatsiya|цивилизация|An advanced society.|고대 문명을 공부해요.|I study ancient civilizations.
+물질|n|substance|modda|вещество|Matter; material.|위험한 물질이에요.|It's a dangerous substance.
+미만|n|under, less than|… dan kam|менее|Below a number.|18세 미만은 안 돼요.|No one under 18.
+민족|n|ethnic group, people|millat|народ, нация|People sharing a culture.|한민족|The Korean people
+발견|n|discovery|kashfiyot|открытие|Finding.|새로운 발견이에요.|It's a new discovery.
+발달|n|development|rivojlanish|развитие|Growth.|과학의 발달|The development of science
+뱉다|v|to spit|tupurmoq|плевать|To push out of the mouth.|껌을 뱉었어요.|I spat out the gum.
+부상|n|injury|jarohat|травма|Being hurt.|부상을 당했어요.|I got injured.
+비록|ad|even though|garchi|хотя|Although.|비록 힘들지만 계속해요.|Though it's hard, I keep going.
+비율|n|ratio|nisbat|соотношение|A proportion.|남녀 비율이 비슷해요.|The gender ratio is similar.
+빈곤|n|poverty|qashshoqlik|бедность|Being poor.|빈곤 문제를 해결해야 해요.|We must solve poverty.
+빗다|v|to comb|taramoq|расчёсывать|To tidy hair with a comb.|머리를 빗었어요.|I combed my hair.
+빻다|v|to grind|tuymoq|толочь|To crush into powder.|고추를 빻았어요.|I ground the peppers.
+사망|n|death|vafot|смерть|Dying.|사고로 사망했어요.|He died in an accident.
+사정|n|circumstances|holat|обстоятельства|A situation or reason.|사정이 있어서 못 가요.|I can't go due to circumstances.
+사표|n|resignation letter|isteʼfo arizasi|заявление об уходе|A letter quitting a job.|사표를 냈어요.|I handed in my resignation.
+살림|n|housekeeping|roʻzgʻor|домашнее хозяйство|Running a home.|살림을 잘해요.|She keeps house well.
+상승|n|rise|oʻsish|рост|Going up.|물가 상승|Rising prices
+성장|n|growth|oʻsish|рост|Growing.|경제 성장이 빨라요.|Economic growth is fast.
+성형|n|plastic surgery|plastik jarrohlik|пластика|Surgery to change appearance.|성형 수술을 했어요.|She had plastic surgery.
+세금|n|tax|soliq|налог|Money paid to the government.|세금을 냈어요.|I paid taxes.
+세련|n|sophistication|nafislik|изысканность|Being stylish.|옷이 세련됐어요.|The clothes are stylish.
+속력|n|speed|tezlik|скорость|How fast.|속력을 줄이세요.|Slow down.
+손질|n|care, trimming|parvarish|уход|Taking care of something.|머리 손질을 했어요.|I had my hair done.
+송금|n|money transfer|pul oʻtkazmasi|денежный перевод|Sending money.|고향에 송금했어요.|I sent money home.
+습도|n|humidity|namlik|влажность|Moisture in the air.|습도가 높아요.|The humidity is high.
+승객|n|passenger|yoʻlovchi|пассажир|A person riding a vehicle.|승객이 많아요.|There are many passengers.
+시대|n|era|davr|эпоха|A period of history.|조선 시대|The Joseon era
+시력|n|eyesight|koʻrish qobiliyati|зрение|How well you see.|시력이 나빠요.|My eyesight is bad.
+신고|n|report (to authorities)|xabar berish|заявление|Reporting officially.|경찰에 신고했어요.|I reported it to the police.
+신분|n|identity, status|shaxs|личность, статус|Who someone is officially.|신분을 확인했어요.|They checked my identity.
+실업|n|unemployment|ishsizlik|безработица|Having no job.|실업이 늘었어요.|Unemployment rose.
+실컷|ad|to one's heart's content|toʻyib|вдоволь|As much as you want.|실컷 잤어요.|I slept as much as I wanted.
+쏘다|v|to shoot; to treat|otmoq; mehmon qilmoq|стрелять; угощать|To fire; also to treat people (slang).|오늘은 제가 쏠게요.|I'll treat today.
+안색|n|complexion|rang-roʻy|цвет лица|The look of your face.|안색이 안 좋아요.|You look pale.
+야근|n|night work|tungi ish|ночная работа|Working late.|오늘 야근해요.|I'm working late today.
+연령|n|age|yosh|возраст|A person's age.|연령 제한이 있어요.|There's an age limit.
+온돌|n|ondol (floor heating)|ondol (pol isitish)|ондоль|Korean heated floor.|온돌 방이 따뜻해요.|The ondol room is warm.
+온통|ad|entirely|butunlay|сплошь|All over.|온통 하얀색이에요.|It's white all over.
+옳다|a|to be right|toʻgʻri|правильный|Correct.|당신 말이 옳아요.|You're right.
+왠지|ad|somehow|negadir|почему-то|For some reason.|왠지 기분이 좋아요.|Somehow I feel good.
+위기|n|crisis|inqiroz|кризис|A dangerous time.|위기를 극복했어요.|We overcame the crisis.
+의지|n|will; reliance|iroda; tayanch|воля; опора|Determination; also leaning on.|강한 의지가 있어요.|She has a strong will.
+이성|n|reason; opposite sex|aql; qarama-qarshi jins|разум; противоположный пол|Reason; also the other sex.|이성 친구가 있어요?|Do you have a girlfriend/boyfriend?
+이자|n|interest (money)|foiz|проценты|Extra money paid on a loan.|이자가 높아요.|The interest is high.
+인물|n|person, figure|shaxs|личность|A notable person.|역사적 인물이에요.|He's a historical figure.
+인상|n|impression; raise|taassurot; oshirish|впечатление; повышение|An impression; also an increase.|첫 인상이 좋아요.|The first impression is good.
+일단|ad|first, for now|avval|сначала|For the moment.|일단 해 보세요.|Just try it first.
+일상|n|daily life|kundalik|повседневность|Everyday life.|일상으로 돌아왔어요.|I'm back to my daily routine.
+임시|n|temporary|vaqtinchalik|временный|For now only.|임시 휴업이에요.|Temporarily closed.
+입국|n|entry (to a country)|davlatga kirish|въезд|Entering a country.|입국 심사를 받았어요.|I went through immigration.
+작품|n|work (of art)|asar|произведение|A creative work.|유명한 작품이에요.|It's a famous work.
+재주|n|talent|isteʼdod|способность|A skill.|재주가 많아요.|She's very talented.
+정의|n|justice; definition|adolat; taʼrif|справедливость; определение|Fairness; also a definition.|정의를 위해 싸워요.|We fight for justice.
+조교|n|teaching assistant|assistent|ассистент|A helper to a professor.|조교에게 물어보세요.|Ask the TA.
+조사|n|investigation, survey|tekshiruv|расследование, опрос|Looking into something.|조사 결과가 나왔어요.|The survey results came out.
+존경|n|respect|hurmat|уважение|Admiration.|존경하는 인물이 누구예요?|Who do you respect?
+줄곧|ad|all the while|doim|всё время|Continuously.|줄곧 기다렸어요.|I waited the whole time.
+진실|n|truth|haqiqat|правда|What is true.|진실을 말해 주세요.|Tell me the truth.
+진심|n|sincerity|samimiyat|искренность|True feelings.|진심으로 감사해요.|I sincerely thank you.
+짖다|v|to bark|vovullamoq|лаять|For a dog to bark.|개가 짖어요.|The dog is barking.
+짙다|a|to be dark, thick|quyuq|густой, тёмный|Deep in color.|안개가 짙어요.|The fog is thick.
+차차|ad|gradually|asta-sekin|постепенно|Little by little.|차차 나아질 거예요.|It'll get better gradually.
+체중|n|body weight|vazn|вес тела|How heavy you are.|체중이 늘었어요.|I gained weight.
+초보|n|beginner|yangi boshlovchi|новичок|Someone new to something.|저는 운전 초보예요.|I'm a beginner driver.
+최선|n|one's best|qoʻldan kelganini|всё возможное|The best effort.|최선을 다했어요.|I did my best.
+충격|n|shock|zarba|шок|A sudden upset.|큰 충격을 받았어요.|I was very shocked.
+털다|v|to shake off|qoqmoq|стряхивать|To brush off dust.|옷의 먼지를 털었어요.|I brushed the dust off my clothes.
+파다|v|to dig|qazimoq|копать|To make a hole.|땅을 팠어요.|I dug the ground.
+판매|n|sales|sotuv|продажа|Selling.|판매가 늘었어요.|Sales increased.
+포기|n|giving up|voz kechish|отказ|Stopping trying.|포기는 없어요.|There's no giving up.
+폭우|n|heavy rain|jala|ливень|Very heavy rain.|폭우가 쏟아졌어요.|Heavy rain poured down.
+학점|n|credit; grade|kredit; baho|зачётная единица; оценка|University credits or grades.|학점이 좋아요.|My grades are good.
+한편|n|on the other hand|boshqa tomondan|с другой стороны|Meanwhile.|한편 서울에서는 …|Meanwhile, in Seoul …
+호칭|n|form of address|murojaat shakli|обращение|What you call someone.|한국의 호칭은 어려워요.|Korean forms of address are hard.
+힘껏|ad|with all one's might|bor kuchi bilan|изо всех сил|Using all strength.|힘껏 달렸어요.|I ran with all my might.
+가계부|n|household account book|uy xarajatlari daftari|книга расходов|A book for family spending.|가계부를 써요.|I keep a household budget.
+가능성|n|possibility|imkoniyat|возможность|Chance of happening.|성공 가능성이 높아요.|The chance of success is high.
+가만히|ad|still, quietly|jim|тихо, неподвижно|Without moving.|가만히 있어요.|Stay still.
+간절히|ad|earnestly|chin dildan|страстно|With deep desire.|간절히 바라요.|I earnestly hope.
+강수량|n|rainfall|yogʻin miqdori|количество осадков|Amount of rain.|강수량이 적어요.|Rainfall is low.
+개방적|n|open-minded|ochiq fikrli|открытый|Accepting new ideas.|개방적인 사람이에요.|She's open-minded.
+거꾸로|ad|upside down, backward|teskari|наоборот|In reverse.|옷을 거꾸로 입었어요.|I wore my clothes inside out.
+건네다|v|to hand over|uzatmoq|передавать|To pass to someone.|편지를 건넸어요.|I handed over the letter.
+겉모습|n|outward appearance|tashqi koʻrinish|внешний вид|How something looks outside.|겉모습만 보지 마세요.|Don't judge by appearances.
+골고루|ad|evenly|teng|равномерно|Equally to all.|골고루 먹어요.|Eat a balanced diet.
+공통점|n|common point|umumiylik|общее|Something shared.|우리는 공통점이 많아요.|We have a lot in common.
+과소비|n|overspending|ortiqcha sarflash|перерасход|Spending too much.|과소비를 줄여요.|Cut down on overspending.
+관람객|n|visitor, spectator|tomoshabin|посетитель|A person viewing a show or exhibit.|관람객이 줄을 섰어요.|Visitors lined up.
+구두쇠|n|miser|xasis|скряга|A stingy person.|그는 구두쇠예요.|He's a miser.
+구르다|v|to roll|dumalamoq|катиться|To turn over and over.|공이 굴러갔어요.|The ball rolled away.
+구체적|n|specific|aniq|конкретный|Detailed.|구체적으로 말해 주세요.|Please be specific.
+기억력|n|memory (ability)|xotira|память|Ability to remember.|기억력이 좋아요.|I have a good memory.
+꿈꾸다|v|to dream|orzu qilmoq|мечтать|To hope for.|가수를 꿈꿔요.|I dream of being a singer.
+끊기다|v|to be cut off|uzilmoq|прерываться|To be stopped.|인터넷이 끊겼어요.|The internet cut out.
+날리다|v|to fly (something); to lose|uchirmoq; yoʻqotmoq|запускать; терять|To make fly; also to lose.|연을 날렸어요.|I flew a kite.
+낯설다|a|to be unfamiliar|notanish|незнакомый|New and strange.|모든 게 낯설어요.|Everything feels unfamiliar.
+너무나|ad|so very|juda ham|слишком|Extremely.|너무나 아름다워요.|It's so beautiful.
+노약자|n|the elderly and weak|qariyalar va zaiflar|пожилые и слабые|Old and frail people.|노약자석에 앉지 마세요.|Don't sit in seats for the elderly.
+눕히다|v|to lay down|yotqizmoq|укладывать|To make someone lie down.|아기를 침대에 눕혔어요.|I laid the baby on the bed.
+다리다|v|to iron|dazmollamoq|гладить|To press clothes.|셔츠를 다렸어요.|I ironed the shirt.
+담기다|v|to be contained|solinmoq|содержаться|To be put in.|마음이 담긴 선물이에요.|It's a gift from the heart.
+대기업|n|large corporation|yirik kompaniya|крупная компания|A big company.|대기업에 취직했어요.|I got a job at a big company.
+대도시|n|big city|katta shahar|большой город|A large city.|대도시에 살아요.|I live in a big city.
+대체로|ad|generally|umuman|в целом|On the whole.|대체로 만족해요.|I'm generally satisfied.
+둔하다|a|to be slow, dull|toʻmtoq|тупой, медлительный|Not quick.|감각이 둔해요.|My senses are dull.
+뒤늦다|a|to be belated|kechikkan|запоздалый|Coming late.|뒤늦게 알았어요.|I found out late.
+드물다|a|to be rare|kam uchraydigan|редкий|Not common.|이런 경우는 드물어요.|Such cases are rare.
+들이다|v|to let in; to spend|kiritmoq; sarflamoq|впускать; тратить|To let in; to put in time or money.|시간을 많이 들였어요.|I put in a lot of time.
+똑같이|ad|equally, the same|bir xil|одинаково|In the same way.|똑같이 나눴어요.|We split it equally.
+마감일|n|deadline|oxirgi muddat|крайний срок|The last day.|마감일이 내일이에요.|The deadline is tomorrow.
+마무리|n|finish, wrap-up|yakun|завершение|Finishing.|마무리를 잘했어요.|I wrapped it up well.
+마음씨|n|nature, heart|qalb|душа, нрав|A person's character.|마음씨가 착해요.|She's kind-hearted.
+말다툼|n|quarrel|janjal|ссора|An argument.|친구와 말다툼을 했어요.|I quarreled with my friend.
+맞벌이|n|dual income|ikkovi ishlash|работа обоих супругов|Both spouses working.|우리는 맞벌이 부부예요.|We're a dual-income couple.
+멍들다|v|to bruise|koʻkarmoq|появляется синяк|To get a bruise.|다리가 멍들었어요.|My leg got bruised.
+모처럼|ad|after a long time|uzoq vaqtdan soʻng|в кои-то веки|For once; rarely.|모처럼 쉬었어요.|I finally got some rest.
+밀리다|v|to be pushed; to pile up|surilmoq; toʻplanmoq|отталкиваться; накапливаться|To be pushed; for work to pile up.|일이 밀렸어요.|Work piled up.
+벗기다|v|to peel, take off|yechmoq, archmoq|снимать, очищать|To remove a cover.|껍질을 벗겼어요.|I peeled the skin.
+병들다|v|to fall ill|kasal boʻlmoq|заболевать|To become sick.|나무가 병들었어요.|The tree got sick.
+비교적|ad|relatively|nisbatan|сравнительно|Compared to others.|비교적 싸요.|It's relatively cheap.
+빼놓다|v|to leave out|chiqarib qoʻymoq|пропускать|To omit.|이름을 빼놓았어요.|I left out a name.
+사교적|n|sociable|kirishimli|общительный|Liking to meet people.|그는 사교적이에요.|He's sociable.
+살며시|ad|gently, softly|sekin|тихонько|Quietly and gently.|문을 살며시 열었어요.|I opened the door softly.
+살찌다|v|to gain weight|semirmoq|толстеть|To become fat.|살쪘어요.|I gained weight.
+생김새|n|looks|koʻrinish|внешность|How someone looks.|생김새가 비슷해요.|They look alike.
+생중계|n|live broadcast|jonli efir|прямая трансляция|Broadcasting live.|경기를 생중계해요.|The game is broadcast live.
+소규모|n|small-scale|kichik hajmli|небольшой|Small in size.|소규모 회사예요.|It's a small company.
+속이다|v|to deceive|aldamoq|обманывать|To trick.|사람을 속이면 안 돼요.|You must not deceive people.
+손잡이|n|handle|dasta|ручка|A part you hold.|손잡이를 잡으세요.|Hold the handle.
+수수료|n|fee, commission|komissiya|комиссия|A charge for a service.|수수료가 있어요.|There's a fee.
+숙이다|v|to bow (head)|egmoq|наклонять|To lower your head.|고개를 숙였어요.|I bowed my head.
+숨지다|v|to die|vafot etmoq|скончаться|To pass away.|사고로 숨졌어요.|He died in an accident.
+실리다|v|to be loaded; to be published|yuklanmoq; chop etilmoq|грузиться; публиковаться|To be put on; to appear in print.|신문에 기사가 실렸어요.|An article appeared in the newspaper.
+심지어|ad|even|hatto|даже|Used for surprising facts.|심지어 밥도 안 먹었어요.|He didn't even eat.
+아무튼|ad|anyway|nima boʻlsa ham|в любом случае|Regardless.|아무튼 고마워요.|Anyway, thanks.
+안기다|v|to be hugged|quchoqlanmoq|быть в объятиях|To be held in arms.|아기가 엄마에게 안겼어요.|The baby was held by its mother.
+앉히다|v|to seat|oʻtqazmoq|усаживать|To make someone sit.|아이를 의자에 앉혔어요.|I sat the child on the chair.
+어기다|v|to break (rule, promise)|buzmoq|нарушать|To not keep.|약속을 어겼어요.|He broke his promise.
+어느새|ad|before one knows|sezdirmay|незаметно|Without noticing.|어느새 봄이에요.|It's spring before you know it.
+어쩌면|ad|perhaps|balki|возможно|Maybe.|어쩌면 비가 올 거예요.|It might rain.
+어쩐지|ad|no wonder|bejiz emas|неудивительно|That explains it.|어쩐지 조용하더라.|No wonder it was quiet.
+어차피|ad|anyway|baribir|всё равно|In any case.|어차피 늦었어요.|We're late anyway.
+얼리다|v|to freeze (something)|muzlatmoq|замораживать|To make frozen.|물을 얼렸어요.|I froze water.
+엊그제|n|a few days ago|yaqinda|на днях|Just recently.|엊그제 만났어요.|We met just the other day.
+여쭈다|v|to ask (humble)|soʻramoq (hurmat)|спрашивать (вежл.)|A polite verb to ask elders.|선생님께 여쭤볼게요.|I'll ask the teacher.
+역사적|n|historic|tarixiy|исторический|Important in history.|역사적인 순간이에요.|It's a historic moment.
+영양소|n|nutrient|ozuqa moddasi|питательное вещество|A substance in food the body needs.|영양소가 풍부해요.|It's rich in nutrients.
+오가다|v|to come and go|borib-kelmoq|ходить туда-сюда|To go back and forth.|사람들이 오가요.|People come and go.
+의식주|n|food, clothing and shelter|kiyim, oziq va boshpana|еда, одежда, жильё|Basic needs of life.|의식주가 해결됐어요.|Our basic needs are met.
+의외로|ad|unexpectedly|kutilmaganda|неожиданно|Contrary to expectation.|의외로 쉬웠어요.|It was surprisingly easy.
+이해력|n|comprehension|tushunish qobiliyati|понимание|Ability to understand.|이해력이 빨라요.|He understands quickly.
+이해심|n|understanding (empathy)|tushunuvchanlik|понимание (чуткость)|Ability to understand others.|이해심이 많아요.|She's very understanding.
+인내심|n|patience|sabr|терпение|Ability to wait calmly.|인내심이 필요해요.|You need patience.
+인하다|v|to be due to|sababli|по причине|Caused by.|폭우로 인해 취소됐어요.|It was cancelled due to heavy rain.
+읽히다|v|to be read|oʻqilmoq|читаться|To be read by people.|많이 읽히는 책이에요.|It's a widely read book.
+잘나다|a|to be outstanding; to be good-looking|zoʻr|выдающийся|Excellent; also handsome.|잘난 척하지 마세요.|Don't show off.
+잡히다|v|to be caught|ushlanmoq|быть пойманным|To be caught.|물고기가 잡혔어요.|A fish was caught.
+적히다|v|to be written|yozilmoq|быть написанным|To be written down.|이름이 적혀 있어요.|A name is written on it.
+정상적|n|normal|meʼyoriy|нормальный|As usual.|정상적으로 작동해요.|It works normally.
+정신적|n|mental|ruhiy|психический|Of the mind.|정신적으로 힘들어요.|It's mentally tough.
+정치인|n|politician|siyosatchi|политик|A person in politics.|유명한 정치인이에요.|He's a famous politician.
+정치학|n|political science|siyosatshunoslik|политология|The study of politics.|정치학을 전공했어요.|I majored in political science.
+조르다|v|to pester|qistamoq|выпрашивать|To keep asking.|아이가 장난감을 사 달라고 졸라요.|The child pesters for a toy.
+좀처럼|ad|rarely|kamdan-kam|редко|Hardly ever.|좀처럼 화를 안 내요.|He rarely gets angry.
+좁히다|v|to narrow|toraytirmoq|сужать|To make narrower.|의견 차이를 좁혔어요.|We narrowed our differences.
+죽이다|v|to kill|oʻldirmoq|убивать|To end a life.|모기를 죽였어요.|I killed a mosquito.
+중요성|n|importance|ahamiyat|важность|How important.|교육의 중요성|The importance of education
+지르다|v|to yell|qichqirmoq|кричать|To shout loudly.|소리를 질렀어요.|I yelled.
+진하다|a|to be strong, dark|quyuq|крепкий, тёмный|Thick or deep.|커피가 진해요.|The coffee is strong.
+질기다|a|to be tough|qattiq, chidamli|жёсткий|Hard to chew or tear.|고기가 질겨요.|The meat is tough.
+집중력|n|concentration|diqqat|концентрация|Ability to focus.|집중력이 좋아요.|She has good focus.
+찢기다|v|to be torn|yirtilmoq|быть разорванным|To be ripped.|옷이 찢겼어요.|My clothes were torn.
+참을성|n|patience|sabr|терпеливость|Ability to endure.|참을성이 없어요.|He has no patience.
+초보자|n|beginner|yangi boshlovchi|новичок|A person just starting.|초보자도 할 수 있어요.|Even beginners can do it.
+최소한|n|at least|hech boʻlmaganda|как минимум|The minimum.|최소한 하루는 쉬세요.|Rest at least a day.
+탁하다|a|to be murky|loyqa|мутный|Not clear.|물이 탁해요.|The water is murky.
+편찮다|a|to be unwell (honorific)|betob (hurmat)|нездоров (вежл.)|A polite word for being sick.|할머니가 편찮으세요.|Grandma isn't well.
+펼치다|v|to unfold, spread|yoymoq|раскрывать|To open out.|지도를 펼쳤어요.|I spread out the map.
+험하다|a|to be rough, rugged|xatarli|крутой, опасный|Dangerous and difficult.|산길이 험해요.|The mountain path is rough.
+현대적|n|modern|zamonaviy|современный|Up to date.|현대적인 건물이에요.|It's a modern building.
+혼나다|v|to get scolded|tanbeh olmoq|получать нагоняй|To be told off.|엄마한테 혼났어요.|I got scolded by mom.
+가득하다|a|to be full|toʻla|полный|Filled up.|행복이 가득해요.|It's full of happiness.
+강화하다|v|to strengthen|kuchaytirmoq|усиливать|To make stronger.|보안을 강화했어요.|They tightened security.
+갸름하다|a|to be slender (face)|choʻziq|продолговатый|Long and thin (face).|얼굴이 갸름해요.|She has a slim face.
+건강식품|n|health food|sogʻlom ovqat|здоровая еда|Food good for health.|건강식품을 먹어요.|I eat health food.
+경솔하다|a|to be rash|shoshqaloq|опрометчивый|Acting without thinking.|경솔한 행동이었어요.|It was a rash act.
+고유하다|a|to be unique, native|oʻziga xos|присущий|Belonging only to one.|한국 고유의 문화예요.|It's a culture unique to Korea.
+곤란하다|a|to be difficult|noqulay|затруднительный|Awkward and hard.|대답하기 곤란해요.|It's hard to answer.
+공정하다|a|to be fair|adolatli|справедливый|Treating everyone equally.|공정한 경쟁이에요.|It's fair competition.
+과식하다|v|to overeat|koʻp yemoq|переедать|To eat too much.|과식했어요.|I overate.
+관계없다|a|to be irrelevant|aloqasiz|не иметь отношения|Not related.|나이는 관계없어요.|Age doesn't matter.
+구분하다|v|to distinguish|ajratmoq|различать|To tell apart.|색깔을 구분해요.|I distinguish colors.
+규제하다|v|to regulate|tartibga solmoq|регулировать|To control by rules.|정부가 규제해요.|The government regulates it.
+금지되다|v|to be banned|taqiqlanmoq|быть запрещённым|To be forbidden.|흡연이 금지돼요.|Smoking is banned.
+기울이다|v|to tilt; to pay (attention)|egmoq; qaratmoq|наклонять; уделять|To tilt; also to focus attention.|귀를 기울였어요.|I listened closely.
+깐깐하다|a|to be strict, picky|talabchan|придирчивый|Very particular.|선생님이 깐깐해요.|The teacher is strict.
+깨뜨리다|v|to break|sindirmoq|разбивать|To smash.|컵을 깨뜨렸어요.|I broke a cup.
+끊임없이|ad|constantly|toʻxtovsiz|непрерывно|Without stopping.|끊임없이 노력해요.|I constantly try.
+나아가다|v|to advance|oldinga bormoq|продвигаться|To move forward.|앞으로 나아가요.|Let's move forward.
+나아지다|v|to get better|yaxshilanmoq|улучшаться|To improve.|상황이 나아졌어요.|The situation improved.
+날아가다|v|to fly away|uchib ketmoq|улетать|To fly off.|새가 날아갔어요.|The bird flew away.
+너그럽다|a|to be generous|kechirimli|великодушный|Forgiving and kind.|너그럽게 용서해 주세요.|Please forgive generously.
+네모나다|a|to be square|toʻrtburchak|квадратный|Having four sides.|네모난 상자예요.|It's a square box.
+늘어서다|v|to line up|qator turmoq|выстраиваться|To stand in a row.|사람들이 늘어섰어요.|People lined up.
+담백하다|a|to be light (taste)|yengil (taʼm)|лёгкий (вкус)|Not greasy or strong.|맛이 담백해요.|The taste is light.
+당당하다|a|to be confident|dadil|уверенный|Self-assured.|당당하게 말했어요.|She spoke confidently.
+도전하다|v|to challenge|sinab koʻrmoq|бросать вызов|To try something hard.|새로운 일에 도전해요.|I'm taking on new work.
+돌아보다|v|to look back|orqaga qaramoq|оглядываться|To turn and look.|과거를 돌아봤어요.|I looked back on the past.
+돌아서다|v|to turn around|oʻgirilmoq|отворачиваться|To turn your body.|뒤로 돌아섰어요.|I turned around.
+동그랗다|a|to be round|dumaloq|круглый|Shaped like a circle.|눈이 동그래요.|Her eyes are round.
+둘러보다|v|to look around|aylanib koʻrmoq|осматриваться|To look all around.|가게를 둘러봤어요.|I looked around the shop.
+드러나다|v|to be revealed|oshkor boʻlmoq|обнаруживаться|To become visible.|진실이 드러났어요.|The truth came out.
+든든하다|a|to be reassuring; full|ishonchli; toʻq|надёжный; сытый|Feeling secure; also full from food.|아침을 먹어서 든든해요.|I'm full from breakfast.
+들어서다|v|to enter|kirmoq|входить|To step in.|집에 들어섰어요.|I stepped into the house.
+떠올리다|v|to recall|eslamoq|вспоминать|To bring to mind.|옛날을 떠올렸어요.|I recalled the old days.
+마땅하다|a|to be suitable|munosib|подходящий|Proper; deserved.|마땅한 장소가 없어요.|There's no suitable place.
+매콤하다|a|to be spicy|achchiqroq|островатый|Pleasantly spicy.|소스가 매콤해요.|The sauce is spicy.
+명랑하다|a|to be cheerful|quvnoq|жизнерадостный|Bright and happy.|성격이 명랑해요.|She's cheerful.
+문화유산|n|cultural heritage|madaniy meros|культурное наследие|Valued cultural things.|세계 문화유산이에요.|It's a world heritage site.
+바닥나다|v|to run out|tugamoq|заканчиваться|To be used up.|돈이 바닥났어요.|I ran out of money.
+밤새우다|v|to stay up all night|tunni bedor oʻtkazmoq|не спать ночь|To not sleep all night.|시험공부로 밤새웠어요.|I pulled an all-nighter studying.
+방지하다|v|to prevent|oldini olmoq|предотвращать|To stop from happening.|사고를 방지해요.|We prevent accidents.
+방치하다|v|to neglect|qarovsiz qoldirmoq|оставлять без присмотра|To leave alone.|쓰레기를 방치하면 안 돼요.|Don't leave trash lying around.
+버릇없다|a|to be rude|odobsiz|невоспитанный|Having bad manners.|버릇없는 아이예요.|He's a rude kid.
+부서지다|v|to break|sinmoq|ломаться|To fall apart.|의자가 부서졌어요.|The chair broke.
+분리수거|n|recycling|chiqindilarni ajratish|раздельный сбор|Sorting trash for recycling.|분리수거를 해요.|We sort recycling.
+불어나다|v|to swell|koʻpaymoq|разрастаться|To increase greatly.|강물이 불어났어요.|The river swelled.
+사회생활|n|social life; working life|ijtimoiy hayot|работа, общественная жизнь|Life in society, especially work.|사회생활이 힘들어요.|Working life is tough.
+살아오다|v|to have lived|yashab kelmoq|прожить|To have lived until now.|30년을 살아왔어요.|I've lived 30 years.
+상담하다|v|to consult|maslahatlashmoq|консультироваться|To get advice.|선생님과 상담했어요.|I consulted with my teacher.
+상쾌하다|a|to be refreshing|tetik|бодрящий|Fresh and pleasant.|아침 공기가 상쾌해요.|The morning air is refreshing.
+생겨나다|v|to come into being|paydo boʻlmoq|возникать|To appear.|새 가게가 생겨났어요.|New shops appeared.
+생생하다|a|to be vivid|yorqin|яркий, живой|Clear and lively.|기억이 생생해요.|The memory is vivid.
+서늘하다|a|to be cool|salqin|прохладный|Pleasantly cool.|날씨가 서늘해요.|The weather is cool.
+선명하다|a|to be clear, vivid|aniq|чёткий|Sharp and distinct.|화면이 선명해요.|The screen is clear.
+설득하다|v|to persuade|ishontirmoq|убеждать|To convince.|부모님을 설득했어요.|I persuaded my parents.
+성실하다|a|to be diligent|halol, mehnatkash|добросовестный|Hardworking and honest.|그는 성실해요.|He's diligent.
+소박하다|a|to be simple, modest|sodda|скромный|Plain and humble.|소박한 집이에요.|It's a modest house.
+수선하다|v|to mend|taʼmirlamoq|чинить (одежду)|To repair clothes.|바지를 수선했어요.|I had my pants mended.
+시인하다|v|to admit|tan olmoq|признавать|To confess.|잘못을 시인했어요.|He admitted his wrongdoing.
+시행하다|v|to implement|joriy qilmoq|вводить в действие|To put into effect.|새 법을 시행해요.|A new law takes effect.
+신비롭다|a|to be mysterious|sirli|таинственный|Strange and wonderful.|신비로운 풍경이에요.|It's a mysterious landscape.
+실망하다|v|to be disappointed|hafsalasi pir boʻlmoq|разочаровываться|To feel let down.|결과에 실망했어요.|I was disappointed with the result.
+쏟아지다|v|to pour down|quyilmoq|литься|To spill or pour heavily.|비가 쏟아졌어요.|Rain poured down.
+알아듣다|v|to understand (hearing)|tushunmoq (eshitib)|понимать на слух|To understand what you hear.|잘 알아들었어요.|I understood well.
+알아주다|v|to appreciate|qadrlamoq|ценить|To recognize someone's worth.|제 마음을 알아줘요.|Please understand how I feel.
+앞당기다|v|to move up (earlier)|oldinga surmoq|переносить на более раннее|To make earlier.|일정을 앞당겼어요.|We moved up the schedule.
+야기하다|v|to cause|keltirib chiqarmoq|вызывать|To bring about.|문제를 야기했어요.|It caused problems.
+야단치다|v|to scold|urishmoq|ругать|To tell off.|아이를 야단쳤어요.|I scolded the child.
+엄청나다|a|to be enormous|ulkan|огромный|Very great.|엄청난 인기예요.|It's enormously popular.
+엉뚱하다|a|to be odd, unexpected|gʻalati|странный|Strange and off-topic.|엉뚱한 대답을 했어요.|He gave an odd answer.
+엎드리다|v|to lie face down|yuztuban yotmoq|ложиться ничком|To lie on your stomach.|바닥에 엎드렸어요.|I lay face down on the floor.
+영원하다|a|to be eternal|abadiy|вечный|Lasting forever.|영원한 사랑|Eternal love
+완화하다|v|to ease|yumshatmoq|смягчать|To make less strict.|규제를 완화했어요.|They eased regulations.
+유발하다|v|to trigger|sabab boʻlmoq|провоцировать|To cause.|스트레스를 유발해요.|It causes stress.
+유쾌하다|a|to be pleasant|xushchaqchaq|весёлый|Cheerful and fun.|유쾌한 사람이에요.|He's a cheerful person.
+의사소통|n|communication|muloqot|общение|Exchanging ideas.|의사소통이 중요해요.|Communication is important.
+이리저리|ad|here and there|u yoq-bu yoqqa|туда-сюда|In various directions.|이리저리 찾아봤어요.|I looked here and there.
+인정받다|v|to be recognized|tan olinmoq|получать признание|To be acknowledged.|실력을 인정받았어요.|My skills were recognized.
+일으키다|v|to raise; to cause|turgʻizmoq; keltirib chiqarmoq|поднимать; вызывать|To lift up; to bring about.|사고를 일으켰어요.|He caused an accident.
+작아지다|v|to get smaller|kichraymoq|уменьшаться|To become small.|옷이 작아졌어요.|My clothes got too small.
+전망하다|v|to forecast|bashorat qilmoq|прогнозировать|To predict the future.|경제가 좋아질 거라고 전망해요.|They forecast the economy will improve.
+조사하다|v|to investigate|tekshirmoq|расследовать|To look into.|원인을 조사했어요.|They investigated the cause.
+진학하다|v|to go on to (school)|davom ettirmoq (oʻqish)|поступать (в след. ступень)|To go to a higher school.|대학에 진학했어요.|I went on to university.
+쫓아내다|v|to drive out|haydab chiqarmoq|выгонять|To force out.|파리를 쫓아냈어요.|I shooed the fly away.
+찜통더위|n|sweltering heat|jazirama|духота|Very hot humid weather.|찜통더위가 계속돼요.|The sweltering heat continues.
+충고하다|v|to advise|maslahat bermoq|советовать|To give advice.|친구에게 충고했어요.|I advised my friend.
+친숙하다|a|to be familiar|tanish|знакомый|Well-known and comfortable.|친숙한 노래예요.|It's a familiar song.
+커다랗다|a|to be huge|ulkan|огромный|Very big.|커다란 나무예요.|It's a huge tree.
+틀림없다|a|to be certain|shubhasiz|несомненный|Without doubt.|그가 범인이 틀림없어요.|He must be the culprit.
+하루하루|n|day by day|kundan-kunga|день за днём|Each day.|하루하루가 소중해요.|Every day is precious.
+하마터면|ad|nearly|sal boʻlmasa|чуть не|Almost (something bad).|하마터면 넘어질 뻔했어요.|I nearly fell.
+허락하다|v|to permit|ruxsat bermoq|разрешать|To allow.|부모님이 허락했어요.|My parents allowed it.
+황당하다|a|to be absurd|aql bovar qilmas|нелепый|Ridiculous.|황당한 일이 있었어요.|Something absurd happened.
+흘러가다|v|to flow away|oqib ketmoq|утекать|To flow by.|시간이 흘러가요.|Time flows by.
+희미하다|a|to be faint|xira|тусклый|Not clear.|기억이 희미해요.|The memory is faint.
+내버려두다|v|to leave alone|tinch qoʻymoq|оставлять в покое|To not bother.|저를 내버려두세요.|Leave me alone.
+돌려보내다|v|to send back|qaytarib yubormoq|отправлять обратно|To return.|선물을 돌려보냈어요.|I sent the gift back.
+되돌아보다|v|to look back on|ortga nazar tashlamoq|оглядываться назад|To reflect on the past.|한 해를 되돌아봤어요.|I looked back on the year.
+뛰어다니다|v|to run around|yugurib yurmoq|бегать|To run here and there.|아이들이 뛰어다녀요.|The kids run around.
+뜨거워지다|v|to get hot|qizimoq|нагреваться|To become hot.|날씨가 뜨거워졌어요.|The weather got hot.
+마무리하다|v|to wrap up|yakunlamoq|завершать|To finish off.|일을 마무리했어요.|I wrapped up the work.
+망가뜨리다|v|to break|buzmoq|ломать|To damage.|장난감을 망가뜨렸어요.|I broke the toy.
+머뭇거리다|v|to hesitate|ikkilanmoq|мешкать|To pause unsure.|대답을 머뭇거렸어요.|I hesitated to answer.
+무서워하다|v|to be afraid|qoʻrqmoq|бояться|To fear.|개를 무서워해요.|I'm afraid of dogs.
+받아들이다|v|to accept|qabul qilmoq|принимать|To take in.|의견을 받아들였어요.|I accepted the opinion.
+불가능하다|a|to be impossible|imkonsiz|невозможный|Cannot be done.|불가능한 일은 없어요.|Nothing is impossible.
+불평등하다|a|to be unequal|tengsiz|неравный|Not fair.|불평등한 사회|An unequal society
+알아맞히다|v|to guess right|topmoq|угадывать|To guess correctly.|정답을 알아맞혔어요.|I guessed the answer.
+오르내리다|v|to go up and down|chiqib-tushmoq|подниматься и спускаться|To rise and fall.|계단을 오르내려요.|I go up and down the stairs.
+쫓아다니다|v|to chase around|ortidan yurmoq|бегать за кем-то|To follow persistently.|팬들이 가수를 쫓아다녀요.|Fans follow the singer around.
+찾아다니다|v|to go around looking|izlab yurmoq|искать повсюду|To search in many places.|맛집을 찾아다녀요.|I go around looking for good restaurants.
+채식주의자|n|vegetarian|vegetarian|вегетарианец|A person who doesn't eat meat.|저는 채식주의자예요.|I'm a vegetarian.
+겉|n|outside, surface|tashqi tomon|внешняя сторона|The outer part.|겉은 딱딱해요.|The outside is hard.
+논|n|rice paddy|sholipoya|рисовое поле|A wet field for rice.|논에서 일해요.|They work in the rice paddy.
+놈|n|guy, fellow (rude)|yigit (qoʻpol)|парень (грубо)|A rough word for a man.|나쁜 놈|A bad guy
+데|n|place|joy|место|A place (used after a verb).|아픈 데가 있어요?|Is there anywhere that hurts?
+동|n|neighborhood (dong); east|mahalla; sharq|квартал; восток|A city district; also east.|어느 동에 살아요?|Which dong do you live in?
+암|n|cancer|saraton|рак|A serious disease.|암을 일찍 발견했어요.|They found the cancer early.
+용|n|dragon|ajdar|дракон|A mythical creature.|용띠예요.|I was born in the Year of the Dragon.
+웬|de|what (kind of), why|qanday|какой (удивление)|Used in surprise.|웬 꽃이에요?|What are these flowers for?
+줌|n|handful|hovuch|горсть|The amount in a hand.|쌀 한 줌|A handful of rice
+채|n|counter for houses|uy (sanoq)|счётное для домов|Counter for buildings.|집 두 채|Two houses
+가뭄|n|drought|qurgʻoqchilik|засуха|A long time without rain.|가뭄이 심해요.|The drought is severe.
+강습|n|lesson, class|darslar|курсы|A short training course.|수영 강습을 받아요.|I take swimming lessons.
+거부|n|refusal|rad etish|отказ|Saying no.|거부 의사를 밝혔어요.|He expressed refusal.
+결론|n|conclusion|xulosa|вывод|The final decision.|결론을 내렸어요.|We reached a conclusion.
+결말|n|ending|yakun|концовка|How a story ends.|영화 결말이 슬퍼요.|The movie's ending is sad.
+결심|n|resolution|qaror|решение|A firm decision.|새해 결심을 했어요.|I made a New Year's resolution.
+경력|n|career, experience|ish tajribasi|опыт работы|Work history.|경력이 5년이에요.|I have 5 years of experience.
+고용|n|employment|ishga olish|наём|Hiring workers.|고용이 늘었어요.|Employment increased.
+곧다|a|to be straight|toʻgʻri|прямой|Not bent.|길이 곧아요.|The road is straight.
+곳곳|n|everywhere|har yerda|повсюду|Here and there.|곳곳에 꽃이 피었어요.|Flowers bloomed everywhere.
+공통|n|common|umumiy|общий|Shared.|공통 관심사가 있어요.|We share interests.
+과속|n|speeding|tezlikni oshirish|превышение скорости|Driving too fast.|과속은 위험해요.|Speeding is dangerous.
+과음|n|excessive drinking|haddan ziyod ichish|чрезмерное питьё|Drinking too much alcohol.|과음하지 마세요.|Don't drink too much.
+과장|n|exaggeration; section chief|boʻrttirish; boʻlim boshligʻi|преувеличение; заведующий|Exaggerating; also a manager title.|과장님께 보고했어요.|I reported to the section chief.
+관람|n|viewing|tomosha|просмотр|Watching a show.|관람 시간은 두 시간이에요.|The viewing time is two hours.
+교정|n|correction; campus|tuzatish; kampus|исправление; кампус|Correcting; also school grounds.|치아 교정을 했어요.|I got braces.
+국외|n|abroad|xorij|за рубежом|Outside the country.|국외로 나갔어요.|He went abroad.
+굳이|ad|bother to, insist on|ataylab|непременно|Going out of your way.|굳이 올 필요 없어요.|There's no need to come.
+굴뚝|n|chimney|moʻri|труба (дымовая)|A pipe for smoke.|굴뚝에서 연기가 나요.|Smoke comes from the chimney.
+귀신|n|ghost|arvoh|призрак|A spirit of the dead.|귀신이 무서워요.|I'm scared of ghosts.
+금지|n|ban|taqiq|запрет|Not allowed.|주차 금지|No parking
+기혼|n|married|turmush qurgan|женатый|Being married.|기혼 여성|Married women
+김장|n|kimjang (kimchi making)|kimjang|кимджан|Making winter kimchi.|김장을 했어요.|We made winter kimchi.
+난방|n|heating|isitish|отопление|Keeping a room warm.|난방을 켰어요.|I turned on the heat.
+네모|n|square|toʻrtburchak|квадрат|A four-sided shape.|네모를 그리세요.|Draw a square.
+노선|n|route|yoʻnalish|маршрут|A bus or train line.|버스 노선이 바뀌었어요.|The bus route changed.
+녹음|n|recording|yozib olish|запись|Recording sound.|목소리를 녹음했어요.|I recorded my voice.
+능률|n|efficiency|samaradorlik|эффективность|Working well.|능률이 올랐어요.|Efficiency went up.
+다방|n|tea room (old café)|choyxona|чайная (старая)|An old-style coffee shop.|옛날 다방에 갔어요.|We went to an old tea room.
+당시|n|at that time|oʻsha paytda|в то время|Then.|당시에는 몰랐어요.|I didn't know at the time.
+당황|n|embarrassment|sarosima|растерянность|Being flustered.|당황스러워요.|I'm embarrassed.
+대리|n|deputy; proxy|oʻrinbosar|заместитель; доверенный|Assistant manager; also acting for someone.|대리 운전을 불렀어요.|I called a designated driver.
+대사|n|line (in a play); ambassador|replika; elchi|реплика; посол|Spoken lines; also an ambassador.|대사를 외웠어요.|I memorized my lines.
+대충|ad|roughly|taxminan|кое-как|Not carefully.|대충 청소했어요.|I cleaned roughly.
+독감|n|flu|gripp|грипп|A bad cold.|독감에 걸렸어요.|I caught the flu.
+때다|v|to burn (fuel)|yoqmoq|топить|To light fuel for heat.|장작을 땠어요.|We burned firewood.
+매체|n|medium, media|vosita|средство (СМИ)|A means of communication.|다양한 매체|Various media
+멸종|n|extinction|yoʻqolib ketish|вымирание|Dying out.|멸종 위기 동물|Endangered animals
+명예|n|honor|sharaf|честь|Respect and good name.|명예를 지켰어요.|He kept his honor.
+명품|n|luxury goods|brend mahsulot|люкс|Expensive brand items.|명품 가방이에요.|It's a luxury bag.
+모집|n|recruitment|qabul|набор|Gathering people.|회원 모집|Recruiting members
+모피|n|fur|moʻyna|мех|Animal fur.|모피 코트|A fur coat
+목숨|n|life|jon|жизнь|One's life.|목숨을 구했어요.|He saved a life.
+무시|n|ignoring|eʼtiborsizlik|игнорирование|Disregarding.|무시하지 마세요.|Don't ignore me.
+묵념|n|silent prayer|sukut|минута молчания|A moment of silence.|묵념을 했어요.|We observed a moment of silence.
+반달|n|half-moon|yarim oy|полумесяц|A half moon.|반달이 떴어요.|A half moon rose.
+반죽|n|dough|xamir|тесто|Mixed flour and water.|반죽을 만들었어요.|I made dough.
+발급|n|issuance|berish|выдача|Officially issuing.|여권 발급|Passport issuance
+배웅|n|seeing off|kuzatish|проводы|Going with someone who leaves.|공항까지 배웅했어요.|I saw him off at the airport.
+벌금|n|fine|jarima|штраф|Money paid as a penalty.|벌금을 냈어요.|I paid a fine.
+베다|v|to cut|kesmoq|резать|To cut with a blade.|손을 베었어요.|I cut my hand.
+복권|n|lottery ticket|lotereya|лотерея|A ticket for a prize draw.|복권에 당첨됐어요.|I won the lottery.
+복지|n|welfare|farovonlik|благосостояние|Well-being; social support.|복지 제도|Welfare system
+본문|n|main text|asosiy matn|основной текст|The main body of text.|본문을 읽으세요.|Read the main text.
+비중|n|proportion, weight|ulush|доля|Relative importance.|비중이 커요.|It takes a large share.
+사건|n|incident|voqea|событие, инцидент|Something that happens.|큰 사건이 일어났어요.|A big incident happened.
+사원|n|employee|xodim|сотрудник|A company worker.|신입 사원이에요.|I'm a new employee.
+상점|n|shop|doʻkon|магазин|A store.|상점이 많아요.|There are many shops.
+상표|n|brand, label|tovar belgisi|марка|A brand name.|유명한 상표|A famous brand
+생략|n|omission|qisqartirish|пропуск|Leaving out.|자세한 설명은 생략할게요.|I'll skip the details.
+서적|n|books|kitoblar|книги|Books (formal).|외국 서적|Foreign books
+성과|n|result, achievement|natija|результат|What is achieved.|좋은 성과를 냈어요.|We got good results.
+세모|n|triangle|uchburchak|треугольник|A three-sided shape.|세모 모양이에요.|It's triangular.
+손실|n|loss|zarar|потеря, убыток|Losing money.|큰 손실을 봤어요.|We suffered a big loss.
+수치|n|figure; shame|raqam; uyat|показатель; стыд|A number; also shame.|수치가 높아요.|The figure is high.
+습기|n|moisture|namlik|влага|Damp.|습기가 많아요.|It's damp.
+승진|n|promotion|lavozim oshishi|повышение|Moving up at work.|승진을 축하해요.|Congrats on your promotion.
+시도|n|attempt|urinish|попытка|A try.|여러 번 시도했어요.|I tried several times.
+신뢰|n|trust|ishonch|доверие|Belief in honesty.|신뢰가 중요해요.|Trust matters.
+신용|n|credit, trust|kredit, ishonch|кредит, доверие|Trustworthiness; credit.|신용 카드|Credit card
+신혼|n|newlywed|yangi turmush|молодожёны|Newly married.|신혼부부예요.|We're newlyweds.
+실시|n|implementation|oʻtkazish|проведение|Carrying out.|시험 실시|Holding an exam
+싫증|n|boredom, weariness|zerikish|надоедание|Losing interest.|금방 싫증을 내요.|He gets bored quickly.
+심리|n|psychology|ruhiyat|психология|State of mind.|사람의 심리|Human psychology
+썩다|v|to rot|chirimoq|гнить|To go bad.|사과가 썩었어요.|The apple rotted.
+썰매|n|sled|chana|санки|A vehicle on snow.|썰매를 탔어요.|I rode a sled.
+씨름|n|ssireum (Korean wrestling)|ssirim (koreys kurashi)|сирым|Traditional Korean wrestling.|씨름 대회|A ssireum match
+악몽|n|nightmare|dahshatli tush|кошмар|A bad dream.|악몽을 꿨어요.|I had a nightmare.
+앞날|n|future|kelajak|будущее|Days ahead.|앞날이 밝아요.|The future looks bright.
+양반|n|yangban (nobleman); gentleman|zodagon|дворянин; джентльмен|Old noble class; also a decent man.|양반 집안|A noble family
+엔진|n|engine|dvigatel|двигатель|A machine that gives power.|엔진이 고장 났어요.|The engine broke.
+여성|n|woman|ayol|женщина|Female.|여성 전용|Women only
+연인|n|lovers|sevishganlar|влюблённые|A couple in love.|연인들이 많아요.|There are many couples.
+연주|n|performance (music)|ijro|исполнение|Playing music.|피아노 연주|Piano performance
+열정|n|passion|ishtiyoq|страсть|Strong enthusiasm.|열정이 있어요.|She has passion.
+영감|n|inspiration; old man|ilhom; chol|вдохновение; старик|Inspiration; also an old man.|영감을 받았어요.|I got inspired.
+영양|n|nutrition|ozuqa|питание|Food value.|영양이 풍부해요.|It's nutritious.
+의식|n|consciousness; ceremony|ong; marosim|сознание; церемония|Awareness; also a ritual.|의식을 잃었어요.|He lost consciousness.
+의심|n|doubt|shubha|сомнение|Not trusting.|의심이 많아요.|He's suspicious.
+이내|n|within|ichida|в пределах|Inside a limit.|일주일 이내에 오세요.|Come within a week.
+이혼|n|divorce|ajralish|развод|Ending a marriage.|이혼율이 높아요.|The divorce rate is high.
+인간|n|human|inson|человек|A person.|인간은 사회적 동물이에요.|Humans are social animals.
+인식|n|awareness, perception|tushuncha|осознание|Understanding something.|인식이 바뀌었어요.|Perceptions changed.
+일반|n|general|umumiy|общий|Ordinary.|일반 사람|Ordinary people
+일생|n|lifetime|butun umr|вся жизнь|One's whole life.|일생에 한 번|Once in a lifetime
+임금|n|wages; king|ish haqi; podshoh|зарплата; король|Pay; also a king.|임금이 올랐어요.|Wages went up.
+자녀|n|children|farzandlar|дети|Sons and daughters.|자녀가 둘이에요.|I have two children.
+자아|n|self, ego|oʻzlik|я, эго|One's sense of self.|자아를 찾아요.|I'm finding myself.
+잔디|n|lawn|maysa|газон|Short grass.|잔디에 앉았어요.|I sat on the lawn.
+장래|n|future|kelajak|будущее|Your future.|장래 희망이 뭐예요?|What do you want to be?
+장화|n|rain boots|etik|резиновые сапоги|Tall boots.|장화를 신었어요.|I put on rain boots.
+재해|n|disaster|ofat|бедствие|A natural disaster.|자연 재해|Natural disaster
+적성|n|aptitude|qobiliyat|склонность|Natural ability.|적성에 맞아요.|It suits my aptitude.
+전국|n|nationwide|butun mamlakat|вся страна|The whole country.|전국에 비가 와요.|It's raining nationwide.
+전원|n|power; everyone; countryside|elektr; hamma; qishloq|питание; все; сельская местность|Power supply; everyone; also country.|전원을 끄세요.|Turn off the power.
+전자|n|electronic; former|elektron; birinchi|электронный; первый|Electronic; also the former.|전자 제품|Electronic products
+전쟁|n|war|urush|война|Fighting between countries.|전쟁은 무서워요.|War is terrifying.
+정신|n|mind, spirit|ruh|дух, сознание|The mind.|정신이 없어요.|I'm so busy I can't think.
+종종|ad|often|tez-tez|часто|Sometimes, often.|종종 만나요.|We meet often.
+주요|n|main|asosiy|главный|Most important.|주요 뉴스|Top news
+중고|n|used, secondhand|ishlatilgan|подержанный|Previously owned.|중고차를 샀어요.|I bought a used car.
+중심|n|center|markaz|центр|The middle point.|도시 중심|The city center
+증가|n|increase|oʻsish|рост|Becoming more.|인구 증가|Population increase
+질서|n|order|tartib|порядок|Proper arrangement.|질서를 지켜요.|Keep order.
+쫓다|v|to chase|quvmoq|гнаться|To run after.|고양이가 쥐를 쫓아요.|The cat chases the mouse.
+차별|n|discrimination|kamsitish|дискриминация|Unfair treatment.|차별은 나빠요.|Discrimination is wrong.
+차츰|ad|gradually|asta-sekin|постепенно|Little by little.|차츰 익숙해졌어요.|I gradually got used to it.
+찬성|n|agreement|qoʻllab-quvvatlash|согласие|Approving.|저는 찬성이에요.|I'm in favor.
+참여|n|participation|ishtirok|участие|Taking part.|많은 참여 부탁드려요.|We ask for your participation.
+천국|n|heaven|jannat|рай|Paradise.|여기는 천국이에요.|This is heaven.
+청년|n|young person|yigit|молодёжь|A young adult.|청년 실업|Youth unemployment
+최후|n|the last|oxirgi|последний|The very end.|최후의 승리|The final victory
+충고|n|advice|maslahat|совет|Advice.|충고를 들었어요.|I listened to the advice.
+토론|n|debate|munozara|дебаты|Discussing opinions.|토론을 했어요.|We had a debate.
+통증|n|pain|ogʻriq|боль|Physical pain.|통증이 심해요.|The pain is severe.
+투표|n|vote|ovoz berish|голосование|Choosing by voting.|투표하러 갔어요.|I went to vote.
+튀다|v|to bounce, splash|sakramoq, sachramoq|отскакивать, брызгать|To jump up; to splash.|물이 튀었어요.|Water splashed.
+편식|n|picky eating|tanlab ovqatlanish|избирательность в еде|Eating only some foods.|편식하지 마세요.|Don't be a picky eater.
+폭설|n|heavy snow|qalin qor|сильный снегопад|A lot of snow.|폭설이 내렸어요.|Heavy snow fell.
+표어|n|slogan|shior|лозунг|A short motto.|표어를 만들었어요.|We made a slogan.
+표지|n|cover; sign|muqova; belgi|обложка; знак|A book cover; also a sign.|책 표지가 예뻐요.|The book cover is pretty.
+품절|n|sold out|tugagan|распродано|Out of stock.|품절됐어요.|It's sold out.
+핑계|n|excuse|bahona|предлог|A reason to avoid something.|핑계 대지 마세요.|Don't make excuses.
+하도|ad|so much|juda|настолько|So very.|하도 피곤해서 잤어요.|I was so tired I slept.
+학력|n|education level|maʼlumot darajasi|образование|One's schooling.|학력이 높아요.|He's highly educated.
+학문|n|learning, scholarship|ilm|наука|Academic study.|학문을 연구해요.|I pursue scholarship.
+학자|n|scholar|olim|учёный|An academic.|유명한 학자예요.|He's a famous scholar.
+한계|n|limit|chegara|предел|The furthest point.|한계를 넘었어요.|I went beyond my limit.
+한숨|n|sigh|xoʻrsinish|вздох|A long breath out.|한숨을 쉬었어요.|I sighed.
+한창|n|peak, height|ayni chogʻi|разгар|The busiest point.|벚꽃이 한창이에요.|The cherry blossoms are at their peak.
+해설|n|commentary|sharh|комментарий|Explanation.|경기 해설|Game commentary
+향수|n|perfume; nostalgia|atir; sogʻinch|духи; ностальгия|Perfume; also homesickness.|향수를 뿌렸어요.|I put on perfume.
+후기|n|review|sharh|отзыв|A written review.|후기를 남겼어요.|I left a review.
+후반|n|second half|ikkinchi yarmi|вторая половина|The latter half.|후반에 골을 넣었어요.|They scored in the second half.
+희다|a|to be white|oq|белый|White in color.|피부가 희어요.|Her skin is fair.
+가족적|n|family-like|oilaviy|семейный|Warm like a family.|가족적인 분위기|A family atmosphere
+값싸다|a|to be cheap|arzon|дешёвый|Low price.|값싼 물건|Cheap goods
+건망증|n|forgetfulness|unutuvchanlik|забывчивость|Forgetting easily.|건망증이 심해요.|I'm very forgetful.
+고령화|n|aging (society)|qarish|старение (общества)|Becoming older on average.|고령화 사회|An aging society
+궁금증|n|curiosity|qiziqish|любопытство|Wanting to know.|궁금증이 풀렸어요.|My curiosity was satisfied.
+긴장감|n|tension|tanglik|напряжение|Feeling of tension.|긴장감이 느껴져요.|I can feel the tension.
+꾸짖다|v|to scold|koyimoq|бранить|To criticize angrily.|선생님이 학생을 꾸짖었어요.|The teacher scolded the student.
+꿰매다|v|to sew up|tikmoq|зашивать|To stitch.|구멍을 꿰맸어요.|I sewed up the hole.
+끌리다|v|to be attracted|jalb boʻlmoq|тянуться|To be drawn to.|그 사람에게 끌려요.|I'm drawn to that person.
+끼우다|v|to insert|kiritmoq|вставлять|To put between.|사진을 끼웠어요.|I inserted the photo.
+나무꾼|n|woodcutter|oʻtinchi|дровосек|A person who cuts wood.|나무꾼과 선녀|The Woodcutter and the Fairy
+나서다|v|to step forward|oldinga chiqmoq|выступать вперёд|To come forward.|제가 나설게요.|I'll step up.
+내용물|n|contents|ichidagisi|содержимое|What is inside.|내용물을 확인하세요.|Check the contents.
+내주다|v|to give, hand over|bermoq|отдавать|To give up.|자리를 내줬어요.|I gave up my seat.
+냉방병|n|air-conditioning sickness|konditsioner kasalligi|болезнь от кондиционера|Illness from too much AC.|냉방병에 걸렸어요.|I got sick from the AC.
+능동적|n|active|faol|активный|Acting on your own.|능동적으로 일해요.|I work proactively.
+다지다|v|to mince; to firm up|maydalamoq; mustahkamlamoq|рубить; укреплять|To chop finely; to strengthen.|마늘을 다졌어요.|I minced garlic.
+단순히|ad|simply|shunchaki|просто|Only.|단순히 재미로 해요.|I do it just for fun.
+담그다|v|to make (kimchi); to soak|tuzlamoq; botirmoq|заквашивать; замачивать|To pickle; to dip in.|김치를 담갔어요.|I made kimchi.
+더하다|v|to add|qoʻshmoq|прибавлять|To add.|2에 3을 더하세요.|Add 3 to 2.
+들키다|v|to be caught|qoʻlga tushmoq|попадаться|To be found out.|거짓말이 들켰어요.|My lie was found out.
+만족감|n|satisfaction|qoniqish|удовлетворённость|A feeling of being satisfied.|만족감을 느꼈어요.|I felt satisfied.
+매력적|n|attractive|jozibali|привлекательный|Charming.|매력적인 사람|An attractive person
+매출액|n|sales revenue|savdo hajmi|выручка|Total sales.|매출액이 늘었어요.|Sales revenue rose.
+며느리|n|daughter-in-law|kelin|невестка|A son's wife.|며느리가 착해요.|The daughter-in-law is kind.
+목적지|n|destination|manzil|пункт назначения|Where you are going.|목적지에 도착했어요.|We reached the destination.
+무더위|n|sweltering heat|jazirama|духота|Hot, humid weather.|무더위가 계속돼요.|The heat continues.
+무덥다|a|to be hot and humid|dim|душный|Muggy.|날씨가 무더워요.|It's muggy.
+무소식|n|no news|xabarsizlik|отсутствие вестей|Having no news.|무소식이 희소식이에요.|No news is good news.
+문제점|n|problem|muammo|проблема|A problem point.|문제점을 찾았어요.|I found the problem.
+문화적|n|cultural|madaniy|культурный|Related to culture.|문화적 차이|Cultural differences
+바느질|n|sewing|tikish|шитьё|Sewing by hand.|바느질을 해요.|I sew.
+발걸음|n|footstep|qadam|шаги|A step.|발걸음이 가벼워요.|My steps are light.
+번갈다|v|to take turns|navbatlashmoq|чередовать|To alternate.|번갈아 운전했어요.|We took turns driving.
+벌리다|v|to open wide|ochmoq|раскрывать|To open apart.|입을 벌리세요.|Open your mouth.
+범죄율|n|crime rate|jinoyat darajasi|уровень преступности|How much crime.|범죄율이 낮아요.|The crime rate is low.
+부잣집|n|rich family|boy oila|богатая семья|A wealthy household.|부잣집 아들|A rich family's son
+불면증|n|insomnia|uyqusizlik|бессонница|Trouble sleeping.|불면증이 있어요.|I have insomnia.
+불안감|n|anxiety|xavotir|тревога|A feeling of unease.|불안감을 느꼈어요.|I felt anxious.
+불조심|n|fire safety|olovdan ehtiyot|осторожно с огнём|Being careful with fire.|불조심하세요.|Be careful with fire.
+비관적|n|pessimistic|pessimistik|пессимистичный|Expecting the worst.|비관적으로 생각하지 마세요.|Don't be pessimistic.
+뻔하다|a|to be obvious|aniq|очевидный|Clearly expected.|결과는 뻔해요.|The result is obvious.
+서서히|ad|slowly, gradually|asta-sekin|медленно|Little by little.|서서히 좋아져요.|It's slowly getting better.
+선입견|n|prejudice|xurofot, oldindan fikr|предубеждение|An opinion formed before knowing.|선입견을 버리세요.|Drop your prejudices.
+소극적|n|passive|passiv|пассивный|Not active.|소극적인 성격이에요.|He has a passive personality.
+소비자|n|consumer|isteʼmolchi|потребитель|A person who buys.|소비자의 권리|Consumer rights
+시청자|n|viewer|tomoshabin|телезритель|A person watching TV.|시청자가 많아요.|There are many viewers.
+신기다|v|to put shoes on (someone)|kiydirmoq (poyabzal)|обувать|To put shoes on someone.|아이에게 신발을 신겼어요.|I put shoes on the child.
+신기술|n|new technology|yangi texnologiya|новая технология|Recent technology.|신기술을 개발했어요.|They developed new technology.
+신세대|n|new generation|yangi avlod|новое поколение|Young people now.|신세대의 생각|The new generation's thinking
+신청서|n|application form|ariza|заявление|A form to apply.|신청서를 냈어요.|I submitted the application.
+실업률|n|unemployment rate|ishsizlik darajasi|уровень безработицы|Percent without jobs.|실업률이 올랐어요.|Unemployment rose.
+심리학|n|psychology|psixologiya|психология|The study of the mind.|심리학을 공부해요.|I study psychology.
+씌우다|v|to cover; to put on (someone)|kiydirmoq|надевать (на кого-то)|To put a hat on someone.|아이에게 모자를 씌웠어요.|I put a hat on the child.
+씻기다|v|to wash (someone)|yuvintirmoq|мыть (кого-то)|To bathe someone.|아이를 씻겼어요.|I washed the child.
+아쉬움|n|regret|afsus|сожаление|A feeling of missing out.|아쉬움이 남아요.|Some regret remains.
+안정적|n|stable|barqaror|стабильный|Steady.|안정적인 직장|A stable job
+어려움|n|difficulty|qiyinchilik|трудность|Hardship.|어려움을 이겨냈어요.|I overcame difficulties.
+어쨌든|ad|anyway|nima boʻlganda ham|так или иначе|In any case.|어쨌든 끝났어요.|Anyway, it's over.
+억지로|ad|by force|majburan|насильно|Against one's will.|억지로 먹었어요.|I forced myself to eat.
+열대야|n|tropical night|issiq tun|тропическая ночь|A night above 25°C.|열대야 때문에 못 잤어요.|I couldn't sleep due to the hot night.
+영원히|ad|forever|abadiy|навсегда|Always.|영원히 사랑해요.|I'll love you forever.
+예술가|n|artist|sanʼatkor|художник|A person who makes art.|그는 예술가예요.|He's an artist.
+외향적|n|extroverted|ochiqkoʻngil|экстравертный|Outgoing.|외향적인 성격|An outgoing personality
+우수성|n|excellence|ustunlik|превосходство|Being excellent.|한글의 우수성|The excellence of Hangul
+우울증|n|depression|depressiya|депрессия|A mental illness of sadness.|우울증을 치료해요.|They treat depression.
+인간성|n|humanity|insoniylik|человечность|Human nature.|인간성이 좋아요.|He's a good person.
+인간적|n|human, humane|insoniy|человечный|Kind and warm.|인간적인 면|A human side
+자연적|n|natural|tabiiy|естественный|By nature.|자연적인 현상|A natural phenomenon
+자존심|n|pride|gʻurur|самолюбие|Self-respect.|자존심이 상했어요.|My pride was hurt.
+잠자리|n|dragonfly; bed|ninachi; toʻshak|стрекоза; постель|A dragonfly; also a place to sleep.|잠자리가 날아요.|A dragonfly is flying.
+장기적|n|long-term|uzoq muddatli|долгосрочный|Over a long time.|장기적인 계획|A long-term plan
+장단점|n|pros and cons|afzallik va kamchiliklar|плюсы и минусы|Good and bad points.|장단점이 있어요.|There are pros and cons.
+재활용|n|recycling|qayta ishlash|переработка|Using again.|재활용을 해요.|We recycle.
+전문점|n|specialty store|ixtisoslashgan doʻkon|специализированный магазин|A shop selling one kind of item.|커피 전문점|A coffee shop
+젊은이|n|young person|yosh|молодой человек|A youth.|젊은이들이 많아요.|There are many young people.
+제자리|n|original place|oʻz joyi|своё место|Where it belongs.|제자리에 두세요.|Put it back where it was.
+조리법|n|recipe|tayyorlash usuli|рецепт|How to cook.|조리법이 간단해요.|The recipe is simple.
+조만간|ad|soon|yaqinda|вскоре|Before long.|조만간 만나요.|Let's meet soon.
+주관적|n|subjective|subyektiv|субъективный|Based on feelings.|주관적인 의견|A subjective opinion
+쫓기다|v|to be chased|quvilmoq|быть преследуемым|To be run after.|시간에 쫓겨요.|I'm pressed for time.
+청첩장|n|wedding invitation|toʻy taklifnomasi|приглашение на свадьбу|A card inviting to a wedding.|청첩장을 받았어요.|I got a wedding invitation.
+청취자|n|listener|tinglovchi|слушатель|A radio listener.|청취자 여러분|Dear listeners
+출퇴근|n|commute|ishga borib-kelish|поездки на работу|Going to and from work.|출퇴근 시간에 길이 막혀요.|Traffic is bad at rush hour.
+취하다|v|to get drunk; to take|mast boʻlmoq; olmoq|пьянеть; принимать|To become drunk; also to take (action).|술에 취했어요.|I got drunk.
+치이다|v|to be hit (by a car)|urilmoq|быть сбитым|To be run over.|차에 치였어요.|He was hit by a car.
+친환경|n|eco-friendly|ekologik toza|экологичный|Good for the environment.|친환경 제품|Eco-friendly products
+칠하다|v|to paint|boʻyamoq|красить|To apply paint.|벽을 칠했어요.|I painted the wall.
+툭하면|ad|at the slightest thing|har gal|чуть что|Too easily, often.|툭하면 화를 내요.|He gets angry at the drop of a hat.
+해마다|ad|every year|har yili|каждый год|Each year.|해마다 여행을 가요.|We travel every year.
+현실적|n|realistic|real|реалистичный|Practical.|현실적인 계획|A realistic plan
+환상적|n|fantastic|ajoyib|фантастический|Amazing.|환상적인 경치|A fantastic view
+활동적|n|active|faol|активный|Liking to move and act.|활동적인 사람|An active person
+회의장|n|conference hall|majlislar zali|конференц-зал|A room for meetings.|회의장에 모였어요.|We gathered in the conference hall.
+희생자|n|victim|qurbon|жертва|A person who suffered or died.|사고 희생자|Accident victims
+감동하다|v|to be moved|taʼsirlanmoq|растрогаться|To feel deeply.|영화를 보고 감동했어요.|I was moved by the film.
+거래하다|v|to trade|savdo qilmoq|торговать|To do business.|그 회사와 거래해요.|We do business with that company.
+계약하다|v|to sign a contract|shartnoma tuzmoq|заключать договор|To make a contract.|집을 계약했어요.|I signed for the house.
+고립되다|v|to be isolated|ajralib qolmoq|изолироваться|To be cut off.|마을이 고립됐어요.|The village was cut off.
+고백하다|v|to confess|tan olmoq|признаваться|To tell your feelings.|사랑을 고백했어요.|I confessed my love.
+공감하다|v|to empathize|hamdard boʻlmoq|сочувствовать|To share feelings.|그 말에 공감해요.|I agree with that.
+관련되다|v|to be related|bogʻliq boʻlmoq|быть связанным|To be connected.|일과 관련된 일이에요.|It's related to work.
+구입하다|v|to purchase|sotib olmoq|приобретать|To buy.|표를 구입했어요.|I purchased a ticket.
+권유하다|v|to recommend|tavsiya qilmoq|советовать|To encourage.|운동을 권유했어요.|I recommended exercise.
+기껏해야|ad|at most|koʻpi bilan|самое большее|At the most.|기껏해야 만 원이에요.|It's 10,000 won at most.
+끊임없다|a|to be endless|cheksiz|непрерывный|Never stopping.|끊임없는 노력|Endless effort
+끼어들다|v|to cut in|aralashmoq|вмешиваться|To join without being asked.|대화에 끼어들지 마세요.|Don't cut into the conversation.
+남녀평등|n|gender equality|gender tengligi|равенство полов|Equal rights for men and women.|남녀평등 사회|A society with gender equality
+납부하다|v|to pay (bill)|toʻlamoq|оплачивать|To pay officially.|세금을 납부했어요.|I paid the taxes.
+다녀가다|v|to stop by|kirib oʻtmoq|заглянуть|To visit and leave.|친구가 다녀갔어요.|A friend dropped by.
+단속하다|v|to crack down|nazorat qilmoq|контролировать|To enforce rules.|과속을 단속해요.|They crack down on speeding.
+달성하다|v|to achieve|erishmoq|достигать|To reach a goal.|목표를 달성했어요.|I achieved my goal.
+당연하다|a|to be natural, obvious|tabiiy|естественный, само собой|Of course.|당연한 일이에요.|It's only natural.
+대출하다|v|to borrow, lend|qarz olmoq|брать в долг|To borrow money or books.|책을 대출했어요.|I checked out a book.
+독립하다|v|to become independent|mustaqil boʻlmoq|становиться независимым|To stand alone.|부모님에게서 독립했어요.|I moved out from my parents.
+되돌리다|v|to turn back|qaytarmoq|возвращать назад|To return to before.|시간을 되돌리고 싶어요.|I want to turn back time.
+두드리다|v|to knock|taqillatmoq|стучать|To tap repeatedly.|문을 두드렸어요.|I knocked on the door.
+따분하다|a|to be dull|zerikarli|скучный|Boring.|수업이 따분해요.|The class is dull.
+떠오르다|v|to rise; to come to mind|koʻtarilmoq; esga kelmoq|подниматься; приходить на ум|To rise up; also to come to mind.|좋은 생각이 떠올랐어요.|A good idea came to mind.
+뚜렷하다|a|to be clear|aniq|чёткий|Distinct.|차이가 뚜렷해요.|The difference is clear.
+민속놀이|n|folk game|xalq oʻyini|народная игра|A traditional game.|설날에 민속놀이를 해요.|We play folk games on Seollal.
+밀려오다|v|to surge|yopirilib kelmoq|нахлынуть|To come in waves.|파도가 밀려와요.|Waves are surging in.
+반대하다|v|to oppose|qarshi chiqmoq|возражать|To be against.|부모님이 반대했어요.|My parents were against it.
+밤새도록|ad|all night long|tun boʻyi|всю ночь напролёт|Through the whole night.|밤새도록 이야기했어요.|We talked all night long.
+버려지다|v|to be abandoned|tashlab ketilmoq|быть брошенным|To be thrown away.|버려진 강아지|An abandoned puppy
+보관하다|v|to keep, store|saqlamoq|хранить|To store safely.|냉장고에 보관하세요.|Keep it in the fridge.
+보도하다|v|to report (news)|xabar bermoq|сообщать (в СМИ)|To report in the news.|신문이 보도했어요.|The newspaper reported it.
+보완하다|v|to supplement|toʻldirmoq|дополнять|To make up for weaknesses.|단점을 보완했어요.|We made up for the weaknesses.
+부딪치다|v|to collide|toʻqnashmoq|сталкиваться|To hit each other.|차가 부딪쳤어요.|The cars collided.
+불쾌하다|a|to be unpleasant|yoqimsiz|неприятный|Making you uncomfortable.|불쾌한 냄새|An unpleasant smell
+불태우다|v|to burn|yoqib yubormoq|сжигать|To set on fire.|편지를 불태웠어요.|I burned the letter.
+비롯되다|v|to originate|kelib chiqmoq|происходить|To come from.|오해에서 비롯됐어요.|It came from a misunderstanding.
+빠짐없이|ad|without missing|tushirib qoldirmay|без пропусков|Completely.|빠짐없이 참석했어요.|Everyone attended without exception.
+뾰족하다|a|to be pointed|uchli|острый|Having a sharp point.|연필이 뾰족해요.|The pencil is sharp.
+사례하다|v|to reward|minnatdorlik bildirmoq|вознаграждать|To thank with a gift.|찾아 주시면 사례할게요.|There's a reward if you find it.
+사소하다|a|to be trivial|arzimas|мелкий|Small and unimportant.|사소한 일로 싸웠어요.|We fought over something trivial.
+사이좋다|a|to get along well|ahil|дружный|Being on good terms.|형제가 사이좋아요.|The brothers get along.
+선선하다|a|to be cool|salqin|прохладный|Pleasantly cool.|가을 바람이 선선해요.|The autumn breeze is cool.
+성장하다|v|to grow|oʻsmoq|расти|To develop.|회사가 성장했어요.|The company grew.
+속도위반|n|speeding|tezlikni buzish|превышение скорости|Going over the speed limit.|속도위반으로 벌금을 냈어요.|I paid a fine for speeding.
+손질하다|v|to trim, prepare|tozalamoq|обрабатывать|To clean or groom.|생선을 손질했어요.|I cleaned the fish.
+수립하다|v|to establish|tuzmoq|устанавливать|To set up a plan.|계획을 수립했어요.|We drew up a plan.
+수술하다|v|to operate|operatsiya qilmoq|оперировать|To do surgery.|다리를 수술했어요.|I had leg surgery.
+습득하다|v|to acquire, learn|oʻzlashtirmoq|усваивать|To learn a skill.|언어를 습득해요.|We acquire language.
+시집가다|v|to marry (woman)|turmushga chiqmoq|выходить замуж|For a woman to get married.|언니가 시집갔어요.|My sister got married.
+신고하다|v|to report|xabar bermoq|сообщать|To tell the authorities.|경찰에 신고했어요.|I reported it to the police.
+실현하다|v|to realize|amalga oshirmoq|осуществлять|To make real.|꿈을 실현했어요.|I realized my dream.
+아늑하다|a|to be cozy|shinam|уютный|Warm and comfortable.|방이 아늑해요.|The room is cozy.
+아무래도|ad|after all, it seems|nima boʻlsa ham|видимо|After considering.|아무래도 늦을 것 같아요.|It looks like I'll be late.
+알뜰하다|a|to be frugal|tejamkor|бережливый|Careful with money.|알뜰하게 살아요.|I live frugally.
+암기하다|v|to memorize|yodlamoq|заучивать|To learn by heart.|단어를 암기했어요.|I memorized words.
+야단맞다|v|to be scolded|tanbeh eshitmoq|получать выговор|To get told off.|선생님께 야단맞았어요.|I got scolded by the teacher.
+억제하다|v|to suppress|bostirmoq|сдерживать|To hold back.|감정을 억제했어요.|I held back my feelings.
+여유롭다|a|to be relaxed|xotirjam|непринуждённый|Calm, with free time.|여유로운 오후|A relaxed afternoon
+연구하다|v|to research|tadqiq qilmoq|исследовать|To study deeply.|한국 문화를 연구해요.|I research Korean culture.
+연애하다|v|to date|uchrashmoq|встречаться|To be in a relationship.|3년 동안 연애했어요.|We dated for 3 years.
+예습하다|v|to prepare (lesson)|oldindan tayyorlanmoq|готовиться заранее|To study before class.|내일 수업을 예습했어요.|I previewed tomorrow's lesson.
+오해하다|v|to misunderstand|notoʻgʻri tushunmoq|неправильно понять|To get the wrong idea.|제 말을 오해했어요.|You misunderstood me.
+완성하다|v|to complete|tugatmoq|завершать|To finish.|그림을 완성했어요.|I finished the painting.
+우수하다|a|to be excellent|aʼlo|превосходный|Very good.|성적이 우수해요.|Her grades are excellent.
+유의하다|v|to pay attention|eʼtibor bermoq|обращать внимание|To be careful of.|건강에 유의하세요.|Take care of your health.
+응용하다|v|to apply|qoʻllamoq|применять|To use knowledge practically.|배운 것을 응용해요.|Apply what you learned.
+인간관계|n|human relationships|odamlar oʻrtasidagi munosabat|межличностные отношения|Relations between people.|인간관계가 어려워요.|Relationships are hard.
+일회용품|n|disposable items|bir martalik buyumlar|одноразовые вещи|Things used once.|일회용품을 줄여요.|Let's reduce disposables.
+저축하다|v|to save (money)|pul yigʻmoq|копить|To put money aside.|매달 저축해요.|I save every month.
+저해하다|v|to hinder|toʻsqinlik qilmoq|препятствовать|To get in the way of.|발전을 저해해요.|It hinders development.
+적립되다|v|to be accumulated|toʻplanmoq|начисляться|For points to build up.|포인트가 적립됐어요.|Points were added.
+적용하다|v|to apply|qoʻllamoq|применять|To use a rule.|새 규칙을 적용했어요.|They applied the new rule.
+정직하다|a|to be honest|halol|честный|Truthful.|정직한 사람이에요.|He's an honest person.
+존중하다|v|to respect|hurmat qilmoq|уважать|To value others.|의견을 존중해요.|I respect your opinion.
+주어지다|v|to be given|berilmoq|предоставляться|To be provided.|기회가 주어졌어요.|An opportunity was given.
+중퇴하다|v|to drop out|oʻqishni tashlamoq|бросить учёбу|To leave school early.|대학을 중퇴했어요.|He dropped out of college.
+차분하다|a|to be calm|vazmin|спокойный|Quiet and composed.|차분하게 말해요.|She speaks calmly.
+찾아뵈다|v|to visit (humble)|ziyorat qilmoq (hurmat)|навестить (вежл.)|To visit an elder.|부모님을 찾아뵀어요.|I visited my parents.
+채용하다|v|to hire|ishga olmoq|нанимать|To employ.|신입 사원을 채용해요.|We're hiring new staff.
+청혼하다|v|to propose|turmush taklif qilmoq|делать предложение|To ask to marry.|그녀에게 청혼했어요.|I proposed to her.
+초조하다|a|to be anxious|bezovta|тревожный|Nervous and impatient.|결과를 기다리며 초조해요.|I'm anxious waiting for results.
+촉진하다|v|to promote|tezlashtirmoq|способствовать|To speed up.|소화를 촉진해요.|It aids digestion.
+축소하다|v|to reduce|qisqartirmoq|сокращать|To make smaller.|규모를 축소했어요.|They reduced the scale.
+충동구매|n|impulse buying|toʻsatdan xarid|импульсивная покупка|Buying without planning.|충동구매를 했어요.|I made an impulse purchase.
+친근하다|a|to be friendly|samimiy|дружелюбный|Warm and close.|친근한 느낌이에요.|It feels friendly.
+토론하다|v|to debate|bahslashmoq|дискутировать|To discuss opinions.|환경 문제를 토론했어요.|We debated environmental issues.
+통일하다|v|to unify|birlashtirmoq|объединять|To make one.|의견을 통일했어요.|We unified our opinions.
+통통하다|a|to be chubby|toʻladan kelgan|пухленький|A little plump.|볼이 통통해요.|His cheeks are chubby.
+퇴직하다|v|to retire|nafaqaga chiqmoq|уходить с работы|To leave a job.|아버지가 퇴직하셨어요.|My father retired.
+하루빨리|ad|as soon as possible|imkon qadar tez|как можно скорее|As soon as possible.|하루빨리 낫기를 바라요.|I hope you recover soon.
+한산하다|a|to be quiet (not busy)|tinch, boʻsh|безлюдный|Not crowded.|거리가 한산해요.|The streets are quiet.
+해고하다|v|to fire, dismiss|ishdan boʻshatmoq|увольнять|To dismiss from a job.|직원을 해고했어요.|They fired an employee.
+허용하다|v|to allow|ruxsat bermoq|допускать|To permit.|사진 촬영을 허용해요.|Photography is allowed.
+헤엄치다|v|to swim|suzmoq|плавать|To move in water.|물고기가 헤엄쳐요.|Fish are swimming.
+화창하다|a|to be sunny|quyoshli|солнечный|Bright and clear.|날씨가 화창해요.|It's sunny.
+환영하다|v|to welcome|kutib olmoq|приветствовать|To greet warmly.|신입생을 환영해요.|We welcome new students.
+흐릿하다|a|to be blurry|xira|размытый|Not clear.|사진이 흐릿해요.|The photo is blurry.
+날아오르다|v|to fly up|uchib koʻtarilmoq|взлетать|To rise into the air.|새가 날아올랐어요.|The bird flew up.
+되살아나다|v|to revive|qayta tirilmoq|возрождаться|To come back to life.|기억이 되살아났어요.|The memory came back.
+두려워하다|v|to fear|qoʻrqmoq|бояться|To be afraid of.|실패를 두려워하지 마세요.|Don't fear failure.
+뛰쳐나가다|v|to rush out|otilib chiqmoq|выбегать|To run out suddenly.|밖으로 뛰쳐나갔어요.|He rushed outside.
+부담스럽다|a|to be burdensome|ogʻir|обременительный|Feeling pressure.|선물이 부담스러워요.|The gift makes me uncomfortable.
+부러워하다|v|to envy|havas qilmoq|завидовать|To feel envy.|친구를 부러워해요.|I envy my friend.
+불친절하다|a|to be unfriendly|qoʻpol|неприветливый|Not kind.|직원이 불친절해요.|The staff is unfriendly.
+익숙해지다|v|to get used to|koʻnikmoq|привыкать|To become familiar.|새 일에 익숙해졌어요.|I got used to the new job.
+합리적|n|rational|oqilona|рациональный|Logical.|합리적인 가격|A reasonable price
+믿음직스럽다|a|to be reliable|ishonchli|надёжный|Trustworthy.|믿음직스러운 친구|A dependable friend
+감동|n|being moved|taʼsirlanish|волнение, трогательность|Deep feeling.|큰 감동을 받았어요.|I was deeply moved.
+거북|n|turtle|toshbaqa|черепаха|A slow reptile with a shell.|거북이 느려요.|Turtles are slow.
+거절|n|refusal|rad etish|отказ|Saying no.|거절을 당했어요.|I was turned down.
+결석|n|absence|dars qoldirish|пропуск (занятий)|Not attending.|결석하지 마세요.|Don't miss class.
+결승|n|final (game)|final|финал|The last match.|결승에 올랐어요.|We made the finals.
+겸손|n|humility|kamtarlik|скромность|Being modest.|겸손이 미덕이에요.|Humility is a virtue.
+공해|n|pollution|ifloslanish|загрязнение|Harmful pollution.|소음 공해|Noise pollution
+과외|n|private tutoring|xususiy dars|репетиторство|Private lessons.|수학 과외를 받아요.|I take private math lessons.
+구분|n|division, distinction|boʻlish|разделение|Dividing into groups.|남녀 구분 없이|Regardless of gender
+구인|n|job offer|ishchi qidirish|поиск работников|Looking for workers.|구인 광고|A job ad
+구직|n|job seeking|ish qidirish|поиск работы|Looking for a job.|구직 활동을 해요.|I'm job hunting.
+권력|n|power|hokimiyat|власть|Authority.|권력을 잡았어요.|They took power.
+길가|n|roadside|yoʻl cheti|обочина|The side of a road.|길가에 꽃이 있어요.|There are flowers by the road.
+깜빡|ad|forgetfully, blinking|unutib|забыв|Forgetting suddenly.|깜빡 잊었어요.|I totally forgot.
+꽁꽁|ad|frozen solid|qotib|насмерть (замёрзнуть)|Very hard (frozen).|손이 꽁꽁 얼었어요.|My hands froze solid.
+내복|n|thermal underwear|ichki kiyim|термобельё|Warm underwear.|내복을 입었어요.|I wore thermal underwear.
+당첨|n|winning (a draw)|yutib olish|выигрыш|Winning a lottery.|복권에 당첨됐어요.|I won the lottery.
+대본|n|script|ssenariy|сценарий|Written lines for a show.|대본을 읽었어요.|I read the script.
+덤벨|n|dumbbell|gantel|гантель|A weight for exercise.|덤벨로 운동해요.|I work out with dumbbells.
+동의|n|agreement|rozilik|согласие|Saying yes.|동의합니다.|I agree.
+리필|n|refill|qayta toʻldirish|добавка|Filling again.|리필해 주세요.|A refill, please.
+만일|ad|if|agar|если|In case.|만일의 경우|In case of emergency
+목뼈|n|neck bone|boʻyin suyagi|шейный позвонок|The bones of the neck.|목뼈를 다쳤어요.|I hurt my neck.
+무덤|n|grave|qabr|могила|A burial place.|조상의 무덤|Ancestors' graves
+무선|n|wireless|simsiz|беспроводной|Without wires.|무선 이어폰|Wireless earphones
+반납|n|return|qaytarish|возврат|Giving back.|책 반납일|Book return date
+백일|n|100th day|yuzinchi kun|сотый день|A baby's 100th day celebration.|아기 백일 잔치|A baby's 100th-day party
+뱃속|n|belly, womb|qorin|живот, утроба|Inside the stomach.|뱃속의 아기|The baby in the womb
+봄철|n|springtime|bahor fasli|весенняя пора|The spring season.|봄철 건강|Health in spring
+부케|n|bouquet (bridal)|kelin guldastasi|букет невесты|The bride's flowers.|부케를 받았어요.|I caught the bouquet.
+선호|n|preference|afzal koʻrish|предпочтение|Liking more.|선호도가 높아요.|It's highly preferred.
+수기|n|memoir; handwriting|xotira; qoʻlyozma|записки; от руки|A personal account.|체험 수기|An experience memoir
+숲길|n|forest path|oʻrmon yoʻlagi|лесная тропа|A path in the woods.|숲길을 걸었어요.|I walked a forest trail.
+슬쩍|ad|stealthily|sekingina|тайком|Secretly and quickly.|슬쩍 봤어요.|I took a quick peek.
+시급|n|hourly wage; urgent|soatbay haq; shoshilinch|почасовая оплата; срочный|Pay per hour; also urgent.|시급이 올랐어요.|The hourly wage went up.
+신인|n|newcomer|yangi chiqqan|новичок|A new person in a field.|신인 가수|A rookie singer
+신입|n|newcomer, freshman|yangi xodim|новенький|A new member.|신입 사원|A new employee
+실은|ad|actually|aslida|на самом деле|In fact.|실은 저도 몰랐어요.|Actually, I didn't know either.
+실종|n|disappearance|bedarak yoʻqolish|исчезновение|Going missing.|실종 신고|A missing-person report
+알림|n|notification|bildirishnoma|уведомление|A notice or alert.|알림이 왔어요.|I got a notification.
+재킷|n|jacket|kurtka|куртка|A short coat.|재킷을 입었어요.|I wore a jacket.
+적응|n|adaptation|moslashuv|адаптация|Getting used to something.|적응이 빨라요.|She adapts fast.
+전날|n|the day before|oldingi kun|накануне|The previous day.|시험 전날 잠을 못 잤어요.|I couldn't sleep the day before the exam.
+전달|n|delivery, conveying|yetkazish|передача|Passing something on.|메시지 전달|Message delivery
+제외|n|exclusion|istisno|исключение|Leaving out.|주말 제외|Except weekends
+조심|n|caution|ehtiyot|осторожность|Being careful.|조심이 필요해요.|Caution is needed.
+존중|n|respect|hurmat|уважение|Valuing others.|서로 존중이 필요해요.|We need mutual respect.
+주위|n|surroundings|atrof|окружение|The area around.|주위를 둘러봤어요.|I looked around.
+주장|n|claim; captain|daʼvo; sardor|утверждение; капитан|An opinion stated; also a team captain.|그의 주장은 맞아요.|His claim is right.
+집중|n|concentration|diqqat|концентрация|Focus.|집중이 안 돼요.|I can't concentrate.
+짜리|n|worth (suffix)|-lik|стоимостью|Used after amounts: "worth X".|만 원짜리 지폐|A 10,000-won bill
+출입|n|entry and exit|kirish-chiqish|вход и выход|Going in and out.|출입 금지|No entry
+캠핑|n|camping|lagerda dam olish|кемпинг|Staying outdoors in a tent.|캠핑을 갔어요.|We went camping.
+퇴원|n|discharge (hospital)|kasalxonadan chiqish|выписка|Leaving hospital.|퇴원을 축하해요.|Congrats on leaving the hospital.
+파전|n|green onion pancake|piyozli pancake|пхаджон|A pancake with green onions.|비 오는 날 파전을 먹어요.|We eat pajeon on rainy days.
+허락|n|permission|ruxsat|разрешение|Being allowed.|허락을 받았어요.|I got permission.
+화해|n|reconciliation|yarashuv|примирение|Making peace.|화해를 했어요.|We made up.
+확인|n|confirmation|tasdiq|подтверждение|Checking.|확인 부탁드려요.|Please confirm.
+후회|n|regret|afsus|сожаление|Wishing you hadn't.|후회가 없어요.|I have no regrets.
+휴대|n|carrying|olib yurish|ношение с собой|Taking something with you.|휴대가 편해요.|It's easy to carry.
+굉장히|ad|extremely|juda|чрезвычайно|Very much.|굉장히 추워요.|It's extremely cold.
+독일어|n|German (language)|nemis tili|немецкий язык|The language of Germany.|독일어를 배워요.|I learn German.
+동창회|n|alumni reunion|bitiruvchilar uchrashuvi|встреча выпускников|A meeting of old classmates.|동창회에 갔어요.|I went to a class reunion.
+배송비|n|shipping fee|yetkazish narxi|стоимость доставки|Cost of delivery.|배송비는 무료예요.|Shipping is free.
+베이컨|n|bacon|bekon|бекон|Salted pork strips.|베이컨을 구웠어요.|I fried bacon.
+복사기|n|copier|nusxa koʻchirish mashinasi|копир|A copy machine.|복사기가 고장 났어요.|The copier is broken.
+분실물|n|lost item|yoʻqolgan buyum|потерянная вещь|Something lost.|분실물 센터|Lost and found
+빗방울|n|raindrop|yomgʻir tomchisi|капля дождя|A drop of rain.|빗방울이 떨어져요.|Raindrops are falling.
+빗소리|n|sound of rain|yomgʻir ovozi|шум дождя|The sound rain makes.|빗소리가 좋아요.|I like the sound of rain.
+상품권|n|gift card|sovgʻa sertifikati|подарочный сертификат|A voucher for shopping.|상품권을 선물했어요.|I gave a gift card.
+생크림|n|whipped cream|qaymoq krem|сливки|Fresh cream.|생크림 케이크|A fresh-cream cake
+서툴다|a|to be unskilled|noʻnoq|неумелый|Not good at.|운전이 서툴러요.|I'm not good at driving.
+수많다|a|to be numerous|son-sanoqsiz|многочисленный|Very many.|수많은 사람|Countless people
+수족관|n|aquarium|akvarium|аквариум|A place with fish tanks.|수족관에 갔어요.|We went to the aquarium.
+식습관|n|eating habits|ovqatlanish odatlari|пищевые привычки|How you usually eat.|좋은 식습관|Good eating habits
+신입생|n|freshman|birinchi kurs talabasi|первокурсник|A new student.|신입생 환영회|A welcome party for freshmen
+안내문|n|notice|eʼlon|объявление|A written notice.|안내문을 읽으세요.|Read the notice.
+안전띠|n|seat belt|xavfsizlik kamari|ремень безопасности|A belt for safety in a car.|안전띠를 매세요.|Fasten your seat belt.
+에너지|n|energy|energiya|энергия|Power or strength.|에너지를 아껴요.|Save energy.
+은행원|n|bank clerk|bank xodimi|банковский служащий|A person who works at a bank.|언니는 은행원이에요.|My sister is a bank clerk.
+적당히|ad|moderately|meʼyorida|в меру|Not too much.|적당히 드세요.|Eat in moderation.
+정성껏|ad|with all one's heart|chin dildan|старательно|With sincere care.|정성껏 만들었어요.|I made it with care.
+줄넘기|n|jump rope|arqon sakrash|скакалка|Jumping over a swinging rope.|줄넘기를 했어요.|I jumped rope.
+짝사랑|n|unrequited love|bir tomonlama sevgi|безответная любовь|Loving someone who doesn't love you back.|짝사랑을 했어요.|I had a one-sided crush.
+차라리|ad|rather|yaxshisi|лучше уж|Preferably.|차라리 집에 있을래요.|I'd rather stay home.
+캠핑장|n|campsite|lager joyi|кемпинг|A place for camping.|캠핑장을 예약했어요.|I booked a campsite.
+하룻밤|n|one night|bir kecha|одна ночь|A single night.|하룻밤 묵었어요.|I stayed one night.
+한글날|n|Hangul Day|Hangul kuni|День хангыля|Holiday for the Korean alphabet (Oct 9).|한글날은 10월 9일이에요.|Hangul Day is October 9.
+결제하다|v|to pay|toʻlamoq|оплачивать|To complete payment.|카드로 결제했어요.|I paid by card.
+그만하다|v|to stop|toʻxtatmoq|прекращать|To quit doing.|이제 그만해요.|Stop now.
+기억나다|v|to remember|esga tushmoq|вспоминаться|To come back to memory.|이름이 기억나요.|I remember the name.
+바삭하다|a|to be crispy|qarsildoq|хрустящий|Crunchy.|튀김이 바삭해요.|The fried food is crispy.
+반납하다|v|to return|qaytarmoq|возвращать|To give back.|책을 반납했어요.|I returned the book.
+반품하다|v|to return (goods)|qaytarmoq (tovar)|возвращать (товар)|To send back a purchase.|옷을 반품했어요.|I returned the clothes.
+복습하다|v|to review|takrorlamoq|повторять (урок)|To study again.|배운 것을 복습해요.|I review what I learned.
+블루베리|n|blueberry|chernika|черника|A small blue berry.|블루베리를 먹어요.|I eat blueberries.
+스승의 날|n|Teachers' Day|Ustozlar kuni|День учителя|A day to thank teachers (May 15).|스승의 날에 꽃을 드렸어요.|I gave flowers on Teachers' Day.
+액세서리|n|accessory|aksessuar|аксессуар|Jewelry or extras.|액세서리를 했어요.|I wore accessories.
+어린이날|n|Children's Day|Bolalar kuni|День детей|Holiday for children (May 5).|어린이날에 선물을 줘요.|We give gifts on Children's Day.
+어버이날|n|Parents' Day|Ota-onalar kuni|День родителей|Day to honor parents (May 8).|어버이날에 카네이션을 드려요.|We give carnations on Parents' Day.
+예매하다|v|to book ahead|oldindan sotib olmoq|бронировать заранее|To buy tickets in advance.|기차표를 예매했어요.|I booked a train ticket.
+조그맣다|a|to be small|kichkina|маленький|Little.|조그만 가게|A small shop
+주고받다|v|to exchange|almashmoq|обмениваться|To give and receive.|선물을 주고받았어요.|We exchanged gifts.
+진심으로|ad|sincerely|chin dildan|искренне|From the heart.|진심으로 축하해요.|Sincere congratulations.
+책임지다|v|to take responsibility|masʼuliyatni olmoq|брать ответственность|To be responsible.|제가 책임질게요.|I'll take responsibility.
+출출하다|a|to be peckish|ochiqish|проголодаться|A little hungry.|출출해요.|I'm a bit peckish.
+학습하다|v|to learn|oʻrganmoq|изучать|To study.|한국어를 학습해요.|I study Korean.
+함께하다|v|to be together|birga boʻlmoq|быть вместе|To share time.|함께해서 즐거웠어요.|It was fun being together.
+해수욕장|n|beach|plyaj|пляж|A beach for swimming.|해수욕장에 갔어요.|We went to the beach.
+흥미롭다|a|to be interesting|qiziqarli|интересный|Interesting.|흥미로운 이야기|An interesting story
+날아다니다|v|to fly around|uchib yurmoq|летать (туда-сюда)|To fly here and there.|나비가 날아다녀요.|Butterflies fly around.
+다큐멘터리|n|documentary|hujjatli film|документальный фильм|A factual film.|다큐멘터리를 봤어요.|I watched a documentary.
+분실물 센터|n|lost and found|yoʻqolgan buyumlar markazi|бюро находок|A place for lost items.|분실물 센터에 가 보세요.|Try the lost and found.
+오리엔테이션|n|orientation|tanishtiruv|ориентация|An intro session.|신입생 오리엔테이션|Freshman orientation
+햇빛|n|sunlight|quyosh nuri|солнечный свет|Light from the sun.|햇빛이 강해요.|The sunlight is strong.
+기록하다|v|to record|qayd qilmoq|записывать|To write down.|일기에 기록했어요.|I wrote it in my diary.
+조언하다|v|to advise|maslahat bermoq|советовать|To give advice.|선배가 조언해 줬어요.|My senior gave me advice.
+내|pr|my; I|mening|мой; я|Casual "my" or "I".|내 친구예요.|It's my friend.
+힘|n|strength|kuch|сила|Power.|힘이 세요.|He's strong.
+바보|n|fool|ahmoq|дурак|A silly person.|바보같이 웃었어요.|I laughed like a fool.
+방송|n|broadcast|eshittirish|вещание|TV or radio program.|방송에 나왔어요.|I was on TV.
+버섯|n|mushroom|qoʻziqorin|гриб|An edible fungus.|버섯을 볶았어요.|I stir-fried mushrooms.
+세트|n|set|toʻplam|набор|A group of items.|햄버거 세트|A burger set
+식빵|n|white bread|non (tost)|хлеб для тостов|Sliced bread.|식빵을 구웠어요.|I toasted bread.
+옷장|n|wardrobe|shkaf|шкаф|A closet for clothes.|옷장에 옷이 많아요.|There are many clothes in the wardrobe.
+이모|n|aunt (mother's sister)|xola|тётя (по матери)|Mother's sister.|이모가 오셨어요.|My aunt came.
+인사|n|greeting; personnel|salom; kadrlar|приветствие; кадры|A greeting; also HR.|인사를 했어요.|I said hello.

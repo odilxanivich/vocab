@@ -10,8 +10,8 @@
 <meta property="og:title" content="Vocab · Every word you need. Nothing you don’t.">
 <meta property="og:description" content="Korean and English vocabulary that lives on your phone. Offline, no ads.">
 <meta property="og:image" content="app/icon.png">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="app/icon.png">
+<link rel="apple-touch-icon" href="app/icon.png">
 <link rel="preload" href="app/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Pretendard;src:url(app/fonts/PretendardVariable.woff2) format("woff2-variations"),url(app/fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920;font-display:swap}
@@ -88,7 +88,7 @@ h1 span{display:block;color:var(--wine2)}
 .entries{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:0}
 .entry{padding:0 40px 0 0}
 .entry+.entry{padding-left:40px;border-left:1px solid var(--line)}
-.entry .hw{font-size:clamp(64px,8vw,124px);font-weight:600;letter-spacing:-.04em;line-height:1}
+.entry .hw{word-break:keep-all;white-space:nowrap;font-size:clamp(64px,8vw,124px);font-weight:600;letter-spacing:-.04em;line-height:1}
 .entry .hw.lat{font-size:clamp(44px,5vw,76px);letter-spacing:-.045em;line-height:1.1}
 .entry .ph{margin-top:14px;color:var(--dim);font-size:16px}
 .entry .pos{font-style:italic;color:var(--olive2);margin-right:6px}
@@ -187,9 +187,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--fg)}
 
 <header class="hero"><div class="wrap">
   <div>
-    <div class="label">Korean · English · Offline</div>
+    <div class="label">Korean · TOPIK 1–6 · Offline</div>
     <h1 style="margin-top:28px">Every word you need. <span>Nothing you don’t.</span></h1>
-    <p class="lead">A quiet flashcard app for serious learners. Hold to see the meaning, swipe for the next word. Everything lives on your phone: no ads, no noise, no internet needed.</p>
+    <p class="lead">A quiet Korean flashcard app for serious learners. Hold to see the meaning, swipe for the next word. Every word is already on your phone, and the app only opens with the internet off.</p>
     <div class="dl-row">
       <a class="btn" id="heroDl" href="#download">Download for Android <small id="heroV"></small></a>
       <span class="ios">iPhone version coming soon</span>
@@ -223,7 +223,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--fg)}
 <section class="dict"><div class="wrap">
   <div class="head">
     <h2>Real words,<br>properly explained.</h2>
-    <p>Every card has a meaning, a definition and an example sentence, in the language you think in.</p>
+    <p>Every card has the English meaning, Uzbek and Russian translations, an English definition and a Korean example sentence.</p>
   </div>
   <div class="entries">
     <div class="entry">
@@ -231,38 +231,39 @@ footer a{text-decoration:none}footer a:hover{color:var(--fg)}
       <div class="ph"><span class="pos">n.</span>galdeung</div>
       <div class="gl">conflict, discord</div>
       <div class="sn">두 사람 사이에 갈등이 생겼어요.<br>A conflict arose between the two.</div>
-      <div class="lg">TOPIK II · Korean → English</div>
+      <div class="lg">TOPIK 3 · noun</div>
     </div>
     <div class="entry">
-      <div class="hw lat">meticulous</div>
-      <div class="ph"><span class="pos">adj.</span>/məˈtɪk.jə.ləs/</div>
-      <div class="gl">thorough, painstaking</div>
-      <div class="sn">She kept meticulous records of every experiment.</div>
-      <div class="lg">IELTS 8.0+ · English → English</div>
+      <div class="hw" lang="ko">사과</div>
+      <div class="ph"><span class="pos">n.</span>sagwa</div>
+      <div class="gl">apple</div>
+      <div class="sn">olma · яблоко<br>사과 세 개 주세요. Three apples, please.</div>
+      <div class="lg">TOPIK 1 · noun</div>
     </div>
     <div class="entry">
-      <div class="hw lat">ephemeral</div>
-      <div class="ph"><span class="pos">adj.</span>/ɪˈfem.ɚ.əl/</div>
-      <div class="gl">мимолётный · oʻtkinchi</div>
-      <div class="sn">Social media fame is often ephemeral.</div>
-      <div class="lg">IELTS 8.0+ · Russian, Uzbek</div>
+      <div class="hw lat" lang="ko">극복하다</div>
+      <div class="ph"><span class="pos">v.</span>geukbokada</div>
+      <div class="gl">to overcome</div>
+      <div class="sn">yengib oʻtmoq · преодолевать<br>어려움을 극복했어요. I overcame the difficulty.</div>
+      <div class="lg">TOPIK 4 · verb</div>
     </div>
   </div>
 </div></section>
 
 <section class="feats" id="features"><div class="wrap">
   <h2 class="feat-h">Designed to stay out of the way.</h2>
-  <div class="frow"><h3>Fully offline</h3><p>Download a set once and it lives in your phone’s storage. On the subway, on a plane, in the mountains, every word still works.</p></div>
-  <div class="frow"><h3>A natural voice</h3><p>Pronunciation comes from your phone’s own speech engine. Neural voices when you’re online, the best local voice when you’re not. No audio files, no bloat.</p></div>
-  <div class="frow"><h3>One endless line</h3><p>Every word you download flows into one deck that loops forever. When you want focus, pick a single set.</p></div>
-  <div class="frow"><h3>Your language on the back</h3><p>Learn Korean with English or Uzbek. Learn English with English, Korean, Uzbek or Russian on the back of the card.</p></div>
-  <div class="frow"><h3>Know it? It’s gone.</h3><p>Mark a word as known and it never comes back. The deck gets smaller, and milestones show how far you’ve come.</p></div>
+  <div class="frow"><h3>Fully offline</h3><p>Every word is already inside the app. On the subway, on a plane, in the mountains, nothing needs to load.</p></div>
+  <div class="frow"><h3>A natural voice</h3><p>Pronunciation comes from your phone’s own Korean voice, which works offline. Install the high-quality voice once and every word sounds natural.</p></div>
+  <div class="frow"><h3>Seven levels</h3><p>TOPIK 1 to TOPIK 6, then Native Korean: idioms, colloquial speech and nuance. Study one set or every word in one endless deck.</p></div>
+  <div class="frow"><h3>Internet off, mind on</h3><p>Vocab only opens when Wi-Fi and mobile data are off. No notifications, no feeds, nothing pulling you away from the words.</p></div>
+  <div class="frow"><h3>Three languages on the back</h3><p>English meaning first, with Uzbek and Russian underneath, an English definition and a Korean example with its translation.</p></div>
+  <div class="frow"><h3>Finish it, get certified</h3><p>Mark a word as known and it never comes back. Learn every word in all seven sets and receive a certificate with your name and a unique code, registered by odilxanivichinkorea.com.</p></div>
 </div></section>
 
 <section class="sets" id="sets"><div class="wrap">
   <div class="head">
-    <h2>Exam vocabulary,<br>updated quietly.</h2>
-    <p>New sets show up in the app as soon as they’re published, and the ones you’ve downloaded update themselves. Sets marked <span style="color:var(--wine2)">code</span> unlock with a code from our Telegram channel.</p>
+    <h2>Seven sets,<br>one goal.</h2>
+    <p>Everything ships inside the app. Nothing to download, no account, no updates to wait for. Finish all of them to earn your certificate.</p>
   </div>
   <div id="lib"></div>
 </div></section>
@@ -288,8 +289,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--fg)}
     <details><summary>Is the APK safe?</summary><p>Yes. It’s built from the project’s source, signed with a single private key and hosted on GitHub Releases. Each version lists its SHA-256 checksum, and Android refuses to update the app with a file signed by anyone else.</p></details>
     <details><summary>Why isn’t it on Google Play?</summary><p>Direct downloads let new versions reach you right away, without store fees or review delays. The app stays small, independent and free of ads.</p></details>
     <details><summary>Is there an iPhone version?</summary><p>It’s in development. For now, Vocab is available for Android.</p></details>
-    <details><summary>Does it need the internet?</summary><p>Only to sign in and to download sets. After that, learning, voice and progress all work offline.</p></details>
-    <details><summary>What happens to my data?</summary><p>Your progress, saved words and known words stay on your phone. Google sign-in is only used to unlock downloads. No ads, no trackers.</p></details>
+    <details><summary>Why must the internet be off?</summary><p>Vocab is made for focused, offline study. If Wi-Fi or mobile data is on, the app asks you to turn it off first. Every word, the voice and your progress already live on your phone.</p></details>
+    <details><summary>What happens to my data?</summary><p>Nothing leaves your phone. There is no account, no ads and no tracking. Your progress, saved words and known words stay on the device.</p></details>
     <details><summary>The voice sounds robotic.</summary><p>Open Settings in the app and tap Better voices, then install the high-quality voice data for Korean or English.</p></details>
   </div>
 </div></div></section>
@@ -342,19 +343,19 @@ fetch('releases.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]
 });
 
 // sets, live from the app data
-fetch('app/data/index.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
+fetch('app/sets/index.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   const s=j.sets||[];if(!s.length)throw 0;
   $('#pN').textContent=fmt(s.reduce((a,x)=>a+x.count,0))+' WORDS';
-  $('#lib').innerHTML=s.map(x=>`<div class="srow"><div><b>${esc(x.title)}</b>${x.locked?'<span class="code">Code</span>':''}<small>${LN[x.learn]} → ${x.back.map(b=>LN[b]||b).join(', ')}</small></div><div class="n">${fmt(x.count)}<small>words</small></div></div>`).join('')+'<div class="srow" style="padding:0"></div>';
+  $('#lib').innerHTML=s.map(x=>`<div class="srow"><div><b>${esc(x.title)}</b><small>${esc(x.desc||'')}</small></div><div class="n">${fmt(x.count)}<small>words</small></div></div>`).join('')+'<div class="srow" style="padding:0"></div>';
 }).catch(()=>{$('#sets').style.display='none'});
 
 // phone demo: hold → flip → release → swipe
 const W=[
-  {s:'TOPIK II · Nouns',w:'갈등',p:'galdeung',l:'English',m:'conflict',d:'A clash between people with different opinions.',e:'두 사람 사이에 갈등이 생겼어요.',x:'A conflict arose between the two.'},
-  {s:'IELTS 8.0+',w:'meticulous',p:'/məˈtɪk.jə.ləs/',l:'English',m:'thorough, painstaking',d:'Showing extreme care about every detail.',e:'She kept meticulous records.',x:'',f:1},
-  {s:'Food & Drinks',w:'사과',p:'sagwa',l:'Uzbek',m:'olma',d:'Qizil yoki yashil poʻstli yumaloq meva.',e:'사과를 먹어요.',x:'Men olma yeyman.'},
-  {s:'IELTS 8.0+',w:'ephemeral',p:'/ɪˈfem.ɚ.əl/',l:'Russian',m:'мимолётный',d:'',e:'Social media fame is often ephemeral.',x:'Слава в соцсетях часто мимолётна.'},
-  {s:'TOPIK II · Verbs',w:'극복하다',p:'geukbokada',l:'English',m:'to overcome',d:'To succeed in dealing with a difficulty.',e:'어려움을 극복했어요.',x:'I overcame the difficulty.'}
+  {s:'TOPIK 3 · noun',w:'갈등',p:'galdeung',l:'TOPIK 3 · noun',m:'conflict',d:'kelishmovchilik · конфликт',e:'두 사람 사이에 갈등이 생겼어요.',x:'A conflict arose between the two.'},
+  {s:'TOPIK 1 · noun',w:'사과',p:'sagwa',l:'TOPIK 1 · noun',m:'apple',d:'olma · яблоко',e:'사과 세 개 주세요.',x:'Three apples, please.',f:1},
+  {s:'TOPIK 4 · verb',w:'극복하다',p:'geukbokada',l:'TOPIK 4 · verb',m:'to overcome',d:'yengib oʻtmoq · преодолевать',e:'어려움을 극복했어요.',x:'I overcame the difficulty.'},
+  {s:'TOPIK 1 · adjective',w:'따뜻하다',p:'ttatteutada',l:'TOPIK 1 · adjective',m:'to be warm',d:'iliq boʻlmoq · тёплый',e:'방이 따뜻해요.',x:'The room is warm.'},
+  {s:'Native Korean · idiom',w:'발이 넓다',p:'bari neolda',l:'Native Korean · idiom',m:'to know many people',d:'tanish-bilishi koʻp · иметь много знакомых',e:'그 사람은 발이 넓어요.',x:'He knows a lot of people.'}
 ];
 const C=$('#pC'),T=$('#pTouch'),wait=ms=>new Promise(r=>setTimeout(r,ms));
 function show(i){const k=W[i%W.length];$('#pT').textContent=k.s;$('#pW').textContent=k.w;$('#pW').style.fontSize=(k.w.length>7?36:56)+'px';$('#pP').textContent=k.p;
