@@ -1,5 +1,21 @@
 [
  {
+  "version": "3.1",
+  "code": 3,
+  "date": "2026-11-30T12:45:53.976Z",
+  "size": 6277834,
+  "sha256": "1edeada632ad04f7a9243af319b04b0f049c035b4d711eed82972466c2192909",
+  "url": "https://github.com/odilxanivich/vocab/releases/download/v3.1/vocab-3.1.apk",
+  "notes": [
+   "15,575 Korean words across TOPIK 1–6 and Native Korean",
+   "New Native Korean set: 3,005 idioms, proverbs, slang, dialect and sound words",
+   "TOPIK 5 and TOPIK 6 expanded to about 2,500 words each",
+   "New 18+ Native Shibal set with swear words and rude slang (optional, not part of the certificate)",
+   "New word labels: proverb and dialect",
+   "Fixed the red internet screen staying on in airplane mode"
+  ]
+ },
+ {
   "version": "2.1",
   "code": 2,
   "date": "2026-11-22T17:27:17.039Z",
